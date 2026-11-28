@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-11-27T14:47:50.567831+00:00",
+  "updated_at": "2026-11-28T13:57:48.131886+00:00",
   "hackathons": [
-    {
-      "name": "VirWave × Lovable 🦃 Friendsgiving Hackathon",
-      "organizer": "Luma",
-      "url": "https://lu.ma/2p0zir0a",
-      "source": "luma",
-      "location": "London, London, United Kingdom, United Kingdom",
-      "format": "in_person",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-27",
-      "registration_deadline": null,
-      "tags": [],
-      "uid": "hk:aad7a018d4f53dbe"
-    },
     {
       "name": "Codex Community Hackathon – London",
       "organizer": "Luma",
@@ -80,6 +67,19 @@
       "uid": "hk:bc4226231c75ce98"
     },
     {
+      "name": "Lumi x Lume Marketing Hackathon",
+      "organizer": "Luma",
+      "url": "https://lu.ma/8h9h66mz",
+      "source": "luma",
+      "location": "London, London, United Kingdom, United Kingdom",
+      "format": "in_person",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:4137d021d5ecb404"
+    },
+    {
       "name": "Rooftop Mobile App Hackathon",
       "organizer": "Luma",
       "url": "https://lu.ma/tjdf787t",
@@ -106,6 +106,19 @@
       "uid": "hk:2786edab75d045a9"
     },
     {
+      "name": "Supercharge your Hackathon Project with AI",
+      "organizer": "Luma",
+      "url": "https://lu.ma/i96e0upi",
+      "source": "luma",
+      "location": "Sheffield, Sheffield, United Kingdom, United Kingdom",
+      "format": "in_person",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:aeeb0f90a7b4be5a"
+    },
+    {
       "name": "12th CASSINI Hackathon - EU Space for Peace and Resilience",
       "organizer": "CASSINI",
       "url": "https://www.cassini.eu/hackathons/",
@@ -122,19 +135,6 @@
       "uid": "hk:928397c8e18cd480"
     },
     {
-      "name": "AAU AI Hackathon",
-      "organizer": "Luma",
-      "url": "https://lu.ma/e6hvmjzd",
-      "source": "luma",
-      "location": "Klagenfurt am Wörthersee, Klagenfurt am Wörthersee, Austria, Austria",
-      "format": "in_person",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-29",
-      "registration_deadline": null,
-      "tags": [],
-      "uid": "hk:4a1300ba605c02dc"
-    },
-    {
       "name": "Deezer Hackathon",
       "organizer": "Luma",
       "url": "https://lu.ma/0dfd8jau",
@@ -146,6 +146,23 @@
       "registration_deadline": null,
       "tags": [],
       "uid": "hk:f650cffe86b95934"
+    },
+    {
+      "name": "hackaTUM 2026",
+      "organizer": "Technical University of Munich",
+      "url": "https://hackatum26.devpost.com/",
+      "source": "devpost",
+      "location": "Technical University of Munich, FMI",
+      "format": "in_person",
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-29",
+      "registration_deadline": "2026-11-29",
+      "tags": [
+        "Beginner Friendly",
+        "Education",
+        "Enterprise"
+      ],
+      "uid": "hk:f6d2daacb20cd628"
     },
     {
       "name": "HackEPS",
@@ -198,6 +215,19 @@
       "registration_deadline": null,
       "tags": [],
       "uid": "hk:e5cf4861c40a89fc"
+    },
+    {
+      "name": "Prompt Startegy Hackathon",
+      "organizer": "Luma",
+      "url": "https://lu.ma/aaltoes-u79b",
+      "source": "luma",
+      "location": "Espoo, Espoo, Finland, Finland",
+      "format": "in_person",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-29",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:1200a8799caba9a2"
     },
     {
       "name": "Reality Check - Robotics Hackathon",
@@ -265,19 +295,6 @@
       "uid": "hk:f31c79495e2beff3"
     },
     {
-      "name": "Samba TV Hackathon | Warsaw",
-      "organizer": "Luma",
-      "url": "https://lu.ma/yqy2119p",
-      "source": "luma",
-      "location": "Warszawa, Warszawa, Poland, Poland",
-      "format": "in_person",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "registration_deadline": null,
-      "tags": [],
-      "uid": "hk:03d021ab4f6dcada"
-    },
-    {
       "name": "Charity Tools Hack Day #1",
       "organizer": "Luma",
       "url": "https://lu.ma/o0nte22k",
@@ -304,6 +321,19 @@
       "uid": "hk:82b8d08155dbf6d6"
     },
     {
+      "name": "LangChain x hackers&wizards Hackathon: Building with Agent Harnesses (Hamburg)",
+      "organizer": "Luma",
+      "url": "https://lu.ma/s77skh49",
+      "source": "luma",
+      "location": "Hamburg, Hamburg, Germany, Germany",
+      "format": "in_person",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:7d16d264915298d5"
+    },
+    {
       "name": "Ahead of Time: A Hackathon by Mistral and ClickHouse",
       "organizer": "Luma",
       "url": "https://lu.ma/clickh-mistral-hack-paris",
@@ -328,6 +358,19 @@
       "registration_deadline": null,
       "tags": [],
       "uid": "hk:5e8e7872968b09a1"
+    },
+    {
+      "name": "AI Sales Hackathon Stockholm",
+      "organizer": "Luma",
+      "url": "https://lu.ma/glbtr3yz",
+      "source": "luma",
+      "location": "Stockholm, Stockholm, Sweden, Sweden",
+      "format": "in_person",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:c908bb9883ad7893"
     },
     {
       "name": "Sustainability Hackathon | Give(a)Go x The Mill",
@@ -421,19 +464,6 @@
       "uid": "hk:b1087138b950888c"
     },
     {
-      "name": "Light x Lovable x KPMG Finance Hackathon",
-      "organizer": "Luma",
-      "url": "https://lu.ma/KPMGHACKATHON",
-      "source": "luma",
-      "location": "Helsinki, Helsinki, Finland, Finland",
-      "format": "in_person",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "registration_deadline": null,
-      "tags": [],
-      "uid": "hk:aa5a5126693bd5b9"
-    },
-    {
       "name": "Hack the Heck: AI Hacking Hackathon",
       "organizer": "Luma",
       "url": "https://lu.ma/woinor1c",
@@ -471,6 +501,19 @@
       "registration_deadline": null,
       "tags": [],
       "uid": "hk:9930ab170994e656"
+    },
+    {
+      "name": "Winter Hackathon ❄️ (supported by Lovable)",
+      "organizer": "Luma",
+      "url": "https://lu.ma/2zl1ik82",
+      "source": "luma",
+      "location": "Berlin, Berlin, Germany, Germany",
+      "format": "in_person",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:be80cb86de1735d1"
     },
     {
       "name": "London Aerospace Hackathon",
@@ -549,36 +592,6 @@
       "registration_deadline": null,
       "tags": [],
       "uid": "hk:82b96b4f2105f527"
-    },
-    {
-      "name": "ETHGlobal Cannes 2027",
-      "organizer": "ETHGlobal",
-      "url": "https://ethglobal.com/events/cannes2027",
-      "source": "ethglobal",
-      "location": "Cannes, France",
-      "format": "in_person",
-      "start_date": "2027-04-14",
-      "end_date": "2027-04-16",
-      "registration_deadline": null,
-      "tags": [
-        "web3"
-      ],
-      "uid": "hk:0b9d31d7594c4d0a"
-    },
-    {
-      "name": "ETHGlobal Lisbon 2027",
-      "organizer": "ETHGlobal",
-      "url": "https://ethglobal.com/events/lisbon2027",
-      "source": "ethglobal",
-      "location": "Lisbon, Portugal",
-      "format": "in_person",
-      "start_date": "2027-10-14",
-      "end_date": "2027-10-16",
-      "registration_deadline": null,
-      "tags": [
-        "web3"
-      ],
-      "uid": "hk:24702f79f3deddfe"
     },
     {
       "name": "CASSINI Hackathons - EU Space for Consumer Experience",
