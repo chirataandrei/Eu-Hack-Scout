@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:10:04.580074+00:00",
+  "updated_at": "2026-11-28T22:58:48.957799+00:00",
   "items": [
     {
       "title": "",
@@ -341703,7 +341703,7 @@
       "url": "https://asmi.ro/",
       "crawl": {
         "loadedUrl": "https://asmi.ro/",
-        "loadedTime": "2026-11-28T12:09:36.925Z",
+        "loadedTime": "2026-11-28T22:58:21.654Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341721,14 +341721,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a61943c1ad44ee11-ORD",
+          "cf-ray": "a61cfa113f78ead6-ORD",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:36 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:21 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0oz8fGw7mt0KQW7XT69C7zh7dHKwhKCmGUU%2BTStFkstvJbVQNLcpblqqyrBVz7oH4v6%2BUuxkMe%2Bbu9BZb0FZqf45SgA0jZIRd28qKhbT2cADGvSzmO81CB9O\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=V5WBcqDN250bEp%2FtuD%2BcAjulyvZWRfJJ2ntwX1uxtNPjKHoUMMnJIZ5ZiuRJf8wijUcFJ79xRdAsKrbgx%2BssDLeoZWtPULXpFFfFnj8swFpOhyxutCn2VqNP\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=19,cfOrigin;dur=559",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=24,cfOrigin;dur=557",
           "vary": "accept-encoding"
         }
       },
@@ -341747,7 +341747,7 @@
       "url": "https://lsebucuresti.org/",
       "crawl": {
         "loadedUrl": "https://lsebucuresti.org/",
-        "loadedTime": "2026-11-28T12:09:38.889Z",
+        "loadedTime": "2026-11-28T22:58:23.457Z",
         "referrerUrl": "https://lsebucuresti.org/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341777,17 +341777,17 @@
         ],
         "jsonLd": null,
         "headers": {
-          "age": "27395",
+          "age": "54801",
           "content-encoding": "gzip",
           "content-type": "text/html",
-          "date": "Sat, 28 Nov 2026 04:33:04 GMT",
+          "date": "Sat, 28 Nov 2026 07:45:03 GMT",
           "etag": "W/\"0f46bd68887e35078f3a40c01687117c\"",
           "last-modified": "Fri, 20 Oct 2023 10:42:00 GMT",
           "server": "AmazonS3",
           "vary": "Accept-Encoding",
-          "via": "1.1 d819e0fec943c45d31b55f5dce0b44ee.cloudfront.net (CloudFront)",
-          "x-amz-cf-id": "TbFznIrKeXQbpJu5vxOFflqdc79sM_dM3dIBSlR0KERt5H42brwX6A==",
-          "x-amz-cf-pop": "LAX50-P1",
+          "via": "1.1 82edfcd3089e0be33472eb6c8c9884e2.cloudfront.net (CloudFront)",
+          "x-amz-cf-id": "OtRsDrI3bRdFotwQcIsm3J3yz3gEfbnG2qHCQ536kNqL95X32BJgsA==",
+          "x-amz-cf-pop": "ORD56-P2",
           "x-amz-meta-userid": "93a2303a-c29d-4068-9b8a-80ccacebe515",
           "x-cache": "Hit from cloudfront",
           "x-powered-by": "genezio"
@@ -341805,10 +341805,54 @@
       "title": "Liga Studen\u021bilor Electroni\u0219ti"
     },
     {
+      "url": "https://asmi.ro/Articole/google-hackaton",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/Articole/google-hackaton",
+        "loadedTime": "2026-11-28T22:58:23.638Z",
+        "referrerUrl": "https://asmi.ro/Articole/google-hackaton",
+        "httpStatusCode": 200,
+        "depth": 0,
+        "contentLengthBytes": 1005034,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/Articole/google-hackaton",
+        "title": "24 Hours of Google - Hackathon - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a61cfa11088399b0-ORD",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 28 Nov 2026 22:58:21 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wdD13Dm5tx7s%2FYOI11KMGcqpw2MtWbCPpd175ePd%2FO1afdjWp2hcG1U%2FLNBGO7Jt3hAq%2FQYTfwmpDXcRIDCpyTRLDu8d2nS%2BuRfQDuD4v36ciwq3Sgx7cjPj\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=22,cfOrigin;dur=796",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "24 Hours of Google - Hackathon\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person 24 Hours of Google Hackathon!\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\nThe Challenge (should you choose to accept it!): Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\nHealth\nSafety\nAccessibility\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\ud83d\udcc5 Date: 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\ud83d\udccd Venue: Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\nWanna Join?\nWho: Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\nHow: Teams of 3 - register via the \"Register\" button by 23:59 Sunday, April 19th 2026 EEST. Don\u2019t forget to include CVs for all team members!\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\nReady to hack? Register now!",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# 24 Hours of Google - Hackathon\n\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person\u00a0**24 Hours of Google**\u00a0**Hackathon**!\n\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\n\n**The Challenge (should you choose to accept it!):** Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\n\n*   Health\n*   Safety\n*   Accessibility\n\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\n\ud83d\udcc5\u00a0**Date:** 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\n\ud83d\udccd\u00a0**Venue:** Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\n\n**Wanna Join?**\n\n*   **Who:** Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\n*   **How:** Teams of 3 - register via the \"[Register](https://rsvp.withgoogle.com/events/24-hours-of-google-hackathon-2026)\" button by\u00a0**23:59 Sunday, April 19th 2026 EEST**. Don\u2019t forget to include CVs for all team members!\n\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\n\nReady to hack? Register now!",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "24 Hours of Google - Hackathon - ASMI"
+    },
+    {
       "url": "https://eestec.ro/",
       "crawl": {
         "loadedUrl": "https://eestec.ro/",
-        "loadedTime": "2026-11-28T12:09:39.543Z",
+        "loadedTime": "2026-11-28T22:58:24.132Z",
         "referrerUrl": "https://eestec.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341830,15 +341874,15 @@
           "content-encoding": "br",
           "content-length": "1550",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:39 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:24 GMT",
           "etag": "\"dd3ee4e40f05f89f2600e4499aa307a0a1ba086ffa6d905d96aaba946582c569-br\"",
           "last-modified": "Sun, 01 Nov 2026 10:02:23 GMT",
           "strict-transport-security": "max-age=31556926",
           "vary": "x-fh-requested-host, accept-encoding",
-          "x-cache": "HIT",
+          "x-cache": "MISS",
           "x-cache-hits": "0",
-          "x-served-by": "cache-lax-kwhp1940131-LAX",
-          "x-timer": "S1795867779.445506,VS0,VE1"
+          "x-served-by": "cache-yyz-cyyz770020-YYZ",
+          "x-timer": "S1795906704.967132,VS0,VE128"
         }
       },
       "screenshotUrl": null,
@@ -341853,95 +341897,10 @@
       "title": "EESTEC Bucure\u0219ti"
     },
     {
-      "url": "https://www.innovationlabs.ro/",
-      "crawl": {
-        "loadedUrl": "https://www.innovationlabs.ro/",
-        "loadedTime": "2026-11-28T12:09:40.451Z",
-        "referrerUrl": "https://www.innovationlabs.ro/",
-        "httpStatusCode": 200,
-        "depth": 0,
-        "contentLengthBytes": 3203,
-        "contentType": "text/html"
-      },
-      "metadata": {
-        "canonicalUrl": "https://www.innovationlabs.ro/",
-        "title": "Innovation Labs 2026",
-        "description": null,
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "connection": "keep-alive",
-          "content-encoding": "gzip",
-          "content-type": "text/html",
-          "date": "Sat, 28 Nov 2026 12:06:42 GMT",
-          "etag": "W/\"6a7aed06-c9a\"",
-          "last-modified": "Tue, 11 Aug 2026 09:36:06 GMT",
-          "server": "nginx/1.14.0 (Ubuntu)",
-          "transfer-encoding": "chunked"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Innovation Labs 2026\nYou are using an unsupported browser. We cannot guarantee that the website will work properly.\nFor best results, try using Microsoft Edge, Google Chrome, Mozilla Firefox or any currently updated browser.",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Innovation Labs 2026\n\nYou are using an unsupported browser. We cannot guarantee that the website will work properly.  \nFor best results, try using Microsoft Edge, Google Chrome, Mozilla Firefox or any currently updated browser.\n\n![](https://www.innovationlabs.ro/loader-icon.svg)",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Innovation Labs 2026"
-    },
-    {
-      "url": "https://asmi.ro/Articole/google-hackaton",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Articole/google-hackaton",
-        "loadedTime": "2026-11-28T12:09:40.608Z",
-        "referrerUrl": "https://asmi.ro/Articole/google-hackaton",
-        "httpStatusCode": 200,
-        "depth": 0,
-        "contentLengthBytes": 1005034,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Articole/google-hackaton",
-        "title": "24 Hours of Google - Hackathon - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a61943c278d2fb77-LAX",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:37 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Oa25sc7l47M2rN30Gr0A99GCGbnkR9kWC%2Fua8L1PS3edSEExX3yGabCMBVoXDSgoa8uyHPzLahUTRx05dMsbo0AQrkqwXkxpezbW48xyeD3XQSo8A2%2F4wYzw\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=18,cfOrigin;dur=1148",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "24 Hours of Google - Hackathon\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person 24 Hours of Google Hackathon!\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\nThe Challenge (should you choose to accept it!): Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\nHealth\nSafety\nAccessibility\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\ud83d\udcc5 Date: 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\ud83d\udccd Venue: Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\nWanna Join?\nWho: Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\nHow: Teams of 3 - register via the \"Register\" button by 23:59 Sunday, April 19th 2026 EEST. Don\u2019t forget to include CVs for all team members!\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\nReady to hack? Register now!",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# 24 Hours of Google - Hackathon\n\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person\u00a0**24 Hours of Google**\u00a0**Hackathon**!\n\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\n\n**The Challenge (should you choose to accept it!):** Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\n\n*   Health\n*   Safety\n*   Accessibility\n\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\n\ud83d\udcc5\u00a0**Date:** 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\n\ud83d\udccd\u00a0**Venue:** Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\n\n**Wanna Join?**\n\n*   **Who:** Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\n*   **How:** Teams of 3 - register via the \"[Register](https://rsvp.withgoogle.com/events/24-hours-of-google-hackathon-2026)\" button by\u00a0**23:59 Sunday, April 19th 2026 EEST**. Don\u2019t forget to include CVs for all team members!\n\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\n\nReady to hack? Register now!",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "24 Hours of Google - Hackathon - ASMI"
-    },
-    {
       "url": "https://thebucharesthackathon.com/",
       "crawl": {
         "loadedUrl": "https://thebucharesthackathon.com/",
-        "loadedTime": "2026-11-28T12:09:40.992Z",
+        "loadedTime": "2026-11-28T22:58:25.210Z",
         "referrerUrl": "https://thebucharesthackathon.com/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342006,21 +341965,21 @@
           "content-encoding": "gzip",
           "content-length": "10644",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:40 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:25 GMT",
           "etag": "W/\"698c6c45-1192a\"",
-          "expires": "Sat, 28 Nov 2026 12:19:40 GMT",
+          "expires": "Sat, 28 Nov 2026 23:08:25 GMT",
           "last-modified": "Wed, 11 Feb 2026 11:47:17 GMT",
           "server": "GitHub.com",
           "vary": "Accept-Encoding",
           "via": "1.1 varnish",
           "x-cache": "MISS",
           "x-cache-hits": "0",
-          "x-fastly-request-id": "35a9e27debf7548facb16b3b21074d42513adfd6",
+          "x-fastly-request-id": "6760028f69f275e4387ad4ddc8f8d86b34b78fcd",
           "x-github-edge-region": "westus3",
-          "x-github-request-id": "958A:20BFA3:34C6B2:3AFAD0:6B0AC484",
+          "x-github-request-id": "A51A:35B208:48EA8E:50AAA7:6B0B5C90",
           "x-proxy-cache": "MISS",
-          "x-served-by": "cache-bur-kbur8200071-BUR",
-          "x-timer": "S1795867781.850091,VS0,VE77"
+          "x-served-by": "cache-bur-kbur8200141-BUR",
+          "x-timer": "S1795906705.067180,VS0,VE80"
         }
       },
       "screenshotUrl": null,
@@ -342035,14 +341994,55 @@
       "title": "The Bucharest Hackathon | Bucharest Romania"
     },
     {
+      "url": "https://www.innovationlabs.ro/",
+      "crawl": {
+        "loadedUrl": "https://www.innovationlabs.ro/",
+        "loadedTime": "2026-11-28T22:58:25.582Z",
+        "referrerUrl": "https://www.innovationlabs.ro/",
+        "httpStatusCode": 200,
+        "depth": 0,
+        "contentLengthBytes": 3203,
+        "contentType": "text/html"
+      },
+      "metadata": {
+        "canonicalUrl": "https://www.innovationlabs.ro/",
+        "title": "Innovation Labs 2026",
+        "description": null,
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "connection": "keep-alive",
+          "content-encoding": "gzip",
+          "content-type": "text/html",
+          "date": "Sat, 28 Nov 2026 22:55:27 GMT",
+          "etag": "W/\"6a7aed06-c9a\"",
+          "last-modified": "Tue, 11 Aug 2026 09:36:06 GMT",
+          "server": "nginx/1.14.0 (Ubuntu)",
+          "transfer-encoding": "chunked"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Innovation Labs 2026\nYou are using an unsupported browser. We cannot guarantee that the website will work properly.\nFor best results, try using Microsoft Edge, Google Chrome, Mozilla Firefox or any currently updated browser.",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# Innovation Labs 2026\n\nYou are using an unsupported browser. We cannot guarantee that the website will work properly.  \nFor best results, try using Microsoft Edge, Google Chrome, Mozilla Firefox or any currently updated browser.\n\n![](https://www.innovationlabs.ro/loader-icon.svg)",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "Innovation Labs 2026"
+    },
+    {
       "url": "https://www.spaceappschallenge.org/2026/",
       "crawl": {
         "loadedUrl": "https://www.spaceappschallenge.org/2026/",
-        "loadedTime": "2026-11-28T12:09:42.545Z",
+        "loadedTime": "2026-11-28T22:58:26.738Z",
         "referrerUrl": "https://www.spaceappschallenge.org/2026/",
         "httpStatusCode": 200,
         "depth": 0,
-        "contentLengthBytes": 84716,
+        "contentLengthBytes": 84433,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
@@ -342070,14 +342070,14 @@
         "headers": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a61943e599f313aa-LAX",
+          "cf-ray": "a61cfa311a7b4311-LAX",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:42 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:26 GMT",
           "link": "</_next/static/media/173b4e1ecbfe6c3b-s.p.bb4389f3.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6d205b44cc8ff5cb-s.p.4b6ba8b5.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/89c2c771ed51f5b8-s.p.62c6b13f.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/b8b552e8609c5636-s.p.25aba60b.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c76157874a2922f6-s.p.ffb25873.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/cc75fa3e14c3cd04-s.p.0164516d.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d03dd34c0ad8ced2-s.p.dc34d193.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ffa7ca14c228762d-s.p.3f59869a.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/chunks/84cc554577b25c37.css>; rel=preload; as=\"style\", </_next/static/chunks/4ea52d28df79d0b4.css>; rel=preload; as=\"style\", </_next/static/chunks/9dbc7db39af07986.css>; rel=preload; as=\"style\", </_next/static/chunks/afdaf9f515e96376.css>; rel=preload; as=\"style\", </_next/static/chunks/97d06f03a26fc9a4.css>; rel=preload; as=\"style\", </_next/static/chunks/16a33c90f4d5229d.css>; rel=preload; as=\"style\", </_next/static/chunks/3eed70fef4efa9e8.css>; rel=preload; as=\"style\", </_next/static/chunks/9959a25a0dbb9dba.css>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=n3M0oxYe9LXmpQGrzz%2BXruInZy23%2FTfWfy1QU0UoSTY%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1795867782\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=n3M0oxYe9LXmpQGrzz%2BXruInZy23%2FTfWfy1QU0UoSTY%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1795867782\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=mPXcmUDOaGkS629aUVwSAMniJWFkAAdzDlgL0KLmKnE%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1795906706\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=mPXcmUDOaGkS629aUVwSAMniJWFkAAdzDlgL0KLmKnE%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1795906706\"",
           "server": "cloudflare",
           "strict-transport-security": "max-age=2592000",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
@@ -342097,10 +342097,56 @@
       "title": "NASA Space Apps Challenge"
     },
     {
+      "url": "https://polihack.osut.org/",
+      "crawl": {
+        "loadedUrl": "https://polihack.osut.org/",
+        "loadedTime": "2026-11-28T22:58:27.393Z",
+        "referrerUrl": "https://polihack.osut.org/",
+        "httpStatusCode": 200,
+        "depth": 0,
+        "contentLengthBytes": 49315,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://polihack.osut.org/",
+        "title": "PoliHack",
+        "description": "PoliHack official website",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "access-control-allow-origin": "*",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "cf-ray": "a61cfa382a4d2f3e-LAX",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 28 Nov 2026 22:58:27 GMT",
+          "link": "</assets/Logos/LogoRed.png>; rel=\"preload\"; as=image, </assets/MainBanner.gif>; rel=\"preload\"; as=image, </assets/Logos/LogoWhite.png>; rel=\"preload\"; as=image, </assets/Images/Networking3.jpg>; rel=\"preload\"; as=image, </assets/Images/Networking4.jpg>; rel=\"preload\"; as=image, </assets/Team/Irimiciuc_Cosmin.jpg>; rel=\"preload\"; as=image, </assets/Team/Ioana_Beldean.jpg>; rel=\"preload\"; as=image, </assets/Team/Muresan_Flavia.jpg>; rel=\"preload\"; as=image, </assets/Team/Grama_Silviu.jpg>; rel=\"preload\"; as=image, </assets/Team/Steavu_Irina.jpg>; rel=\"preload\"; as=image, </assets/Team/Teodoritu_Georgiana.jpg>; rel=\"preload\"; as=image, </assets/DocumentBanner.jpg>; rel=\"preload\"; as=image, </assets/Logos/UTCNWhite.png>; rel=\"preload\"; as=image, </assets/Logos/OSUTWhite.png>; rel=\"preload\"; as=image, </assets/LogoText.png>; rel=\"preload\"; as=image",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=7W3ATGGJkoW7b8olcrHxCdAVgwX5pj%2FXhxIr5WjcEocEMHlNodwyHmDwQ0RtKLfsmyCOVRCRTs1vQHSC2WDXqt9OkwVATIlBikF5i3HwXwBPDkNoJCBoMHEI4cR4A%2BUR6FY0lg%3D%3D\"}]}",
+          "server": "cloudflare",
+          "x-content-type-options": "nosniff"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "PoliHack\n#Engineering the future!\nHackathon starts in:\n8d 0h 31m 37s\nWhat Is PoliHack?\nPoliHack is a 48-hour hackathon that brings together high school and university students for an unforgettable experience of innovation, teamwork, and creativity.\nNow reaching its 18th edition, the event unfolds over three intense days filled with learning, collaboration, and opportunities to turn ideas into reality.\nOrganized by the Student Organization of the Technical University of Cluj-Napoca (OSUT Cluj), PoliHack encourages participants to collaborate with esteemed mentors from both industry and academia, offering an authentic experience similar to what they would encounter in big companies.\nWhether you're an experienced coder or just taking your first steps into tech, all you need is a team of 3-5 passionate minds. Our mentors will be there to guide, inspire, and support you as you bring your ideas to life.\nEditions\nParticipants\n+\nSponsors\n+\nReach\n+\nHere is what we do\nAre you a high school or university student passionate about coding or innovation? Get ready to turn your ideas into reality at PoliHack!\nThis hackathon is an unforgettable experience full of coding challenges, trainings, and teamwork. Build your project from scratch with your team, and make the most of the guidance provided by expert mentors whenever you need it. When it's time to take a break, our chill zones give you the perfect space to recharge.\nWith five exciting categories, there's a challenge for everyone: whether you're into web design, app development, embedded systems, cybersecurity, or just starting your tech journey, you'll find your place at PoliHack!\nCategories\nApp Development \nRedefine mobile interaction by transforming your ideas into functional, cutting-edge applications. Whether targeting iOS, Android, or cross-platform environments, this category lets you showcase coding skills while thinking about real-world user needs.\nCybersecurity \nEmbrace the digital frontier by protecting digital assets and networks from threats. Explore the world of cybersecurity, develop robust defense mechanisms, and implement smart security solutions to safeguard the digital realm. You'll learn to think like both a defender and a problem-solver, understanding real-world challenges in digital security.\nEmbedded Systems \nDive into the world of smart devices and advanced hardware solutions. Create projects that demonstrate creativity, technical skill, and innovation in shaping technology for everyday life. This category is perfect for exploring sensors, microcontrollers, and IoT concepts, turning ambitious ideas into tangible devices.\nWeb Development \nBuild captivating digital experiences by designing and developing innovative, browser-friendly websites.This category encourages creativity, problem-solving, and exploring the latest web technologies to craft something truly memorable.\nJunior \nDesigned for high school students, this category is a launchpad to explore web development, app development, embedded systems, and cybersecurity. Gain real-world experience, showcase creativity, and discover your passion for technology. Junior participants will get guidance tailored to their level, making it a perfect start for their journey into tech.\nNetworking\nMeet mentors, participants, and tech professionals, share experiences, and build connections that last long after the event. Whether you arrive with a concrete idea or just the desire to learn, networking expands your horizons and makes you part of a passionate innovation community.\nPoliHack V.16 Networking\nCome and meet at a talk with our mentorss and other participants!\nPoliHack V.16 Networking\nGet to know the other participants and make new friends!\nAt PoliHack, every conversation could be the start of a new adventure. Connect, collaborate, and leave your mark.\nMeet the team\nIrimiciuc Cosmin\nBC Responsible\nBeldean Ioana\nCoordinator\nFlavia Mure\u0219an\nSecretary\nGrama Silviu\nCo-coordinator\nSteavu Irina\nCo-coordinator\nTeodoritu Georgiana\nCo-coordinator",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# PoliHack\n\n![Main Banner](https://polihack.osut.org/assets/MainBanner.gif)\n\n## #Engineering the future!\n\n![Logo PoliHack](https://polihack.osut.org/assets/Logos/LogoWhite.png)\n\n## Hackathon starts in:\n\n8d 0h 31m 37s\n\n## What Is PoliHack?\n\nPoliHack is a 48-hour hackathon that brings together high school and university students for an unforgettable experience of innovation, teamwork, and creativity.  \nNow reaching its 18th edition, the event unfolds over three intense days filled with learning, collaboration, and opportunities to turn ideas into reality.  \nOrganized by the Student Organization of the Technical University of Cluj-Napoca (OSUT Cluj), PoliHack encourages participants to collaborate with esteemed mentors from both industry and academia, offering an authentic experience similar to what they would encounter in big companies.  \nWhether you're an experienced coder or just taking your first steps into tech, all you need is a team of 3-5 passionate minds. Our mentors will be there to guide, inspire, and support you as you bring your ideas to life.\n\nEditions\n\nParticipants\n\n+\n\nSponsors\n\n+\n\nReach\n\n+\n\n## Here is what we do\n\nAre you a high school or university student passionate about coding or innovation? Get ready to turn your ideas into reality at PoliHack!\n\nThis hackathon is an unforgettable experience full of coding challenges, trainings, and teamwork. Build your project from scratch with your team, and make the most of the guidance provided by expert mentors whenever you need it. When it's time to take a break, our chill zones give you the perfect space to recharge.\n\nWith five exciting categories, there's a challenge for everyone: whether you're into web design, app development, embedded systems, cybersecurity, or just starting your tech journey, you'll find your place at PoliHack!\n\n## Categories\n\n### App Development\n\nRedefine mobile interaction by transforming your ideas into functional, cutting-edge applications. Whether targeting iOS, Android, or cross-platform environments, this category lets you showcase coding skills while thinking about real-world user needs.\n\n### Cybersecurity\n\nEmbrace the digital frontier by protecting digital assets and networks from threats. Explore the world of cybersecurity, develop robust defense mechanisms, and implement smart security solutions to safeguard the digital realm. You'll learn to think like both a defender and a problem-solver, understanding real-world challenges in digital security.\n\n### Embedded Systems\n\nDive into the world of smart devices and advanced hardware solutions. Create projects that demonstrate creativity, technical skill, and innovation in shaping technology for everyday life. This category is perfect for exploring sensors, microcontrollers, and IoT concepts, turning ambitious ideas into tangible devices.\n\n### Web Development\n\nBuild captivating digital experiences by designing and developing innovative, browser-friendly websites.This category encourages creativity, problem-solving, and exploring the latest web technologies to craft something truly memorable.\n\n### Junior\n\nDesigned for high school students, this category is a launchpad to explore web development, app development, embedded systems, and cybersecurity. Gain real-world experience, showcase creativity, and discover your passion for technology. Junior participants will get guidance tailored to their level, making it a perfect start for their journey into tech.\n\n## Networking\n\nMeet mentors, participants, and tech professionals, share experiences, and build connections that last long after the event. Whether you arrive with a concrete idea or just the desire to learn, networking expands your horizons and makes you part of a passionate innovation community.\n\n![Networking](https://polihack.osut.org/assets/Images/Networking3.jpg)\n\n##### PoliHack V.16 Networking\n\nCome and meet at a talk with our mentorss and other participants!\n\n![Second slide](https://polihack.osut.org/assets/Images/Networking4.jpg)\n\n##### PoliHack V.16 Networking\n\nGet to know the other participants and make new friends!\n\nAt PoliHack, every conversation could be the start of a new adventure. Connect, collaborate, and leave your mark.\n\n## Meet the team\n\n![Irimiciuc Cosmin](https://polihack.osut.org/assets/Team/Irimiciuc_Cosmin.jpg)\n\n### Irimiciuc Cosmin\n\nBC Responsible\n\n![Beldean Ioana](https://polihack.osut.org/assets/Team/Ioana_Beldean.jpg)\n\n### Beldean Ioana\n\nCoordinator\n\n![Flavia Mure\u0219an](https://polihack.osut.org/assets/Team/Muresan_Flavia.jpg)\n\n### Flavia Mure\u0219an\n\nSecretary\n\n![Grama Silviu](https://polihack.osut.org/assets/Team/Grama_Silviu.jpg)\n\n### Grama Silviu\n\nCo-coordinator\n\n![Steavu Irina](https://polihack.osut.org/assets/Team/Steavu_Irina.jpg)\n\n### Steavu Irina\n\nCo-coordinator\n\n![Teodoritu Georgiana](https://polihack.osut.org/assets/Team/Teodoritu_Georgiana.jpg)\n\n### Teodoritu Georgiana\n\nCo-coordinator",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "PoliHack"
+    },
+    {
       "url": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
       "crawl": {
         "loadedUrl": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
-        "loadedTime": "2026-11-28T12:09:42.676Z",
+        "loadedTime": "2026-11-28T22:58:27.449Z",
         "referrerUrl": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342132,14 +342178,14 @@
         "headers": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a61943e7ba4789e0-ORD",
+          "cf-ray": "a61cfa361f29898e-LAX",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:42 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:27 GMT",
           "link": "</_next/static/media/173b4e1ecbfe6c3b-s.p.bb4389f3.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6d205b44cc8ff5cb-s.p.4b6ba8b5.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/89c2c771ed51f5b8-s.p.62c6b13f.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/b8b552e8609c5636-s.p.25aba60b.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c76157874a2922f6-s.p.ffb25873.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/cc75fa3e14c3cd04-s.p.0164516d.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d03dd34c0ad8ced2-s.p.dc34d193.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ffa7ca14c228762d-s.p.3f59869a.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/chunks/84cc554577b25c37.css>; rel=preload; as=\"style\", </_next/static/chunks/4ea52d28df79d0b4.css>; rel=preload; as=\"style\", </_next/static/chunks/9dbc7db39af07986.css>; rel=preload; as=\"style\", </_next/static/chunks/afdaf9f515e96376.css>; rel=preload; as=\"style\", </_next/static/chunks/97d06f03a26fc9a4.css>; rel=preload; as=\"style\", </_next/static/chunks/16a33c90f4d5229d.css>; rel=preload; as=\"style\", </_next/static/chunks/3eed70fef4efa9e8.css>; rel=preload; as=\"style\", </_next/static/chunks/9959a25a0dbb9dba.css>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=n3M0oxYe9LXmpQGrzz%2BXruInZy23%2FTfWfy1QU0UoSTY%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1795867782\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=n3M0oxYe9LXmpQGrzz%2BXruInZy23%2FTfWfy1QU0UoSTY%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1795867782\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=UCDGDseigxUlRVeBVNkC538FQ3s4yMU6bUebqz1Z5Pw%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1795906707\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=UCDGDseigxUlRVeBVNkC538FQ3s4yMU6bUebqz1Z5Pw%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1795906707\"",
           "server": "cloudflare",
           "strict-transport-security": "max-age=2592000",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
@@ -342159,56 +342205,83 @@
       "title": "NASA Space Apps Challenge"
     },
     {
-      "url": "https://polihack.osut.org/",
+      "url": "https://hackathon.com/city/romania/bucharest",
       "crawl": {
-        "loadedUrl": "https://polihack.osut.org/",
-        "loadedTime": "2026-11-28T12:09:43.135Z",
-        "referrerUrl": "https://polihack.osut.org/",
+        "loadedUrl": "https://www.hackathon.com/city/romania/bucharest",
+        "loadedTime": "2026-11-28T22:58:29.723Z",
+        "referrerUrl": "https://hackathon.com/city/romania/bucharest",
         "httpStatusCode": 200,
         "depth": 0,
-        "contentLengthBytes": 49315,
+        "contentLengthBytes": 283264,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
-        "canonicalUrl": "https://polihack.osut.org/",
-        "title": "PoliHack",
-        "description": "PoliHack official website",
+        "canonicalUrl": "https://www.hackathon.com/city/romania/bucharest",
+        "title": "Find & Organize Hackathons in Bucharest, Romania",
+        "description": "List of upcoming hackathons in Bucharest, Romania",
         "author": null,
-        "keywords": null,
+        "keywords": "hackathon,event,country,Bucharest,Romania",
         "languageCode": "en",
+        "openGraph": [
+          {
+            "property": "og:title",
+            "content": "Find & Organize Hackathons in Bucharest, Romania"
+          },
+          {
+            "property": "og:url",
+            "content": "https://hackathon.com/city"
+          },
+          {
+            "property": "og:image",
+            "content": "/assets/logo-hackathon-VUXCF66E.png"
+          },
+          {
+            "property": "og:description",
+            "content": "List of upcoming hackathons in Bucharest, Romania"
+          }
+        ],
         "jsonLd": null,
         "headers": {
-          "access-control-allow-origin": "*",
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cache-control": "public, max-age=0, must-revalidate",
-          "cf-ray": "a61943ebcb7feb09-ORD",
-          "content-encoding": "br",
+          "access-control-allow-origin": "https://hackathon.com",
+          "content-encoding": "gzip",
+          "content-security-policy": "base-uri 'self';connect-src 'self' https://stats.g.doubleclick.net https://analytics.google.com https://*.analytics.google.com https://maps.googleapis.com https://places.googleapis.com https://*.googletagmanager.com https://*.google-analytics.com;default-src 'self';font-src 'self' data: https://cdnjs.cloudflare.com https://*.gstatic.com;frame-ancestors 'self';frame-src 'self' https://*.cloudinary.com https://*.googletagmanager.com https://td.doubleclick.net/;img-src 'self' blob: data: https://*.amazonaws.com https://res.cloudinary.com https://cdn.evbuc.com https://img.evbuc.com https://evbdn.eventbrite.com https://www.facebook.com https://*.google.fr https://*.google.com https://*.googleapis.com https://maps.gstatic.com https://*.tinypic.com;media-src 'self' blob:;object-src 'none';script-src 'self' 'unsafe-inline' https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js https://cdnjs.cloudflare.com https://*.cloudinary.com https://connect.facebook.net https://maps.googleapis.com https://*.googletagmanager.com https://*.google-analytics.com https://cdn.jsdelivr.net https://hackathon.us2.list-manage.com;script-src-attr 'self' 'unsafe-inline';style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com https://*.googletagmanager.com https://cdn.jsdelivr.net;worker-src 'self' blob:;form-action 'self';upgrade-insecure-requests",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:43 GMT",
-          "link": "</assets/Logos/LogoRed.png>; rel=\"preload\"; as=image, </assets/MainBanner.gif>; rel=\"preload\"; as=image, </assets/Logos/LogoWhite.png>; rel=\"preload\"; as=image, </assets/Images/Networking3.jpg>; rel=\"preload\"; as=image, </assets/Images/Networking4.jpg>; rel=\"preload\"; as=image, </assets/Team/Irimiciuc_Cosmin.jpg>; rel=\"preload\"; as=image, </assets/Team/Ioana_Beldean.jpg>; rel=\"preload\"; as=image, </assets/Team/Muresan_Flavia.jpg>; rel=\"preload\"; as=image, </assets/Team/Grama_Silviu.jpg>; rel=\"preload\"; as=image, </assets/Team/Steavu_Irina.jpg>; rel=\"preload\"; as=image, </assets/Team/Teodoritu_Georgiana.jpg>; rel=\"preload\"; as=image, </assets/DocumentBanner.jpg>; rel=\"preload\"; as=image, </assets/Logos/UTCNWhite.png>; rel=\"preload\"; as=image, </assets/Logos/OSUTWhite.png>; rel=\"preload\"; as=image, </assets/LogoText.png>; rel=\"preload\"; as=image",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "referrer-policy": "strict-origin-when-cross-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ACgA9%2BD0LzTE4jBAfYdN14N0kyJvj%2F7tovWTB4L84PVtKnCkyUsL6IuigVV66IZGki009Ark3oHWPhO27TNDVxIwrMkWDZYjOOjXzU0%2Bux4vUnez0WQhfXVazvbFDIS1k2sGTw%3D%3D\"}]}",
-          "server": "cloudflare",
-          "x-content-type-options": "nosniff"
+          "cross-origin-opener-policy": "same-origin",
+          "cross-origin-resource-policy": "same-origin",
+          "date": "Sat, 28 Nov 2026 22:58:29 GMT",
+          "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+          "origin-agent-cluster": "?1",
+          "referrer-policy": "no-referrer",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=v5SZ2TqpMwNMDl1m9unFbxR6Hya6J%2BpbZhZABoYPwDg%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1795906709\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=v5SZ2TqpMwNMDl1m9unFbxR6Hya6J%2BpbZhZABoYPwDg%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1795906709\"",
+          "server": "Heroku",
+          "strict-transport-security": "max-age=63072000; preload",
+          "vary": "Origin, Accept-Encoding",
+          "via": "2.0 heroku-router",
+          "x-content-type-options": "nosniff",
+          "x-dns-prefetch-control": "off",
+          "x-download-options": "noopen",
+          "x-frame-options": "SAMEORIGIN",
+          "x-permitted-cross-domain-policies": "none",
+          "x-xss-protection": "0"
         }
       },
       "screenshotUrl": null,
-      "text": "PoliHack\n#Engineering the future!\nHackathon starts in:\n8d 0h 31m 37s\nWhat Is PoliHack?\nPoliHack is a 48-hour hackathon that brings together high school and university students for an unforgettable experience of innovation, teamwork, and creativity.\nNow reaching its 18th edition, the event unfolds over three intense days filled with learning, collaboration, and opportunities to turn ideas into reality.\nOrganized by the Student Organization of the Technical University of Cluj-Napoca (OSUT Cluj), PoliHack encourages participants to collaborate with esteemed mentors from both industry and academia, offering an authentic experience similar to what they would encounter in big companies.\nWhether you're an experienced coder or just taking your first steps into tech, all you need is a team of 3-5 passionate minds. Our mentors will be there to guide, inspire, and support you as you bring your ideas to life.\nEditions\nParticipants\n+\nSponsors\n+\nReach\n+\nHere is what we do\nAre you a high school or university student passionate about coding or innovation? Get ready to turn your ideas into reality at PoliHack!\nThis hackathon is an unforgettable experience full of coding challenges, trainings, and teamwork. Build your project from scratch with your team, and make the most of the guidance provided by expert mentors whenever you need it. When it's time to take a break, our chill zones give you the perfect space to recharge.\nWith five exciting categories, there's a challenge for everyone: whether you're into web design, app development, embedded systems, cybersecurity, or just starting your tech journey, you'll find your place at PoliHack!\nCategories\nApp Development \nRedefine mobile interaction by transforming your ideas into functional, cutting-edge applications. Whether targeting iOS, Android, or cross-platform environments, this category lets you showcase coding skills while thinking about real-world user needs.\nCybersecurity \nEmbrace the digital frontier by protecting digital assets and networks from threats. Explore the world of cybersecurity, develop robust defense mechanisms, and implement smart security solutions to safeguard the digital realm. You'll learn to think like both a defender and a problem-solver, understanding real-world challenges in digital security.\nEmbedded Systems \nDive into the world of smart devices and advanced hardware solutions. Create projects that demonstrate creativity, technical skill, and innovation in shaping technology for everyday life. This category is perfect for exploring sensors, microcontrollers, and IoT concepts, turning ambitious ideas into tangible devices.\nWeb Development \nBuild captivating digital experiences by designing and developing innovative, browser-friendly websites.This category encourages creativity, problem-solving, and exploring the latest web technologies to craft something truly memorable.\nJunior \nDesigned for high school students, this category is a launchpad to explore web development, app development, embedded systems, and cybersecurity. Gain real-world experience, showcase creativity, and discover your passion for technology. Junior participants will get guidance tailored to their level, making it a perfect start for their journey into tech.\nNetworking\nMeet mentors, participants, and tech professionals, share experiences, and build connections that last long after the event. Whether you arrive with a concrete idea or just the desire to learn, networking expands your horizons and makes you part of a passionate innovation community.\nPoliHack V.16 Networking\nCome and meet at a talk with our mentorss and other participants!\nPoliHack V.16 Networking\nGet to know the other participants and make new friends!\nAt PoliHack, every conversation could be the start of a new adventure. Connect, collaborate, and leave your mark.\nMeet the team\nIrimiciuc Cosmin\nBC Responsible\nBeldean Ioana\nCoordinator\nFlavia Mure\u0219an\nSecretary\nGrama Silviu\nCo-coordinator\nSteavu Irina\nCo-coordinator\nTeodoritu Georgiana\nCo-coordinator",
+      "text": "Upcoming\n2026\n2025\n2024\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\nUpcoming hackathons in Bucharest, Romania \n2015\n2016\n2017\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026\nUpcoming\nThere is no upcoming hackathons found in \"Bucharest, Romania\"",
       "html": null,
       "htmlUrl": null,
-      "markdown": "# PoliHack\n\n![Main Banner](https://polihack.osut.org/assets/MainBanner.gif)\n\n## #Engineering the future!\n\n![Logo PoliHack](https://polihack.osut.org/assets/Logos/LogoWhite.png)\n\n## Hackathon starts in:\n\n8d 0h 31m 37s\n\n## What Is PoliHack?\n\nPoliHack is a 48-hour hackathon that brings together high school and university students for an unforgettable experience of innovation, teamwork, and creativity.  \nNow reaching its 18th edition, the event unfolds over three intense days filled with learning, collaboration, and opportunities to turn ideas into reality.  \nOrganized by the Student Organization of the Technical University of Cluj-Napoca (OSUT Cluj), PoliHack encourages participants to collaborate with esteemed mentors from both industry and academia, offering an authentic experience similar to what they would encounter in big companies.  \nWhether you're an experienced coder or just taking your first steps into tech, all you need is a team of 3-5 passionate minds. Our mentors will be there to guide, inspire, and support you as you bring your ideas to life.\n\nEditions\n\nParticipants\n\n+\n\nSponsors\n\n+\n\nReach\n\n+\n\n## Here is what we do\n\nAre you a high school or university student passionate about coding or innovation? Get ready to turn your ideas into reality at PoliHack!\n\nThis hackathon is an unforgettable experience full of coding challenges, trainings, and teamwork. Build your project from scratch with your team, and make the most of the guidance provided by expert mentors whenever you need it. When it's time to take a break, our chill zones give you the perfect space to recharge.\n\nWith five exciting categories, there's a challenge for everyone: whether you're into web design, app development, embedded systems, cybersecurity, or just starting your tech journey, you'll find your place at PoliHack!\n\n## Categories\n\n### App Development\n\nRedefine mobile interaction by transforming your ideas into functional, cutting-edge applications. Whether targeting iOS, Android, or cross-platform environments, this category lets you showcase coding skills while thinking about real-world user needs.\n\n### Cybersecurity\n\nEmbrace the digital frontier by protecting digital assets and networks from threats. Explore the world of cybersecurity, develop robust defense mechanisms, and implement smart security solutions to safeguard the digital realm. You'll learn to think like both a defender and a problem-solver, understanding real-world challenges in digital security.\n\n### Embedded Systems\n\nDive into the world of smart devices and advanced hardware solutions. Create projects that demonstrate creativity, technical skill, and innovation in shaping technology for everyday life. This category is perfect for exploring sensors, microcontrollers, and IoT concepts, turning ambitious ideas into tangible devices.\n\n### Web Development\n\nBuild captivating digital experiences by designing and developing innovative, browser-friendly websites.This category encourages creativity, problem-solving, and exploring the latest web technologies to craft something truly memorable.\n\n### Junior\n\nDesigned for high school students, this category is a launchpad to explore web development, app development, embedded systems, and cybersecurity. Gain real-world experience, showcase creativity, and discover your passion for technology. Junior participants will get guidance tailored to their level, making it a perfect start for their journey into tech.\n\n## Networking\n\nMeet mentors, participants, and tech professionals, share experiences, and build connections that last long after the event. Whether you arrive with a concrete idea or just the desire to learn, networking expands your horizons and makes you part of a passionate innovation community.\n\n![Networking](https://polihack.osut.org/assets/Images/Networking3.jpg)\n\n##### PoliHack V.16 Networking\n\nCome and meet at a talk with our mentorss and other participants!\n\n![Second slide](https://polihack.osut.org/assets/Images/Networking4.jpg)\n\n##### PoliHack V.16 Networking\n\nGet to know the other participants and make new friends!\n\nAt PoliHack, every conversation could be the start of a new adventure. Connect, collaborate, and leave your mark.\n\n## Meet the team\n\n![Irimiciuc Cosmin](https://polihack.osut.org/assets/Team/Irimiciuc_Cosmin.jpg)\n\n### Irimiciuc Cosmin\n\nBC Responsible\n\n![Beldean Ioana](https://polihack.osut.org/assets/Team/Ioana_Beldean.jpg)\n\n### Beldean Ioana\n\nCoordinator\n\n![Flavia Mure\u0219an](https://polihack.osut.org/assets/Team/Muresan_Flavia.jpg)\n\n### Flavia Mure\u0219an\n\nSecretary\n\n![Grama Silviu](https://polihack.osut.org/assets/Team/Grama_Silviu.jpg)\n\n### Grama Silviu\n\nCo-coordinator\n\n![Steavu Irina](https://polihack.osut.org/assets/Team/Steavu_Irina.jpg)\n\n### Steavu Irina\n\nCo-coordinator\n\n![Teodoritu Georgiana](https://polihack.osut.org/assets/Team/Teodoritu_Georgiana.jpg)\n\n### Teodoritu Georgiana\n\nCo-coordinator",
+      "markdown": "Find & Organize Hackathons in Bucharest, Romania\n\n[](https://www.hackathon.com/)\n\nUpcoming202620252024202320222021202020192018201720162015\n\n# Upcoming hackathons in Bucharest, Romania\n\n*   [2015](https://www.hackathon.com/city/romania/bucharest/2015)\n*   [2016](https://www.hackathon.com/city/romania/bucharest/2016)\n*   [2017](https://www.hackathon.com/city/romania/bucharest/2017)\n*   [2018](https://www.hackathon.com/city/romania/bucharest/2018)\n*   [2019](https://www.hackathon.com/city/romania/bucharest/2019)\n*   [2020](https://www.hackathon.com/city/romania/bucharest/2020)\n*   [2021](https://www.hackathon.com/city/romania/bucharest/2021)\n*   [2022](https://www.hackathon.com/city/romania/bucharest/2022)\n*   [2023](https://www.hackathon.com/city/romania/bucharest/2023)\n*   [2024](https://www.hackathon.com/city/romania/bucharest/2024)\n*   [2025](https://www.hackathon.com/city/romania/bucharest/2025)\n*   [2026](https://www.hackathon.com/city/romania/bucharest/2026)\n*   [Upcoming](https://www.hackathon.com/city/romania/bucharest)\n\nThere is no upcoming hackathons found in \"**Bucharest, Romania**\"",
       "debug": {
         "requestHandlerMode": "http"
       },
       "query_id": "crawler",
-      "title": "PoliHack"
+      "title": "Find & Organize Hackathons in Bucharest, Romania"
     },
     {
       "url": "https://lablab.ai/event",
       "crawl": {
         "loadedUrl": "https://starfieldlabs.ai/ai-hackathons?utm_source=lablab&utm_medium=redirect",
-        "loadedTime": "2026-11-28T12:09:44.242Z",
+        "loadedTime": "2026-11-28T22:58:29.696Z",
         "referrerUrl": "https://lablab.ai/event",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342421,21 +342494,21 @@
           "alt-svc": "h3=\":443\"; ma=86400",
           "cache-control": "public, max-age=0, s-maxage=86400, stale-if-error=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a61943efb86d565c-LAX",
+          "cf-ray": "a61cfa3f6b7236e7-LAX",
           "content-encoding": "br",
           "content-security-policy": "default-src 'self'; script-src 'self' 'sha256-sg5SZFzxiLxdVUxscHlSjzQa+xmJYjjIM/Z3US2pqZs=' 'sha256-7Q9Y82zfyx7Sp3IZPWbFRlndz1xTvcF8vl/5BelCOTc=' 'sha256-i+L9t/bVTTJdSRvFCoylRQO/mNDn3WKjLbFoZOkZB0k=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-OTPNJR3c6359ZKij6uJxvqljGsBKg0SZen4ZS2Q+Nsc='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://images.starfieldlabs.ai https://storage.googleapis.com/starfield-labs-prod-events-host/variants/ https://storage.googleapis.com/starfield-labs-prod-content-covers/checked/ https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/; media-src 'self' https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/ https://images.starfieldlabs.ai/site/; font-src 'self'; connect-src 'self' https://storage.googleapis.com/starfield-labs-prod-identity/incoming/ https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://storage.googleapis.com/starfield-labs-prod-team-files/incoming/ https://storage.googleapis.com/starfield-labs-prod-judging/incoming/ https://storage.googleapis.com/starfield-labs-prod-events-host/incoming/ https://storage.googleapis.com/starfield-labs-prod-content-covers/incoming/; worker-src starfieldlabs.ai/sw.js starfieldlabs.ai/_next/static/; frame-src 'none'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:43 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:29 GMT",
           "link": "</_next/static/media/archivo_latin_wdth_normal-s.p.1h4hl0m83hjjz.woff2?dpl=12206f3a73b291e6ecb595038b939aae32f95ec7>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </icons/lablab-logo.png>; rel=preload; as=\"image\", </_next/static/chunks/1mp74k8ou34ge.css?dpl=12206f3a73b291e6ecb595038b939aae32f95ec7>; rel=preload; as=\"style\", </_next/static/chunks/2i-4yogzmmbrt.css?dpl=12206f3a73b291e6ecb595038b939aae32f95ec7>; rel=preload; as=\"style\", </_next/static/chunks/1ijcf3w62oq7f.css?dpl=12206f3a73b291e6ecb595038b939aae32f95ec7>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
           "permissions-policy": "accelerometer=(), browsing-topics=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), hid=(), magnetometer=(), microphone=(), midi=(), payment=(), serial=(), usb=()",
           "referrer-policy": "strict-origin-when-cross-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=fkoMo7SrDLqtDlscOYWVEsAYfY%2BPhOtAdUg0iHc5%2Fv5O3GGojzgh%2FGNmkfGV8VGk92UdwxM7iIGHT9lYOg1QEA8%2FU9%2BoFWODjEWLyz83aBLux%2F9npG3LT%2FdD%2FmhEBTF2ULk%3D\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6cJANaZBr83AyYJUIHf5l%2FX%2B4fKBnhk0TJe9QKXujBV62GCLEiI0MJW5vXoZwbEzucmYxiw5sSb%2FAOOWQT2ADjzXC173iNxL1zU8nNkisPlysgIrUujBriw5EfEDibnHjQs%3D\"}]}",
           "server": "cloudflare",
           "strict-transport-security": "max-age=31536000; includeSubDomains",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
           "via": "1.1 google",
-          "x-cloud-trace-context": "774ceb176c0dea114919c88763219720",
+          "x-cloud-trace-context": "2fb748266640c2eff2b6d08cea3d24b6",
           "x-content-type-options": "nosniff",
           "x-robots-tag": "index, follow"
         }
@@ -342452,83 +342525,10 @@
       "title": "AI hackathons | Starfield Labs"
     },
     {
-      "url": "https://hackathon.com/city/romania/bucharest",
-      "crawl": {
-        "loadedUrl": "https://www.hackathon.com/city/romania/bucharest",
-        "loadedTime": "2026-11-28T12:09:44.833Z",
-        "referrerUrl": "https://hackathon.com/city/romania/bucharest",
-        "httpStatusCode": 200,
-        "depth": 0,
-        "contentLengthBytes": 283264,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://www.hackathon.com/city/romania/bucharest",
-        "title": "Find & Organize Hackathons in Bucharest, Romania",
-        "description": "List of upcoming hackathons in Bucharest, Romania",
-        "author": null,
-        "keywords": "hackathon,event,country,Bucharest,Romania",
-        "languageCode": "en",
-        "openGraph": [
-          {
-            "property": "og:title",
-            "content": "Find & Organize Hackathons in Bucharest, Romania"
-          },
-          {
-            "property": "og:url",
-            "content": "https://hackathon.com/city"
-          },
-          {
-            "property": "og:image",
-            "content": "/assets/logo-hackathon-VUXCF66E.png"
-          },
-          {
-            "property": "og:description",
-            "content": "List of upcoming hackathons in Bucharest, Romania"
-          }
-        ],
-        "jsonLd": null,
-        "headers": {
-          "access-control-allow-origin": "https://hackathon.com",
-          "content-encoding": "gzip",
-          "content-security-policy": "base-uri 'self';connect-src 'self' https://stats.g.doubleclick.net https://analytics.google.com https://*.analytics.google.com https://maps.googleapis.com https://places.googleapis.com https://*.googletagmanager.com https://*.google-analytics.com;default-src 'self';font-src 'self' data: https://cdnjs.cloudflare.com https://*.gstatic.com;frame-ancestors 'self';frame-src 'self' https://*.cloudinary.com https://*.googletagmanager.com https://td.doubleclick.net/;img-src 'self' blob: data: https://*.amazonaws.com https://res.cloudinary.com https://cdn.evbuc.com https://img.evbuc.com https://evbdn.eventbrite.com https://www.facebook.com https://*.google.fr https://*.google.com https://*.googleapis.com https://maps.gstatic.com https://*.tinypic.com;media-src 'self' blob:;object-src 'none';script-src 'self' 'unsafe-inline' https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js https://cdnjs.cloudflare.com https://*.cloudinary.com https://connect.facebook.net https://maps.googleapis.com https://*.googletagmanager.com https://*.google-analytics.com https://cdn.jsdelivr.net https://hackathon.us2.list-manage.com;script-src-attr 'self' 'unsafe-inline';style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com https://*.googletagmanager.com https://cdn.jsdelivr.net;worker-src 'self' blob:;form-action 'self';upgrade-insecure-requests",
-          "content-type": "text/html; charset=utf-8",
-          "cross-origin-opener-policy": "same-origin",
-          "cross-origin-resource-policy": "same-origin",
-          "date": "Sat, 28 Nov 2026 12:09:44 GMT",
-          "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "origin-agent-cluster": "?1",
-          "referrer-policy": "no-referrer",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=ZYid9XwgWYpr6j0iywobRoEqm3lryQK5xJtetuT7PWw%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1795867784\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=ZYid9XwgWYpr6j0iywobRoEqm3lryQK5xJtetuT7PWw%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1795867784\"",
-          "server": "Heroku",
-          "strict-transport-security": "max-age=63072000; preload",
-          "vary": "Origin, Accept-Encoding",
-          "via": "2.0 heroku-router",
-          "x-content-type-options": "nosniff",
-          "x-dns-prefetch-control": "off",
-          "x-download-options": "noopen",
-          "x-frame-options": "SAMEORIGIN",
-          "x-permitted-cross-domain-policies": "none",
-          "x-xss-protection": "0"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Upcoming\n2026\n2025\n2024\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\nUpcoming hackathons in Bucharest, Romania \n2015\n2016\n2017\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026\nUpcoming\nThere is no upcoming hackathons found in \"Bucharest, Romania\"",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "Find & Organize Hackathons in Bucharest, Romania\n\n[](https://www.hackathon.com/)\n\nUpcoming202620252024202320222021202020192018201720162015\n\n# Upcoming hackathons in Bucharest, Romania\n\n*   [2015](https://www.hackathon.com/city/romania/bucharest/2015)\n*   [2016](https://www.hackathon.com/city/romania/bucharest/2016)\n*   [2017](https://www.hackathon.com/city/romania/bucharest/2017)\n*   [2018](https://www.hackathon.com/city/romania/bucharest/2018)\n*   [2019](https://www.hackathon.com/city/romania/bucharest/2019)\n*   [2020](https://www.hackathon.com/city/romania/bucharest/2020)\n*   [2021](https://www.hackathon.com/city/romania/bucharest/2021)\n*   [2022](https://www.hackathon.com/city/romania/bucharest/2022)\n*   [2023](https://www.hackathon.com/city/romania/bucharest/2023)\n*   [2024](https://www.hackathon.com/city/romania/bucharest/2024)\n*   [2025](https://www.hackathon.com/city/romania/bucharest/2025)\n*   [2026](https://www.hackathon.com/city/romania/bucharest/2026)\n*   [Upcoming](https://www.hackathon.com/city/romania/bucharest)\n\nThere is no upcoming hackathons found in \"**Bucharest, Romania**\"",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Find & Organize Hackathons in Bucharest, Romania"
-    },
-    {
       "url": "https://asmi.ro/Departamente",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Departamente",
-        "loadedTime": "2026-11-28T12:09:45.560Z",
+        "loadedTime": "2026-11-28T22:58:30.995Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342546,14 +342546,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a61943f7bb607e38-ORD",
+          "cf-ray": "a61cfa4a7d00c4c6-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:45 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:30 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=RzK1qNmfeXjd4dJYgcsvDNTwLlxODCcDy2JULEvwNrm8r%2FEytCp%2F5syd48%2FxSVNMRWitfSIzZrVZx%2B7CFInAXp%2BjGRacRvYf2FfiHdp%2FbwuM5eYL3dBhEKZp\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=E5ZuXlSJoW4Oa6a4g5P0G7hseWZVxjiFhbW5kkD6iHJBWrPp1qsjJ%2BUkqjmubfyCNoZC3dAEN0OX9SwPkiGeXZbUXPETLUgEnkm129W2MFUZgoGPWYZ5Arww\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=579",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=18,cfOrigin;dur=784",
           "vary": "accept-encoding"
         }
       },
@@ -342572,7 +342572,7 @@
       "url": "https://asmi.ro/Studenti",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Studenti",
-        "loadedTime": "2026-11-28T12:09:46.112Z",
+        "loadedTime": "2026-11-28T22:58:31.470Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342590,14 +342590,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a61943fb39b38f4b-ORD",
+          "cf-ray": "a61cfa4d0be9710a-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:46 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:31 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=EYgpVpuytbi60v0FQ4yxaVo2Mk9lZnsiKdwDU%2Fh%2BGNuM4292YTixbSsUp%2B9mh5VBRbWgpd4plWlkWJyN2hgF5lqkNJymSK%2Bj0kQSLxGcLiPqqCnKV77jHTrs\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=DsyM3w0AxylcbZPOnwJEL1qcpHG64iHC7fuTsc2VFhvtYwL%2B4kp38w17NYX2HeI7SA6QKEyYYm7IO71pGPdrc8YbQ4caB2ZmHjMqr3%2BP%2Flc4WkzinSXcMxmS\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=23,cfOrigin;dur=550",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=782",
           "vary": "accept-encoding"
         }
       },
@@ -342613,58 +342613,14 @@
       "title": "Studenti - ASMI"
     },
     {
-      "url": "https://asmi.ro/Elevi",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Elevi",
-        "loadedTime": "2026-11-28T12:09:47.095Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 200,
-        "depth": 1,
-        "contentLengthBytes": 15979,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Elevi",
-        "title": "Elevi - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a61944034d77c173-LAX",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:46 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=o8ZoeDFqSjqKr2keSgbUUpCVH1yg%2FcZ8i20MQoN76r98YlPoB%2BCehvmPXtadRoWWa7rDj9SJNcquUzkETf5Uq3N1ko21b5i3bDFPuFGJfuWubizx9YEIgZPZ\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=14,cfOrigin;dur=191",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Elevi - ASMI\nCaravana Edu\nData evenimentului: 09/03/2025 - 13/03/2025\nE\u0219ti elev de liceu \u0219i nu \u0219tii c\u0103tre ce facultate s\u0103 te \u00eendrep\u021bi? Ei bine, voluntarii ASMI te ajut\u0103 s\u0103 descoperi Facultatea de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti!\nZiua Por\u021bilor Deschise\nData evenimentului: 18/04/2026 - 19/04/2026\nDac\u0103 vrei s\u0103 vezi cu ochii t\u0103i facultatea \u00een care \u00ee\u021bi po\u021bi petrece anii studen\u021biei, te invit\u0103m s\u0103 participi la tururile ghidate, cursurile demonstrative \u0219i prezent\u0103rile ofertei educa\u021bionale din cadrul Zilei Por\u021bilor Deschise. \u00cen tot acest timp, voluntarii ASMI \u0219i profesorii Facult\u0103\u021bii vor fi al\u0103turi de tine pentru a-\u021bi r\u0103spunde la \u00eentreb\u0103ri \u0219i curiozit\u0103\u021bi.\nHello FMI\nData evenimentului: 25/09/2025 - 05/10/2025\n\u201dHello FMI\u201d este o serie de evenimente sociale \u0219i academice organizate de ASMI cu scopul ca noii studen\u021bi s\u0103 se acomodeze c\u00e2t mai repede cu Facultatea \u0219i cu colegii lor. Printre acestea se num\u0103r\u0103 Marea Ie\u0219eal\u0103(serie de jocuri de cunoa\u0219tere prin care s\u0103-\u021bi cuno\u0219ti colegii), Tre' s\u0103 caut (treasure hunt \u00een Bucure\u0219ti), Bumtzi(petrecere de \u00eenceput de an) \u0219i Dialog Deschis(prezentare a celor mai importante aspecte din via\u021ba de student \u0219i sesiune de Q&A cu voluntarii ASMI).\n\u201eR\u0103\u021bu\u0219ca\u201d este proiectul prin care intr\u0103m \u00een contact cu bobocii \u0219i \u00eei introducem \u00een via\u021ba de student al FMI. \u00cenc\u0103 din primele zile, voluntarii asocia\u021biei se integreaz\u0103 cu grupele nou formate, \u0219i \u00eei ghideaz\u0103 c\u0103tre primii pa\u0219i ai studen\u021biei.",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Elevi - ASMI\n\n[![Logo for Caravana Edu](https://asmi.ro/images/CaravanaEducationala2.png)](https://caravana.asmi.ro/)\n\n## Caravana Edu\n\nData evenimentului: 09/03/2025 - 13/03/2025\n\nE\u0219ti elev de liceu \u0219i nu \u0219tii c\u0103tre ce facultate s\u0103 te \u00eendrep\u021bi? Ei bine, voluntarii ASMI te ajut\u0103 s\u0103 descoperi Facultatea de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti!\n\n[![Logo for Ziua Por\u021bilor Deschise](https://asmi.ro/images/zpd.png)](https://asmi.ro/zpd)\n\n## Ziua Por\u021bilor Deschise\n\nData evenimentului: 18/04/2026 - 19/04/2026\n\nDac\u0103 vrei s\u0103 vezi cu ochii t\u0103i facultatea \u00een care \u00ee\u021bi po\u021bi petrece anii studen\u021biei, te invit\u0103m s\u0103 participi la tururile ghidate, cursurile demonstrative \u0219i prezent\u0103rile ofertei educa\u021bionale din cadrul Zilei Por\u021bilor Deschise. \u00cen tot acest timp, voluntarii ASMI \u0219i profesorii Facult\u0103\u021bii vor fi al\u0103turi de tine pentru a-\u021bi r\u0103spunde la \u00eentreb\u0103ri \u0219i curiozit\u0103\u021bi.\n\n![Logo for Hello FMI](https://asmi.ro/images/hellofmi.png)\n\n## Hello FMI\n\nData evenimentului: 25/09/2025 - 05/10/2025\n\n\u201dHello FMI\u201d este o serie de evenimente sociale \u0219i academice organizate de ASMI cu scopul ca noii studen\u021bi s\u0103 se acomodeze c\u00e2t mai repede cu Facultatea \u0219i cu colegii lor. Printre acestea se num\u0103r\u0103 Marea Ie\u0219eal\u0103(serie de jocuri de cunoa\u0219tere prin care s\u0103-\u021bi cuno\u0219ti colegii), Tre' s\u0103 caut (treasure hunt \u00een Bucure\u0219ti), Bumtzi(petrecere de \u00eenceput de an) \u0219i Dialog Deschis(prezentare a celor mai importante aspecte din via\u021ba de student \u0219i sesiune de Q&A cu voluntarii ASMI).\n\n![Logo for R\u0103\u021bu\u0219ca](https://asmi.ro/images/LogoDuckFinal.png)\n\n\u201eR\u0103\u021bu\u0219ca\u201d este proiectul prin care intr\u0103m \u00een contact cu bobocii \u0219i \u00eei introducem \u00een via\u021ba de student al FMI. \u00cenc\u0103 din primele zile, voluntarii asocia\u021biei se integreaz\u0103 cu grupele nou formate, \u0219i \u00eei ghideaz\u0103 c\u0103tre primii pa\u0219i ai studen\u021biei.",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Elevi - ASMI"
-    },
-    {
       "url": "https://asmi.ro/Practica",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Practica",
-        "loadedTime": "2026-11-28T12:09:47.353Z",
+        "loadedTime": "2026-11-28T22:58:32.107Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
-        "contentLengthBytes": 159834,
+        "contentLengthBytes": 159821,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
@@ -342678,14 +342634,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a61943fece031ee0-LAX",
+          "cf-ray": "a61cfa520c1a61c4-ORD",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:47 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:32 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=049BikxTzc5SjT3eOSQDdSLT2SO78YhBVTWKh8NnXJIf0em6q86tAi2ZD%2B5zqCdx3SwlECxhfTqSe2O8zB58gNQr1k3ISjE4XQZKb2tUIQr%2Fo5DQmsknOT2N\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ivyp3iwrUqv4J8%2FNCbtaIbf%2BgpWmzKS%2BA%2Bbl8jkXyo%2Fl6%2BSiXg%2BI4omSxLyBrT%2FcuB9xeks%2F0k3zQjs6zctJ8toPF0nm%2FT2M7RLwUqmOWGtrLooT9ffYwdDD\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=11,cfOrigin;dur=995",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=25,cfOrigin;dur=652",
           "vary": "accept-encoding"
         }
       },
@@ -342704,7 +342660,7 @@
       "url": "https://asmi.ro/Proiecte",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Proiecte",
-        "loadedTime": "2026-11-28T12:09:48.340Z",
+        "loadedTime": "2026-11-28T22:58:32.756Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342722,14 +342678,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a61944092a51c193-PIT",
+          "cf-ray": "a61cfa598d8561bf-ORD",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:48 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:32 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=G8%2BQZKiQ4OrcPUs0EesjM%2B2qMqFLw6RmbpwvCwl0Irbhs35BIqOhsy%2FA6hPs7YRD1BsJsLBX0cZ2Sj9Lo304nd59MSdSWmW2EYoosX5Xu9LkbW2t9liMPN%2FK\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nzu8lwRFvrwbyi4z7bmhgP90kiJXbM53QEnrXsmRhk3cTfGD9EXn%2BMhWqi8usupLLaADXmudP%2BJjowbUk0wTE157swzjioJYSloGfnFaTwz0X2w4z9Kc8U5d\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=14,cfOrigin;dur=525",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=17,cfOrigin;dur=135",
           "vary": "accept-encoding"
         }
       },
@@ -342745,10 +342701,54 @@
       "title": "Proiecte - ASMI"
     },
     {
+      "url": "https://asmi.ro/Elevi",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/Elevi",
+        "loadedTime": "2026-11-28T22:58:33.116Z",
+        "referrerUrl": "https://asmi.ro/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentLengthBytes": 15979,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/Elevi",
+        "title": "Elevi - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a61cfa57491c2e23-LAX",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 28 Nov 2026 22:58:33 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Rk2wH2obr4MXUhRPU5ZYJD41%2BmxKyCNPDsY16M%2BCF1H0htrs8U8Mp9fnrLRoO04W5mvjbFshsxz5%2BFth70luMQJvkmwJYfpsk8XTxDBFdGuWi08OIAeL0kEl\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=31,cfOrigin;dur=778",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Elevi - ASMI\nCaravana Edu\nData evenimentului: 09/03/2025 - 13/03/2025\nE\u0219ti elev de liceu \u0219i nu \u0219tii c\u0103tre ce facultate s\u0103 te \u00eendrep\u021bi? Ei bine, voluntarii ASMI te ajut\u0103 s\u0103 descoperi Facultatea de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti!\nZiua Por\u021bilor Deschise\nData evenimentului: 18/04/2026 - 19/04/2026\nDac\u0103 vrei s\u0103 vezi cu ochii t\u0103i facultatea \u00een care \u00ee\u021bi po\u021bi petrece anii studen\u021biei, te invit\u0103m s\u0103 participi la tururile ghidate, cursurile demonstrative \u0219i prezent\u0103rile ofertei educa\u021bionale din cadrul Zilei Por\u021bilor Deschise. \u00cen tot acest timp, voluntarii ASMI \u0219i profesorii Facult\u0103\u021bii vor fi al\u0103turi de tine pentru a-\u021bi r\u0103spunde la \u00eentreb\u0103ri \u0219i curiozit\u0103\u021bi.\nHello FMI\nData evenimentului: 25/09/2025 - 05/10/2025\n\u201dHello FMI\u201d este o serie de evenimente sociale \u0219i academice organizate de ASMI cu scopul ca noii studen\u021bi s\u0103 se acomodeze c\u00e2t mai repede cu Facultatea \u0219i cu colegii lor. Printre acestea se num\u0103r\u0103 Marea Ie\u0219eal\u0103(serie de jocuri de cunoa\u0219tere prin care s\u0103-\u021bi cuno\u0219ti colegii), Tre' s\u0103 caut (treasure hunt \u00een Bucure\u0219ti), Bumtzi(petrecere de \u00eenceput de an) \u0219i Dialog Deschis(prezentare a celor mai importante aspecte din via\u021ba de student \u0219i sesiune de Q&A cu voluntarii ASMI).\n\u201eR\u0103\u021bu\u0219ca\u201d este proiectul prin care intr\u0103m \u00een contact cu bobocii \u0219i \u00eei introducem \u00een via\u021ba de student al FMI. \u00cenc\u0103 din primele zile, voluntarii asocia\u021biei se integreaz\u0103 cu grupele nou formate, \u0219i \u00eei ghideaz\u0103 c\u0103tre primii pa\u0219i ai studen\u021biei.",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# Elevi - ASMI\n\n[![Logo for Caravana Edu](https://asmi.ro/images/CaravanaEducationala2.png)](https://caravana.asmi.ro/)\n\n## Caravana Edu\n\nData evenimentului: 09/03/2025 - 13/03/2025\n\nE\u0219ti elev de liceu \u0219i nu \u0219tii c\u0103tre ce facultate s\u0103 te \u00eendrep\u021bi? Ei bine, voluntarii ASMI te ajut\u0103 s\u0103 descoperi Facultatea de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti!\n\n[![Logo for Ziua Por\u021bilor Deschise](https://asmi.ro/images/zpd.png)](https://asmi.ro/zpd)\n\n## Ziua Por\u021bilor Deschise\n\nData evenimentului: 18/04/2026 - 19/04/2026\n\nDac\u0103 vrei s\u0103 vezi cu ochii t\u0103i facultatea \u00een care \u00ee\u021bi po\u021bi petrece anii studen\u021biei, te invit\u0103m s\u0103 participi la tururile ghidate, cursurile demonstrative \u0219i prezent\u0103rile ofertei educa\u021bionale din cadrul Zilei Por\u021bilor Deschise. \u00cen tot acest timp, voluntarii ASMI \u0219i profesorii Facult\u0103\u021bii vor fi al\u0103turi de tine pentru a-\u021bi r\u0103spunde la \u00eentreb\u0103ri \u0219i curiozit\u0103\u021bi.\n\n![Logo for Hello FMI](https://asmi.ro/images/hellofmi.png)\n\n## Hello FMI\n\nData evenimentului: 25/09/2025 - 05/10/2025\n\n\u201dHello FMI\u201d este o serie de evenimente sociale \u0219i academice organizate de ASMI cu scopul ca noii studen\u021bi s\u0103 se acomodeze c\u00e2t mai repede cu Facultatea \u0219i cu colegii lor. Printre acestea se num\u0103r\u0103 Marea Ie\u0219eal\u0103(serie de jocuri de cunoa\u0219tere prin care s\u0103-\u021bi cuno\u0219ti colegii), Tre' s\u0103 caut (treasure hunt \u00een Bucure\u0219ti), Bumtzi(petrecere de \u00eenceput de an) \u0219i Dialog Deschis(prezentare a celor mai importante aspecte din via\u021ba de student \u0219i sesiune de Q&A cu voluntarii ASMI).\n\n![Logo for R\u0103\u021bu\u0219ca](https://asmi.ro/images/LogoDuckFinal.png)\n\n\u201eR\u0103\u021bu\u0219ca\u201d este proiectul prin care intr\u0103m \u00een contact cu bobocii \u0219i \u00eei introducem \u00een via\u021ba de student al FMI. \u00cenc\u0103 din primele zile, voluntarii asocia\u021biei se integreaz\u0103 cu grupele nou formate, \u0219i \u00eei ghideaz\u0103 c\u0103tre primii pa\u0219i ai studen\u021biei.",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "Elevi - ASMI"
+    },
+    {
       "url": "https://asmi.ro/Galerie",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Galerie",
-        "loadedTime": "2026-11-28T12:09:48.895Z",
+        "loadedTime": "2026-11-28T22:58:33.983Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342766,14 +342766,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a619440f2ee82bff-ORD",
+          "cf-ray": "a61cfa5efdacacb1-ORD",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:48 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:33 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=I3QrrOHretXrsCKykzmUjf3ttngvxbBurFDgHxUYLvsLn4spj%2Bn3%2BLZmWF5YGtr8UKLZovYs80U4d7rlRS6WC0PaY07EilhjIy1H6qKFbpt7KE1ah%2FzhA6We\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HzSeDgfBt9fzoRItjftyHPljllbmhqg%2FcmPCCiTfK2PQwVKe9BO4yGKuRH0c6eSyJp6IGPWXI%2FHDKrpMwvUhRQ881FF5OHZJrlRFwwCltXm1epWVpQH%2FcX%2FC\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=15,cfOrigin;dur=146",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=11,cfOrigin;dur=518",
           "vary": "accept-encoding"
         }
       },
@@ -342792,7 +342792,7 @@
       "url": "https://asmi.ro/CalendarASMI",
       "crawl": {
         "loadedUrl": "https://asmi.ro/CalendarASMI",
-        "loadedTime": "2026-11-28T12:09:49.169Z",
+        "loadedTime": "2026-11-28T22:58:34.081Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342810,14 +342810,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a619440c48fc999a-LAX",
+          "cf-ray": "a61cfa5d7d1009a8-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:48 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:33 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=8g9LYd95%2BjJuf%2BxCALPnwclZeG4RaL9IF5al2zdkbQodXyN0m7FuXLl1hMQOzvVWrruy0j1atQ81vzi2S%2B1MNxfHffHZc17cjUwruBCdF7i1O3%2B7mJQm0JbE\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=OSN23rAsz%2FpbycdlZsiZbwGou9sgzOcw7d3hcRx3x5KJXhB1Xo%2BYQCMqYrKadRT1u0nLq9e0FyUz9QofXRSu8boxjjEr9%2FS466KEFB0PWGMHwl%2B5H1GmUs7h\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=15,cfOrigin;dur=770",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=17,cfOrigin;dur=768",
           "vary": "accept-encoding"
         }
       },
@@ -342836,7 +342836,7 @@
       "url": "https://asmi.ro/ButonulRosu",
       "crawl": {
         "loadedUrl": "https://asmi.ro/ButonulRosu",
-        "loadedTime": "2026-11-28T12:09:50.183Z",
+        "loadedTime": "2026-11-28T22:58:34.719Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342854,14 +342854,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a619441318e32f3a-LAX",
+          "cf-ray": "a61cfa6569c0c9f5-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:50 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:34 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6E2%2BrVMxk2TC3M3%2BxVIbqfz%2BywgvNxBoxHRDj6KQN%2FxXqFWtULjM7V1fCSdXyrrSue5zyrSl6VzbdODKbEUtUHaMZGalsRa1SU8mZyp04UBxE%2Fkl6A7rIQd%2B\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=e%2BqRvqYqOIZodVwQii%2FORnrlOFA%2BdF7%2BSlTdJB%2FRUt%2Bf2sSq%2Bg%2Fwunb6MzX1dwiVFjKlFZ8sEQGTyr7PpDzcanfLAmNUV%2F7WqZQZPKj%2FOtBFM1fTVc%2FRLfu1\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=20,cfOrigin;dur=772",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=198",
           "vary": "accept-encoding"
         }
       },
@@ -342877,14 +342877,58 @@
       "title": "ButonulRosu - ASMI"
     },
     {
-      "url": "https://asmi.ro/bugs",
+      "url": "https://asmi.ro/scss",
       "crawl": {
-        "loadedUrl": "https://docs.google.com/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/viewform",
-        "loadedTime": "2026-11-28T12:09:50.724Z",
+        "loadedUrl": "https://asmi.ro/scss",
+        "loadedTime": "2026-11-28T22:58:35.646Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
-        "contentLengthBytes": 104230,
+        "contentLengthBytes": 36478,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/scss",
+        "title": "SCSS - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a61cfa693b642c83-ORD",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 28 Nov 2026 22:58:35 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Pat%2BatJxzZ0e2Z0GYi785wfKehswW%2FOkHipFWAC4XnifxTZCI%2FeXJkRSYQwhni6iLfpQnvP2H0tGjF%2B8nnzqO7%2FlfnDzu3tGdrvNmemf4SncfzR%2FtEL%2BNzVd\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=23,cfOrigin;dur=500",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "SCSS - ASMI\nSesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice. \n\u00censcrie-te acum \nInformatic\u0103 \nCryptographic Inventory of Cloud Infrastructure\nInformatic\u0103 sau CTI \nExplicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\nInformatic\u0103 sau CTI \nActive Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\nInformatic\u0103 sau CTI \nAsistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\nMatematic\u0103 sau Informatic\u0103 \nAmplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\nInformatic\u0103 sau CTI \nDetectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\nMatematic\u0103 sau Informatic\u0103 \nGenerarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\nInformatic\u0103 \nPost-Quantum Migration of Cloud Infrastructure\nMatematic\u0103, Informatic\u0103 sau CTI \nGenerarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\nMatematic\u0103 sau Informatic\u0103 \nInferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master \nReinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\nInformatic\u0103 Doar Master \nChoosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\nInformatic\u0103 Doar Master \nModelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute. \nProfesor coordonator: Lect. Dr. Mihai Bucataru \nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice. \nAutor: Daria Mihaela Brosco\u021beanu Profesor coordonator: Radu Tudor Ionescu \nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA. \nAutor: Matei Alexandru Busoiu Profesor coordonator: Lect. Dr. Alexandru Amarioarei \nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq. \nAutor: Radu-Mihai Costache Profesor coordonator: Conf. Denisa Diaconescu \n24.11.2026 - 28.04.2027 \u00censcrieri \nTBA Workshop de preg\u0103tire \nTBA Prezentarea lucr\u0103rilor \nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti? \nPrimul concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bii FMI! Alege o tem\u0103 propus\u0103 de firme partenere sau de facultate, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu de profesori \u0219i reprezentan\u021bi ai companiilor.\nCine poate participa? \nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, indiferent de ciclu de studii: licen\u021b\u0103, masterat sau doctorat. Sunt bineveni\u021bi \u0219i studen\u021bi de la alte Facult\u0103\u021bi!\nC\u00e2nd sunt \u00eenscrierile? \n\u00censcrierile vor fi \u00een perioada 24 noiembrie - 28 aprilie, data evenimentului propriu-zis va fi anun\u021bat\u0103 ulterior .\nCe teme pot alege? \nTemele propuse de firmele partenere: Licen\u021b\u0103 Master & Doctorat SAU Po\u021bi veni cu propria tem\u0103! \nCe este workshop-ul? \nPe la final de februarie: profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u00een edi\u021biile anterioare te \u00eenva\u021b\u0103 cum s\u0103 faci o cercetare!",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# SCSS - ASMI\n\n![Logo SCSS](https://asmi.ro/images/scss/scss_logo.png)\n\n## Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\n\n![Simboluri matematice](https://asmi.ro/images/scss/math_symbols.svg)\n\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice.\n\n[\u00censcrie-te acum](https://forms.gle/Yohc48sHxz65TKht6)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Cryptographic Inventory of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Explicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Active Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Asistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Amplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Detectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Generarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Post-Quantum Migration of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI\n\n### Generarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Inferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master\n\n### Reinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Choosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Modelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\n\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute.\n\nProfesor coordonator: Lect. Dr. Mihai Bucataru\n\nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice.\n\nAutor: Daria Mihaela Brosco\u021beanu Profesor coordonator: Radu Tudor Ionescu\n\nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA.\n\nAutor: Matei Alexandru Busoiu Profesor coordonator: Lect. Dr. Alexandru Amarioarei\n\nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq.\n\nAutor: Radu-Mihai Costache Profesor coordonator: Conf. Denisa Diaconescu\n\n24.11.2026 - 28.04.2027 \u00censcrieri\n\nTBA Workshop de preg\u0103tire\n\nTBA Prezentarea lucr\u0103rilor\n\nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti?\n\nPrimul concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bii FMI! Alege o tem\u0103 propus\u0103 de firme partenere sau de facultate, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu de profesori \u0219i reprezentan\u021bi ai companiilor.\n\nCine poate participa?\n\nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, indiferent de ciclu de studii: licen\u021b\u0103, masterat sau doctorat. Sunt bineveni\u021bi \u0219i studen\u021bi de la alte Facult\u0103\u021bi!\n\nC\u00e2nd sunt \u00eenscrierile?\n\n\u00censcrierile vor fi \u00een perioada 24 noiembrie - 28 aprilie, data evenimentului propriu-zis va fi anun\u021bat\u0103 ulterior .\n\nCe teme pot alege?\n\nTemele propuse de firmele partenere: Licen\u021b\u0103 Master & Doctorat SAU Po\u021bi veni cu propria tem\u0103!\n\nCe este workshop-ul?\n\nPe la final de februarie: profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u00een edi\u021biile anterioare te \u00eenva\u021b\u0103 cum s\u0103 faci o cercetare!",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "SCSS - ASMI"
+    },
+    {
+      "url": "https://asmi.ro/bugs",
+      "crawl": {
+        "loadedUrl": "https://docs.google.com/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/viewform",
+        "loadedTime": "2026-11-28T22:58:35.715Z",
+        "referrerUrl": "https://asmi.ro/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentLengthBytes": 104196,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
@@ -342937,24 +342981,24 @@
           "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
           "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
           "content-encoding": "gzip",
-          "content-security-policy": "require-trusted-types-for 'script';report-uri https://csp.withgoogle.com/csp/docs-tt, base-uri 'self';object-src 'none';report-uri https://csp.withgoogle.com/csp/forms/prod;script-src 'nonce-jSlANtN1kV5FFNJezb3QpA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
+          "content-security-policy": "require-trusted-types-for 'script';report-uri https://csp.withgoogle.com/csp/docs-tt, base-uri 'self';object-src 'none';report-uri https://csp.withgoogle.com/csp/forms/prod;script-src 'nonce-czM8uXXX-jEyP_EYWOUwng' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
           "content-security-policy-report-only": "report-uri https://csp.withgoogle.com/csp/forms/prod;frame-ancestors 'none'",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:50 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:35 GMT",
           "document-policy": "include-js-call-stacks-in-crash-reports",
           "expires": "Mon, 01 Jan 1990 00:00:00 GMT",
           "p3p": "CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"",
           "pragma": "no-cache",
           "referrer-policy": "strict-origin-when-cross-origin",
-          "reporting-endpoints": "default=\"/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/web-reports?bl=apps-forms.freebird_20261115.08_p0&app=27&clss=1&os=9&context=eJwV13lYDQjbBvDjdM5zpwWVaBGnU9GitKjTcrK8abGPzMxp0ZQ2ZRmFsYcJYzdNhmHGZ80eFyaDeRm8mMkSDV4GM4goTVqUORXVd79__K7rvp77-f-5HrMW7TuFQbHT1KA4am5Q7O1hUPS1Niiu9jIoFroZFF7eBkWhj0Exc7BB8WCyQVFFXdMNCnv6Y5lBUU3BGwyKGOrYalB022ZQZJYbFHOpptmgaKO57wyKr2jGyDhFHv2eGKeooH88_lZ20NHLjcpTVF_xVmmkl6OalG9on9875VEyyX-nNKfGaUZlK6nDW5SW9DyjRVlDS9e2KFdRx7VWpVxvVcaXtyon0zrrNuUm6ru7Tdmf1AkdSksyU3QqramyT6eyluIWdCpTaFJRF5N08ryqNPGnPqtMTFxp40sTky306Du96jl1FutVOKpXbQ0OV-2i2d-FqxbRp9nDVJ-Rr9NwVTCtjhmuKqANo4arNpPX4n-pAmjDkAjVZjqUE6E6QePnRqgM5Hk8QuVPr09FqBqpODtSVUJXcyNVZVR-PlL1B1W_ilQ1kG9glCqYnOdHqfxI1xKtGkrKaTEqMzK3GamyoSK7kSo9RqlG0PiJO9UGmnN6p3ox9Xy7U-1Ki0J3qZdTUvMudQadrd-rvkRTK4vUsyhv3H71SvrlzQH1LTrb76D6EpXGH1SXU1DxQbWy5rDajCJHH1GPpXdjj6jbafrDYvUcGpV2TB1LF-bWqH-jZUNr1avp859r1XPpwn9q1b_R67g36ka68P0b9W80sc1c4kh30EKG0urullJAp360lPOUc8pS5tP905byhJxeW4obmfbqJnZ0aUd3uUZenlYSQJ0jrAWR1uJwzFq0NL7EWgxU-Iu17KETzjZylsJ0NtJAE1NtJJGi_uop4-jhWFupoLgFtpJCDgttRUvT9vSS2bTuz16yiWqcestb2jK9t-ygPZ295TDZOtuJE42Ns5Mk-viYnUwiVamdWFDwXnsZRvVrHcRIIwocZQzdG9lHHtLuK33kEBXcd5KthOK-Uv-orzTTwT_7ylF6kdhPVEv7SVd6Z6KRNvoBGtlLJ-I1cpYeZGvk1zMauUVNe53lPX1V4Swb6eOBWplEcYO0kkIR0VqJoeSvtDKFEtdoJY0ay7TyD825pZUFVE7_JdVtrZiUa8WUplMuhXdoJZKswl3Enu4vcJHHtHShi6ygvEUukk8Ji10kmWbec5F5dOewqzyn2TdcZTnt-tpNjlPJn25yjrJc-0sOOajcRUsP1e5SQRfFXUpJurlLN4qwcpcYmkY5NG-Puyyl9AfuMp36V7mLD2kqQ8WXbirC5IMmTCKKw2Q05Z4Ik7nkeTJMBlEe5dOaH8NkI90dp5fH9HCJXp5SzJZw-Yii1wyR8XS561C5QbFXhoqBkq8Mkylk9ftwsafzNcPlKpUPi5Bn1HN2hPShU_Mj5DwNWx4hMRTea4REkk_9CAmiL7wj5b51lJxeFiUXaHVRlBSQPidahtOaOdHyDQUVR8sQ0lREizs5-sSIC817FiNLKaDguQTTyroXsoG8YislgKJaK2UchZa-lFF0ZNMrOUEL6l7JEho9ukomUuXpKnlN7reqxJeK06ulhMIXVUtrUbV02Vctj85Xy1N6FvdaXtLz1hqpocNWf8tJyvP7W5ZTXdbf8uXpWllDQZlvZAj9n75O9tGMT-tkFhVMrRerknqxpxZNgyicGyToswYZQp0ZDYLMBpl4olGe_9YoVVSpfyu1pDv2VvT0fkKTmMQ2SfvxZlGfaJYQn3cylKJpLH1CiZRG2ZRL82gprSRNIed172QmzaM8WknraBNto910gArb3sl35PnwHxlE3-qNso1OXjHKz-T4q1FcaC0VklWpUexpHH1KE68ZJZGm_mWUWXTxuVFKaVSlUWLpAT2l0iqjlNO-aqMcpeBmo1zp1iI36XiPFjlDlgEtYksR71tkNB1WtMpJWtWlVb6m4SatMpIqclvlNZ0--UEukH1quzjTou3tsoy0B9rFk8xOtYs1ld1plzt0uLNdTtIexw45TNEtHTKewo52SgRZj1DAgbJXKPA57W5W4BANalVAR6f2dMF5Sm3vgjWhSmwk94Um8KX921U4RnZNAg29tDFFDZXGmKKMdn8wxQGaMrUrZlBNW1fUU25XMyygLSFm2EGLF5nhS1q0wQzLKb3KDNPooZs5LMeZw4ZWf2uOjXTzhjl-J8MACyRT_wALDKRndy1QTUMrLXCm3QIXqX8nOxpMoXQnxhIPyGpAN9hTs0c3fKCtVd2wi3be744iqq_rDiO1anqgk3YX9UBIWQ8sUlthOTUPssI3flbYSgtjrbCMIlKtEENvrrMntZM1LClkqw2GUF1xTzRTj362sKVd2bY4Tl3ye8GK3j_qhS6Pe6HFvzcUAb1RrLVDCU0-ZodMyhhhjxnkOd8e_hTTYI-PyD3DAd50_7kDnlDSPw5II_M2B9hQzHRHjCWddx-EU2tPJ0T1dkJ5Hyf828UJF6kj0wkmU5xw16ovXtA3vn2xhVqonZIr-iKdTG_3gyXlP-6HtTRBpUEczdNqkEd9ZmrgSvnbNVhL9c80MNKaNxpspExTZ3xO-TbOWE1znZ1h4uoM0OuBzqinq77OuE4r2pyxnnaYa7GfDvlocZwcI7RwpskbXJBNjptc4EKPO1xQQbt6uOIgFUxxxWY6fdcV56hE6YZz_2Pthiv05o4b3lF2QX_k0ve5A7CTVpUNwNe04-4A7KdUX3dkUW2uBxppywoP_EBV6z1QSw-_8cAT-rbIA9tp-TkPrKOkBx5IpYRmDySTZZsHrGldvCcK6EWuJ8bs98QEOlPpifNU-MET39OXQV6oGe6Fero-wwu36XKRF65Rit9A-Pl6I4Q2BXljGxmjvBG10RtjKJWyKIfm0hJaQftdffATrf7WBwVk9B-ED_RPui_ek8NzX2jJ8b0vXOiuvx8e08wtfphLxvN-6KT0136YRkea_HDZ6IdSetLuhxf0OMAfz6hhsD9aSK_zRwR9VuGPDGqt8UcHjQwOwARKonS69EUAti0JwA4KaAtAMDltHQwt6W8MxghqeT8Yig-cKQLhQZ9YBiKR6roFopm6dQ9ET9L1DYT34ED4U-z0QCRQzaZANNCo0kCMp4hHgYihBPMgpNLT3kF4RT-7BOESHc8NgtO-ILhQzdUg1NPwLjpE0XwzHfLI3VOHQTQnVodFVJamw3-p3yEd3OhKiQ7XyPGMDhpqatKhlXZ26FBELm7B6OEXDFsyCwuGFX0eGYw5NPWzYOTQgYPBMH0ZjBGNwdjZFIxnihC8Io2EwI2Kw0NQQoXZIdhHAUtDEEq5dSHoZR0KR6oNDEUT7ZoUiv00oSgUBjp9LBQXKPdOKE6ODMMZip4ahjF05VAYblDl4TDUUElZGH4mnUIPG34vdlRtqccb8rfVI5SuOOtxjYa56pHmrkfnbD1Uc_RYka_HetLc08ONev6lhz0lvuIeHesejh8pKzwcik_CoabttJsCmw0Ioy8WxeHmkTjco86TcbD5MQ6hN-Ow9Pc4rCKL5jgUauNxVBcPi3nxsKLp--KRS32uxUNLbXXxUNXHo64lHk1kUCRgEl20SUDORwlYRl7JCfCllvQEtFPBkgRsodKrCSijvIcJWE636hJwn6x7JsKOxhUl4mOyOpuI3rS4NRHJjpMw8PYkBNBJuyS0UDslDkzCZFo5Iwnr6NfcJNykqCdJGEPjNMmYSNeTk_GIytYn4y7VhqfgLdkUpsCRiren4AQl3UlBKrn-lQJP-qEuBbvpMB2nn96m4Bz9GjQZN2ne5lTk0Ve0njbTD2Q-Lo13Ng26j9IwlOonpMFIgbFpCKev6bv_5Zdp-Bcdb03DTzS7LQ0LaNvkdOymx-vS8Yz67EmHCy2-nY58OlabjhIa25SOifTLkgxUXM1AFaU1ZmAaLeyeiXwqoYt0KjcTF2jS0kykUr9NmVDvnwIL2nBvCsbsyUIsRV_Iwlja9UcW9tH9qiz8SZebsnCDnqqy8ZK6O2TDlib2z0Y8eW3Ihj990T4N1hamG9cc-UN6lJd8KFQ6mH6anTEvauasGVrt5Jyc2d6ZjLN9MmdlZKRmz0pP9vf1D_Lz8wv08Q1OzvH9f1iTItM&build-label=apps-forms.freebird_20261115.08_p0&imp-sid=CLGv4e3QqpgDFZnPcAIdEz8jgQ&is-cached-offline=false&wcrumsspbp=true\"",
+          "reporting-endpoints": "default=\"/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/web-reports?bl=apps-forms.freebird_20261115.08_p0&app=27&clss=1&os=9&context=eJwV13lYDYjXB_Drdu_5po1KtHK7FRXSom7LzTJpsY_MzG2R0qYsozD2MGEwlmlsw_Bas8cTk8G8jPEbZrI0DH4MZhBRmjYqt6J6v-8fn-c5z_ecv895jlmDtllhUOwxNShOmBsUB7obFL1tDIqrPQ2KRR4GRf-BBsUmH4Ni1mCD4sEUg6KSuqYbFA7013KDooqCNxgUMdSx3aCw2mFQZN42KOZRdZNB0Ubzmg2Kr2jmyDhFHv2ZGKcop3de_yo76MSvb5RnqL78rdJIL0c1KmvpoF-z8gSZ5DcrzenNdKOyldThLUpLep7RoqymZV-3KFdTx7VWpVxvVcbfblVOoXU2bcrN1Htfm7IvqRM6lJZkpuhU2lCFc6eyhuIWdipTaFJhF5N08r6qNPEn59UmJu608aWJyTZ69J1e9Zy6ntCrrGl7cLhqL835Lly1mD7LHqaaTH1dhqt8aE3McFUBbRg1XLWV-i_5SBVAG4ZEqLbS0ZwI1SkaPy9CZSDv4giVP70-E6F6Q0XZkaoSupobqSqj2xcjVX9R1atIVQP5Bkapgsl1QZTKj3Qt0aqh1DItRqWYHqMytx2psqVC-5EqPUapRtD4iXvUBpp7do96CfV4u0ftTotD96pXUFLTXnUGna8_oL5M0yoK1bMpb9wh9Sr6ufaw-g863-eI-jKVxh9R36agoiNqZfUxtRlFjj6uHkvNY4-r22nGwyL1XBqVdlIdS5fmVat_p-VDa9Rr6POfatTz6NJ_atS_0-u4WvUbuvR9rfp3im8zl8mkO2IhQ2lNN0spoDM_WMpFyjljKQvo_llLeUL9XlvKIDLtaSX2dHl3N7lGnSNsBJE24njSRrQ0vsRGDLTpZxvZT6dcbeU8-elspYEmptpKIkX900PG0cOxdlJOcQvtJIUcF9mJlqbv7ylz6OzjnnKJ1v3dUzZTtUsveUvbZvSS3bS_s5ccIztXe3GhsXH2kkSfnLSXSaQqtRcLCj7gIMOo_mtHMdKIAicZQ_dGOstD2nfFWY5SwX0X2U4o6i31j3pLEx35u7ecoBeJfUS1rI90pWYTjbTRTmjkAJ2K18h5epCtkd_OaeQPajzgKu_pq3JX2UifDNDKJIobpJUUiojWSgwlf6WVqZS4Vitp9KZMK-9o7h9aWUi36b-kuqUVk9taMaUZlEvhHVqJJOtwN3Gg-wvd5DEtW-QmKylvsZvkU8ISN0mmWffcZD7dOeYuz2nODXdZQXu_8ZBiKvnbQy5QlntfySFHlado6aHaU8rpF_GUUhIrT7GiCGtPiaHplEPz93vKMkp_4CkzqG-lp_iQpiJUfOmmIkw-aMIkoihMRlPuqTCZR96nw2QQ5VE-rf0hTDbS3XF6eUwPl-rlKcVsC5ePKXrtEBlPv3YdKjco9spQMVDylWEylaz_HC4OdLF6uFyl28Mi5Bn1mBMhznRmQYRcpGErIiSGwnuOkEjyqR8hQfTFwEi5bxMlZ5dHySVaUxglBaTPiZbhtHZutHxLQUXRMoQ05dHiSU4-MeJG85_FyDIKKHguwbSq7oVsoP6xFRJAUa0VMo5CS1_KKDq--ZWcooV1r2QpjR5dKROp4mylvCbPPyrFl4rSq6SEwhdXSWthlXQ5WCWPLlbJU3oW91pe0vPWaqmmY9b_ymnK8_tXVlBd1r_y5dkaWUtBmbUyhP5HXycHaeZndTKbCqbVi3VJvThQi6ZBFK4NEjS5QYZQZ0aDILNBJp56I89_fyOVVKF_KzWkO_lW9PR-QqOYxDZKe3GTqE81SYhPswylaBpLn1IipVE25dJ8WkarSLOJeV2zzKL5lEeraB1tph20jw7TprZm-Y68H76TQbRFb5QddPqKUX4ip9-M4kZbaBeh1CjdaBx9RhOvGSWRpv1jlNn0y3OjlNKoCqPE0gN6SqWVRrlNB6uMcoKCm4xyxapFblJx9xY5R5YBLWJHEe9bZDQdU7TKaVrdpVW-oeEmrTKSynNb5TWdPf1BLpFDaru40uJd7bKctIfbxZvMzrSLDZXdaZc7dKyzXU7TfqcOOUbRLR0ynsJOdEoE2YxQwJGyVyrwOe1rUuAoDWpVQEdn9nfBRUpt74K1oUpsJM9FJvClQ7tUOEn2jQINvbQ1RTWVxpiijPZ9MMVhmjqtK2ZSdVtX1FNuVzMspG0hZthNSxab4UtavMEMKyi90gzT6aGHOSzHmcOW1mwxx0a6c8McD8jQzwLJ1DfAAgPo2V0LVNHQCgv8p90C16lvJ3s0mELpTowlHpB1Pys4UJOXFT7Q9kor7KUhE7shkvbc74ZCqq_rBiO1arqjk_YVdkdIWXfkqq2xkJoGWeNbP2tsp0Wx1lhOEanWiKFX161RQ2oXG1hSyHZbDKG6oh5oou597GBHe7PtUExd8nvCmt4_6okuj3uixb8XFAG9UKS1RwlNOWmPTMoY4YCZ5L3AAf4U0-CAj8kzwxED6f5zRzyhpHeOSCPzNkfYUswMJ4wl3UBnhFNrDxdE9XLBbWcX_K-bC36hjkwXmEx1wV3r3nhB3_r2xjZqoXZKLu-NdDK91QeWlP-4D76mCSoN4mi-VoM8cp6lgTvl79Lga6p_poGR1tZqsJEyTV3xOeXbumINzXN1hYm7K0CvB7iinq76uuI6rWxzxXraba7FITrqo0UxOUVo4UpTNrghm5w2u8GNHne4oZz2dnfHESqY6o6tdPauOy5QidIDF_6fjQeuUO0dDzRTdkFf5NL3uf2wh1aX9cM3dORuPxRTqq8nsqgm1wtvaNtKL-ykyvVeqKGH33rhCW0p9MIuWnHBC-so6YEXUumTJi_Ek2WbF2xoXbw3CuhFrjfGHPLGBDpX4Y2LtOmDN76nL4P6o3p4f9TT9Zn9cYt-LeyPa5TiNwB-vgMRQpuDBmIHGaMGImrjQIyhVMqiHJpHS2klHXL3wY-0ZosPCsjoPwgf6F26L96T43NfaMnpvS_c6K6_Hx7TrG1-mEfGi37opPTXfphOxxv98KvRjyvSD0_a_fCCHgf44xk1DPZHC-l1_oigyeX-yKDWan900MjgAEygJEqny18EYMfSAOymgLYABJPL9sHQkv7GYIyglveDofjATBEIL_rUMhCJVGcViCay6haIHqTrHYiBgwPhT7EzApFA1ZsD0UCjSgMxniIeBSKGEsyDkEpPewXhFf3kFoTLVJwbBJeDQXCj6qtBqKfhXXSIogVmOuSRq7cO_WhurA6LqSxNh_-S_VEdetOVEh2ukdM5HTTU2KhDK-3p0KGQ3DyC0d0vGHZkFhYMa_o8MhhzadrkYOTQ4SPBMH0ZjBFvgrGnMRiVihDUkkZC4EFF4SEooU3ZIThIActCEEq5dSHoaRMKJ6oJDEUj7Z0UikM0oTAUBjp7MhSXKPdOKE6PDMM5ip4WhjF05WgYblDFsTBUU0lZGH4inUIPW34x9lRlqUct-dvpEUpXXPW4RsPc9Ujz1KNzjh6quXqszNdjPWnu6eFBPf7Rw4ESX3GOTnYLxw-UFR4OxafhUNMu2kf6JgM-oi8Wx-Hm8Tjco87TcbD9IQ6hN-Ow7M84rCaLpjhs0sbjhC4eFvPjYU0zDsYjl5yvxUNLbXXxUNXHo64lHo1kUCRgEv1im4CcjxOwnPonJ8CXWtIT0E4FSxOwjUqvJqCM8h4mYAVdqUvATbLpkQh7GleYiE_I-nwietGS1kQkO03CgFuTEECn7ZPQQu2UOCAJU2jVzCSso99yk3CTop4kYQyN0yRjIl1PTsYjKlufjLtUE56Ct2S7KQVOVLQrBaco6U4KUsn9nxR40866FOyjY1RMP75NwQX6LWgKbtL8ranIo69oPW2lnWQ-Lo33Ng26j9MwlF5OSEMtfRObhu8o_GUaPqLi1jT8SHPa0rCQdkxJxz56vC4dz8h5fzrcaMmtdOTTyZp0lNDYxnRMpJ-XZqD8agYqKe1NBqbTom6ZyKcS-pnO5GbiEk1alolU6rM5E-pDU2FBG-5NxZj9WYil6EtZGEt7_8rCQbpfmYW_6WZjFu7RU1U2XtLEvtmIJ_cN2fCmL9qnw8bCdOf5E39J9-Xr7mxVOpp-lp0xP2rW7Jla7ZScnDkDM1nO8cmcnZGRmj07Pdnf1z_Iz88v0Mc3ODnH9_8AV6IjAA&build-label=apps-forms.freebird_20261115.08_p0&imp-sid=CKCO0-7hq5gDFUqbOQkdESQnng&is-cached-offline=false&wcrumsspbp=true\"",
           "server": "GSE",
           "x-content-type-options": "nosniff",
           "x-robots-tag": "noindex, nofollow, nosnippet",
           "x-xss-protection": "1; mode=block",
           "set-cookie": [
-            "S=spreadsheet_forms=-yWbym9kCh4p2zCjjmAIles-GFYMWbrWniPcXH9o0UM; Domain=.docs.google.com; Expires=Sat, 28-Nov-2026 13:09:50 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
-            "COMPASS=spreadsheet_forms=CjIACWuJV7Ju1FJWZSIVd-DSzmj7EW5l_xCPk3aBLt2Hx8HPj-cRYtpS_5GRNFPHrDQ74RCepavYBho0AAlriVcEYfh2pKKbB_-H8wbTkVjVXF6EiakiRgnT1xqFE85_z6hj76ZpotzjcsPJpLXGlg==; Domain=.docs.google.com; Expires=Sat, 28-Nov-2026 13:09:50 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
-            "NID=CukBCAESmwEBM9Agl6JYSGXkaOXWmOQUMvVZ2IV0fFuHiqJdYZiF9puDa1cDkzmI7RD-KOiLg6MwW9G-CPyDDZ9G4p-4nD0oa3QYe5n5r82LpZi8Fa-XdjDaddIn1WPMLrUEEIiwURPzpLtkZ_ZpYjdNqVuCBvCtez7Nmjk9-B6JyjkXXu1rx5U-0WZOzJKKuusS4kC3t5HRjy1VWhz9QMyFcCgBMkUBcEpCz4wSU3NMM7GV0i4BaIfa5tojPGgxcQjJfQv58MyLx2dR9nU-ve3o2sP9Z4nFL4qVo9Mr_T5GOkp0yDRXsWQUOAQ; expires=Sun, 30-May-2027 12:09:50 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none"
+            "S=spreadsheet_forms=yy4lMh9MOWqTlKCZxH6WxRYHgSmb3pAEaGqmyDK0q3E; Domain=.docs.google.com; Expires=Sat, 28-Nov-2026 23:58:35 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
+            "COMPASS=spreadsheet_forms=CjIACWuJV9Mr6TDvw7EZ021zATWxGaTQUFKcE65iXiUtEYENpINPDaf-JxzwADjvEtpN5RCr1a3YBho0AAlriVe4gaeR0SCaw06M-4haYQKyd5Ot1KNRzTvBz32wOVNBR9AKl7A2_BvXpjXJ4BjFbQ==; Domain=.docs.google.com; Expires=Sat, 28-Nov-2026 23:58:35 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
+            "NID=CuoBCAESnAEBM9Agl9LLJIOzif5f9R-L2tNGsW2m6mCPFSw0WcliJiI5T2Ymeu1_-O8nVhIRZaFdQA91AJNGG6h3a24rz0cz7SEuL6x1jrRDn4lk7j0odXFnqDUR0ISCfkaAEKjrjZO-YImBjYHucb0EttgPJ-4fgzaMBLHEfczqfMMw-77UwsvOoYd1EyrYzjU-F38Pss2nN2YzzpGE00w22IooATJFAXBKQs8CDSgSai4KlHJsOrGzfYuvh6H0xMvTKja29Ryjxl7HKffF3_oaEYk7ZsUoK3iutsCxJLJfhGnCRsxJH_MPjlAP; expires=Sun, 30-May-2027 22:58:35 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none"
           ]
         }
       },
@@ -342970,54 +343014,10 @@
       "title": "TECH GROUP ASMI - Bug Report"
     },
     {
-      "url": "https://asmi.ro/scss",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/scss",
-        "loadedTime": "2026-11-28T12:09:51.040Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 200,
-        "depth": 1,
-        "contentLengthBytes": 36478,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/scss",
-        "title": "SCSS - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a619441b6a02a8ca-LAX",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:50 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cSx3FeH%2Bkkyy%2FQhERgnX515SC0wgmfdp7LXH5c5lT27MYcDLb6pMmO6DjiSKQaYLiwl2Ubyah8OeHM2TU%2BJfP9omwbMfAFuW9bAGMigXWyoGBk2Ra9KCrlqm\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=12,cfOrigin;dur=205",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "SCSS - ASMI\nSesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice. \n\u00censcrie-te acum \nInformatic\u0103 \nCryptographic Inventory of Cloud Infrastructure\nInformatic\u0103 sau CTI \nExplicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\nInformatic\u0103 sau CTI \nActive Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\nInformatic\u0103 sau CTI \nAsistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\nMatematic\u0103 sau Informatic\u0103 \nAmplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\nInformatic\u0103 sau CTI \nDetectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\nMatematic\u0103 sau Informatic\u0103 \nGenerarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\nInformatic\u0103 \nPost-Quantum Migration of Cloud Infrastructure\nMatematic\u0103, Informatic\u0103 sau CTI \nGenerarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\nMatematic\u0103 sau Informatic\u0103 \nInferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master \nReinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\nInformatic\u0103 Doar Master \nChoosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\nInformatic\u0103 Doar Master \nModelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute. \nProfesor coordonator: Lect. Dr. Mihai Bucataru \nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice. \nAutor: Daria Mihaela Brosco\u021beanu Profesor coordonator: Radu Tudor Ionescu \nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA. \nAutor: Matei Alexandru Busoiu Profesor coordonator: Lect. Dr. Alexandru Amarioarei \nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq. \nAutor: Radu-Mihai Costache Profesor coordonator: Conf. Denisa Diaconescu \n24.11.2026 - 28.04.2027 \u00censcrieri \nTBA Workshop de preg\u0103tire \nTBA Prezentarea lucr\u0103rilor \nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti? \nPrimul concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bii FMI! Alege o tem\u0103 propus\u0103 de firme partenere sau de facultate, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu de profesori \u0219i reprezentan\u021bi ai companiilor.\nCine poate participa? \nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, indiferent de ciclu de studii: licen\u021b\u0103, masterat sau doctorat. Sunt bineveni\u021bi \u0219i studen\u021bi de la alte Facult\u0103\u021bi!\nC\u00e2nd sunt \u00eenscrierile? \n\u00censcrierile vor fi \u00een perioada 24 noiembrie - 28 aprilie, data evenimentului propriu-zis va fi anun\u021bat\u0103 ulterior .\nCe teme pot alege? \nTemele propuse de firmele partenere: Licen\u021b\u0103 Master & Doctorat SAU Po\u021bi veni cu propria tem\u0103! \nCe este workshop-ul? \nPe la final de februarie: profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u00een edi\u021biile anterioare te \u00eenva\u021b\u0103 cum s\u0103 faci o cercetare!",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# SCSS - ASMI\n\n![Logo SCSS](https://asmi.ro/images/scss/scss_logo.png)\n\n## Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\n\n![Simboluri matematice](https://asmi.ro/images/scss/math_symbols.svg)\n\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice.\n\n[\u00censcrie-te acum](https://forms.gle/Yohc48sHxz65TKht6)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Cryptographic Inventory of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Explicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Active Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Asistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Amplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Detectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Generarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Post-Quantum Migration of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI\n\n### Generarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Inferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master\n\n### Reinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Choosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Modelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\n\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute.\n\nProfesor coordonator: Lect. Dr. Mihai Bucataru\n\nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice.\n\nAutor: Daria Mihaela Brosco\u021beanu Profesor coordonator: Radu Tudor Ionescu\n\nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA.\n\nAutor: Matei Alexandru Busoiu Profesor coordonator: Lect. Dr. Alexandru Amarioarei\n\nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq.\n\nAutor: Radu-Mihai Costache Profesor coordonator: Conf. Denisa Diaconescu\n\n24.11.2026 - 28.04.2027 \u00censcrieri\n\nTBA Workshop de preg\u0103tire\n\nTBA Prezentarea lucr\u0103rilor\n\nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti?\n\nPrimul concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bii FMI! Alege o tem\u0103 propus\u0103 de firme partenere sau de facultate, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu de profesori \u0219i reprezentan\u021bi ai companiilor.\n\nCine poate participa?\n\nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, indiferent de ciclu de studii: licen\u021b\u0103, masterat sau doctorat. Sunt bineveni\u021bi \u0219i studen\u021bi de la alte Facult\u0103\u021bi!\n\nC\u00e2nd sunt \u00eenscrierile?\n\n\u00censcrierile vor fi \u00een perioada 24 noiembrie - 28 aprilie, data evenimentului propriu-zis va fi anun\u021bat\u0103 ulterior .\n\nCe teme pot alege?\n\nTemele propuse de firmele partenere: Licen\u021b\u0103 Master & Doctorat SAU Po\u021bi veni cu propria tem\u0103!\n\nCe este workshop-ul?\n\nPe la final de februarie: profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u00een edi\u021biile anterioare te \u00eenva\u021b\u0103 cum s\u0103 faci o cercetare!",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "SCSS - ASMI"
-    },
-    {
       "url": "https://asmi.ro/Articole",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Articole",
-        "loadedTime": "2026-11-28T12:09:53.295Z",
+        "loadedTime": "2026-11-28T22:58:43.572Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -343035,14 +343035,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a61943fb8f8e5535-LAX",
+          "cf-ray": "a61cfa4e19b0979e-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sat, 28 Nov 2026 12:09:46 GMT",
+          "date": "Sat, 28 Nov 2026 22:58:32 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=dS7Z38gMScVdPk1zqu%2BuGrOYKg5Wdg7z6%2FPUHnUeB3iog3iyRKn63%2BK5UPQNjJCr%2BXR1rTyutOrK7OGYcwMjUkhvrfYBQ68%2BxBVdXZDKx%2BW0YAZhmYtvEkch\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2F8q2x70ITdRyTcoufEkJl1ePRCEPO%2BUaxhyoGIPrtrZTzJf3iScP5z15TBHx7VXzI27QoSfL2TpjzLBF%2Fqj85H4Q6R1WdEUiOkQvlWon54b93%2BDt4gZpaPWv\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=15,cfOrigin;dur=1401",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=6,cfOrigin;dur=1510",
           "vary": "accept-encoding"
         }
       },
