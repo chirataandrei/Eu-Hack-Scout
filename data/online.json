@@ -1,57 +1,6 @@
 {
-  "updated_at": "2026-11-29T14:01:04.484429+00:00",
+  "updated_at": "2026-11-30T16:39:56.360564+00:00",
   "hackathons": [
-    {
-      "name": "Creators AI Winter Challenge",
-      "organizer": "Creators AI ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "source": "devpost",
-      "location": "Online",
-      "format": "online",
-      "start_date": "2026-11-19",
-      "end_date": "2026-11-29",
-      "registration_deadline": "2026-11-29",
-      "tags": [
-        "Enterprise",
-        "Fintech",
-        "Productivity"
-      ],
-      "uid": "hk:c9ed221511fedb64"
-    },
-    {
-      "name": "HACKRISE'26",
-      "organizer": "Mulearn MBCCET ",
-      "url": "https://hackrise-26.devpost.com/",
-      "source": "devpost",
-      "location": "Online",
-      "format": "online",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "registration_deadline": "2026-11-29",
-      "tags": [
-        "DevOps",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "uid": "hk:83068dcdff0e1a08"
-    },
-    {
-      "name": "STEM2Connect AI Hackathon",
-      "organizer": "STEM2Connect",
-      "url": "https://stem2connect-online-hackathon.devpost.com/",
-      "source": "devpost",
-      "location": "Online",
-      "format": "online",
-      "start_date": "2026-10-17",
-      "end_date": "2026-11-29",
-      "registration_deadline": "2026-11-29",
-      "tags": [
-        "Beginner Friendly",
-        "Education",
-        "Web"
-      ],
-      "uid": "hk:745a7f9da464ac50"
-    },
     {
       "name": "#BuildHybridAI 2026",
       "organizer": "Google",
@@ -138,21 +87,21 @@
       "uid": "hk:4ff901867dda16fb"
     },
     {
-      "name": "CSC Winter Sparkathon",
-      "organizer": "The Webb Schools CSC",
-      "url": "https://csc-winter-sparkathon.devpost.com/",
+      "name": "Creators AI Winter Challenge",
+      "organizer": "Creators AI ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
       "source": "devpost",
       "location": "Online",
       "format": "online",
-      "start_date": "2026-10-29",
+      "start_date": "2026-11-19",
       "end_date": "2026-11-30",
       "registration_deadline": "2026-11-30",
       "tags": [
-        "Beginner Friendly",
-        "Open Ended",
-        "Social Good"
+        "Enterprise",
+        "Fintech",
+        "Productivity"
       ],
-      "uid": "hk:7258d88f2b267830"
+      "uid": "hk:c9ed221511fedb64"
     },
     {
       "name": "IdeaLab Hacks",
@@ -172,19 +121,6 @@
       "uid": "hk:e248c1fb1bea89c4"
     },
     {
-      "name": "Ideathon: Idea to Prototyping Challenge",
-      "organizer": "Indian Institute of Technology (IIT), Bombay",
-      "url": "https://unstop.com/hackathons/ideathon-idea-to-prototyping-challenge-iit-bombay-1823841",
-      "source": "unstop",
-      "location": "Mumbai",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-11-30",
-      "registration_deadline": "2026-11-30",
-      "tags": [],
-      "uid": "hk:680707af574cda8e"
-    },
-    {
       "name": "National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc",
       "organizer": "AWS SBG COMSATS Sahiwal",
       "url": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
@@ -200,23 +136,6 @@
         "Productivity"
       ],
       "uid": "hk:080c835eb5ed6031"
-    },
-    {
-      "name": "OBSCURA: Satellite AI Research Challenge",
-      "organizer": "BTAJI CREW",
-      "url": "https://obscura.devpost.com/",
-      "source": "devpost",
-      "location": "Online",
-      "format": "online",
-      "start_date": "2026-11-18",
-      "end_date": "2026-11-30",
-      "registration_deadline": "2026-11-30",
-      "tags": [
-        "Education",
-        "Machine Learning/AI",
-        "Social Good"
-      ],
-      "uid": "hk:80e37b0a217c8923"
     },
     {
       "name": "VIT Bhopal University to Host Health Hackathon 3.0 in January 2027",
@@ -281,6 +200,19 @@
         "Open Ended"
       ],
       "uid": "hk:136a0706aeb30405"
+    },
+    {
+      "name": "Java Coding Assessment 01-12-2026",
+      "organizer": "Aditya University",
+      "url": "https://unstop.com/hackathons/java-coding-assessment-01-12-2026-aditya-university-1836060",
+      "source": "unstop",
+      "location": "online",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2026-12-01",
+      "registration_deadline": "2026-12-01",
+      "tags": [],
+      "uid": "hk:606b91267b677cf7"
     },
     {
       "name": "thanksgiving thank you hackathon",
@@ -360,6 +292,21 @@
       "uid": "hk:aab51bb52a51122e"
     },
     {
+      "name": "EAS5440 Technology Innovation & Entrepreneurship (Fall 2026)",
+      "organizer": "University of Penn",
+      "url": "https://eas5440-2630.devpost.com/",
+      "source": "devpost",
+      "location": "Online",
+      "format": "online",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-03",
+      "registration_deadline": "2026-12-03",
+      "tags": [
+        "Education"
+      ],
+      "uid": "hk:3f5cb61f17be1d8f"
+    },
+    {
       "name": "Fanshawe Hacks",
       "organizer": "club",
       "url": "https://fanshawe-hacks.devpost.com/",
@@ -403,6 +350,19 @@
         "Machine Learning/AI"
       ],
       "uid": "hk:10f09e6f0df98f69"
+    },
+    {
+      "name": "Divergent Merch Design Challenge",
+      "organizer": "Divergent Classes",
+      "url": "https://unstop.com/hackathons/divergent-merch-design-challenge-divergent-classes-1814036",
+      "source": "unstop",
+      "location": "online",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2026-12-04",
+      "registration_deadline": "2026-12-04",
+      "tags": [],
+      "uid": "hk:e8df6b9c5e491054"
     },
     {
       "name": "Kiroween 2026",
@@ -466,6 +426,23 @@
       "uid": "hk:c2bc4ec64e822219"
     },
     {
+      "name": "STEM2Connect AI Hackathon",
+      "organizer": "STEM2Connect",
+      "url": "https://stem2connect-online-hackathon.devpost.com/",
+      "source": "devpost",
+      "location": "Online",
+      "format": "online",
+      "start_date": "2026-10-17",
+      "end_date": "2026-12-04",
+      "registration_deadline": "2026-12-04",
+      "tags": [
+        "Beginner Friendly",
+        "Education",
+        "Web"
+      ],
+      "uid": "hk:745a7f9da464ac50"
+    },
+    {
       "name": "Artificiathon 2026",
       "organizer": "Monta Vista ",
       "url": "https://artificiathon-2026.devpost.com/",
@@ -479,19 +456,6 @@
         "Machine Learning/AI"
       ],
       "uid": "hk:0193ddef309ba710"
-    },
-    {
-      "name": "AgentX",
-      "organizer": "AI Academia",
-      "url": "https://unstop.com/hackathons/agentx-ai-academia-1824377",
-      "source": "unstop",
-      "location": "online",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-06",
-      "registration_deadline": "2026-12-06",
-      "tags": [],
-      "uid": "hk:5c242dd9fe980895"
     },
     {
       "name": "NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuroscience",
@@ -666,32 +630,6 @@
         "Web"
       ],
       "uid": "hk:3031ea6182be66ee"
-    },
-    {
-      "name": "CodeEncoders India 2026 — National Hackathon",
-      "organizer": "WeCodeCoders",
-      "url": "https://unstop.com/hackathons/codeencoders-india-2026-national-hackathon-wecodecoders-1823739",
-      "source": "unstop",
-      "location": "online",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-09",
-      "registration_deadline": "2026-12-09",
-      "tags": [],
-      "uid": "hk:dad17b36a59110de"
-    },
-    {
-      "name": "Hack for Good: Open Innovation Hackathon",
-      "organizer": "ICFAI Business School (IBS), Hyderabad",
-      "url": "https://unstop.com/hackathons/hack-for-good-open-innovation-hackathon-ibs-hyderabad-1828382",
-      "source": "unstop",
-      "location": "Hyderabad",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-09",
-      "registration_deadline": "2026-12-09",
-      "tags": [],
-      "uid": "hk:9e475e6553bc55a9"
     },
     {
       "name": "PromptWarsXSyntaxSquad",
@@ -881,17 +819,17 @@
       "uid": "hk:24a52961e93a4f48"
     },
     {
-      "name": "Infriqa Design. Build. Operate. Challenge",
-      "organizer": "Infriqa",
-      "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
+      "name": "Hack for Good: Open Innovation Hackathon",
+      "organizer": "ICFAI Business School (IBS), Hyderabad",
+      "url": "https://unstop.com/hackathons/hack-for-good-open-innovation-hackathon-ibs-hyderabad-1828382",
       "source": "unstop",
-      "location": "online",
+      "location": "Hyderabad",
       "format": "online",
       "start_date": null,
       "end_date": "2026-12-11",
       "registration_deadline": "2026-12-11",
       "tags": [],
-      "uid": "hk:7c183b5eeaffecdf"
+      "uid": "hk:9e475e6553bc55a9"
     },
     {
       "name": "Relate by Neo4j Hackathon",
@@ -967,19 +905,6 @@
       "uid": "hk:ee0199088f30d35b"
     },
     {
-      "name": "KITE Winter Innovation Expedition – National-Level Innovation Challenge",
-      "organizer": "K.S. Rangasamy College Of Technology (KSRCT), Namakkal",
-      "url": "https://unstop.com/hackathons/kite-winter-innovation-expedition-national-level-innovation-challenge-ks-rangasamy-college-of-technology-ksrc-1820425",
-      "source": "unstop",
-      "location": "Tiruchengode",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-12",
-      "registration_deadline": "2026-12-12",
-      "tags": [],
-      "uid": "hk:5f7bf1fe9bef60a9"
-    },
-    {
       "name": "PromptWars x NEXORA",
       "organizer": "NEXORA Navyug",
       "url": "https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824",
@@ -1040,19 +965,6 @@
       "uid": "hk:cca874ea1bc61006"
     },
     {
-      "name": "Agentic Arena",
-      "organizer": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
-      "url": "https://unstop.com/hackathons/agentic-arena-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820895",
-      "source": "unstop",
-      "location": "Nagpur",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-14",
-      "registration_deadline": "2026-12-14",
-      "tags": [],
-      "uid": "hk:617c15dfe4ee6857"
-    },
-    {
       "name": "AI Agent Development & Enhancement Hackathon",
       "organizer": "Proton Solutions",
       "url": "https://unstop.com/hackathons/ai-agent-development-enhancement-hackathon-proton-solutions-1829674",
@@ -1064,19 +976,6 @@
       "registration_deadline": "2026-12-14",
       "tags": [],
       "uid": "hk:da4a6c911d843d8d"
-    },
-    {
-      "name": "Starlight Arena - AI Red Teaming Competition",
-      "organizer": "Parsewave AI",
-      "url": "https://unstop.com/hackathons/starlight-arena-ai-red-teaming-competition-starlight-arena-parsewave-ai-1824394",
-      "source": "unstop",
-      "location": "online",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-14",
-      "registration_deadline": "2026-12-14",
-      "tags": [],
-      "uid": "hk:c423a53e58d91ad5"
     },
     {
       "name": "Syntax Hacks 2026",
@@ -1154,17 +1053,17 @@
       "uid": "hk:630de535532901a4"
     },
     {
-      "name": "Fourth Wall'26",
+      "name": "Unscripted '26",
       "organizer": "Vellore Institute of Technology (VIT), Chennai",
       "url": "https://unstop.com/hackathons/fourth-wall27-vellore-institute-of-technology-vit-chennai-1823779",
       "source": "unstop",
       "location": "Chennai",
       "format": "online",
       "start_date": null,
-      "end_date": "2026-12-16",
-      "registration_deadline": "2026-12-16",
+      "end_date": "2026-12-15",
+      "registration_deadline": "2026-12-15",
       "tags": [],
-      "uid": "hk:cab16ed50f06e4b1"
+      "uid": "hk:a04c1349d2a97732"
     },
     {
       "name": "Arioron Think 2026",
@@ -1312,6 +1211,19 @@
       "uid": "hk:930cf1cf6fc2f2ba"
     },
     {
+      "name": "TryHackingMe Hackathon",
+      "organizer": "BuildX",
+      "url": "https://unstop.com/hackathons/tryhackingme-hackathon-buildx-1826567",
+      "source": "unstop",
+      "location": "online",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2026-12-19",
+      "registration_deadline": "2026-12-19",
+      "tags": [],
+      "uid": "hk:83aa7785949fdb3f"
+    },
+    {
       "name": "AccessED Hacks",
       "organizer": "AccessEDnpo",
       "url": "https://accessed-hacks.devpost.com/",
@@ -1342,19 +1254,6 @@
       "uid": "hk:28f2b34aa8e99509"
     },
     {
-      "name": "Apex CTF",
-      "organizer": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
-      "url": "https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854",
-      "source": "unstop",
-      "location": "online",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-20",
-      "registration_deadline": "2026-12-20",
-      "tags": [],
-      "uid": "hk:e117c71ab21c372b"
-    },
-    {
       "name": "Global Perceive Drawing Challenge",
       "organizer": "Perceive",
       "url": "https://perceive-drawing-challenge.devpost.com/",
@@ -1372,32 +1271,6 @@
       "uid": "hk:548aafd0855497db"
     },
     {
-      "name": "Hack The Hardware",
-      "organizer": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
-      "url": "https://unstop.com/hackathons/hack-the-hardware-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820851",
-      "source": "unstop",
-      "location": "Nagpur",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-20",
-      "registration_deadline": "2026-12-20",
-      "tags": [],
-      "uid": "hk:90ed2f5c712ba33e"
-    },
-    {
-      "name": "Hackathon",
-      "organizer": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
-      "url": "https://unstop.com/hackathons/hackathon-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820868",
-      "source": "unstop",
-      "location": "online",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-20",
-      "registration_deadline": "2026-12-20",
-      "tags": [],
-      "uid": "hk:8b72d7d6819115e5"
-    },
-    {
       "name": "Hackstead: Winterfest",
       "organizer": "Hackstead",
       "url": "https://hackstead.devpost.com/",
@@ -1412,6 +1285,19 @@
         "Machine Learning/AI"
       ],
       "uid": "hk:ace6085ba8b085a1"
+    },
+    {
+      "name": "Infriqa Design. Build. Operate. Challenge",
+      "organizer": "Infriqa",
+      "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
+      "source": "unstop",
+      "location": "online",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2026-12-20",
+      "registration_deadline": "2026-12-20",
+      "tags": [],
+      "uid": "hk:7c183b5eeaffecdf"
     },
     {
       "name": "OVO Hack 48",
@@ -1472,19 +1358,6 @@
       "registration_deadline": null,
       "tags": [],
       "uid": "hk:589d6d6adc43eb59"
-    },
-    {
-      "name": "Adaptics - Open Innovation Hackathon",
-      "organizer": "Makers Need More (MnM)",
-      "url": "https://unstop.com/hackathons/adaptics-open-innovation-hackathon-makers-need-more-mnm-1823604",
-      "source": "unstop",
-      "location": "online",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-22",
-      "registration_deadline": "2026-12-22",
-      "tags": [],
-      "uid": "hk:496d3b0dad432c1f"
     },
     {
       "name": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -1579,19 +1452,6 @@
       "uid": "hk:2c28b68976f64c4c"
     },
     {
-      "name": "India AI Open 2026: Free AI Talent Contest for Students and Engineers",
-      "organizer": "AccioJob",
-      "url": "https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502",
-      "source": "unstop",
-      "location": "online",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-26",
-      "registration_deadline": "2026-12-26",
-      "tags": [],
-      "uid": "hk:2d965279eb43e1b7"
-    },
-    {
       "name": "Mantrastra",
       "organizer": "Madan Mohan Malaviya University of Technology",
       "url": "https://unstop.com/hackathons/mantrastra-techsrijan-27-madan-mohan-malaviya-university-of-technology-1810554",
@@ -1622,9 +1482,9 @@
       "uid": "hk:8d6a3d087f90da99"
     },
     {
-      "name": "TryHackingMe Hackathon",
-      "organizer": "BuildX",
-      "url": "https://unstop.com/hackathons/tryhackingme-hackathon-buildx-1826567",
+      "name": "Ghanex End-Of-Year Buildathon 2026",
+      "organizer": "Ghanextech",
+      "url": "https://unstop.com/hackathons/ghanex-end-of-year-buildathon-2026-ghanextech-1836017",
       "source": "unstop",
       "location": "online",
       "format": "online",
@@ -1632,7 +1492,20 @@
       "end_date": "2026-12-28",
       "registration_deadline": "2026-12-28",
       "tags": [],
-      "uid": "hk:83aa7785949fdb3f"
+      "uid": "hk:0af013e6c28c22ac"
+    },
+    {
+      "name": "Kairos 2027",
+      "organizer": "Sathyabama Institute of Science and Technology, Chennai, Tamil Nadu",
+      "url": "https://unstop.com/hackathons/kairos-2027-kairos-2027-sathyabama-institute-of-science-and-technology-chennai-tamil-nadu-1832179",
+      "source": "unstop",
+      "location": "Gandhi Nagar",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2026-12-28",
+      "registration_deadline": "2026-12-28",
+      "tags": [],
+      "uid": "hk:d3c919294775f506"
     },
     {
       "name": "CodePulse 48 - National Hackathon",
@@ -1795,6 +1668,19 @@
       "registration_deadline": "2027-01-03",
       "tags": [],
       "uid": "hk:216bd7b250514a53"
+    },
+    {
+      "name": "NOC Zero: Learn. Build. Fix.",
+      "organizer": "IITM ",
+      "url": "https://unstop.com/hackathons/noc-zero-learn-build-fix-iitm-1834785",
+      "source": "unstop",
+      "location": "Chennai",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2027-01-04",
+      "registration_deadline": "2027-01-04",
+      "tags": [],
+      "uid": "hk:f85db4f2e0f53172"
     },
     {
       "name": "BuildWithBold India 2026 - National Hackathon",
