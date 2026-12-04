@@ -1,45 +1,6 @@
 {
-  "updated_at": "2026-12-03T04:41:52.595280+00:00",
+  "updated_at": "2026-12-04T05:46:45.219639+00:00",
   "hackathons": [
-    {
-      "name": "Codex Community Hack Night — Porto Alegre",
-      "organizer": "Luma",
-      "url": "https://lu.ma/6ybu2iax",
-      "source": "luma",
-      "location": "Porto Alegre, Porto Alegre, RS, Brazil",
-      "format": "in_person",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "registration_deadline": null,
-      "tags": [],
-      "uid": "hk:0d3fdd19f3e3f627"
-    },
-    {
-      "name": "Samba TV Hackathon | Warsaw",
-      "organizer": "Luma",
-      "url": "https://lu.ma/yqy2119p",
-      "source": "luma",
-      "location": "Warszawa, Warszawa, Poland, Poland",
-      "format": "in_person",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "registration_deadline": null,
-      "tags": [],
-      "uid": "hk:03d021ab4f6dcada"
-    },
-    {
-      "name": "Adornment Physics: Hackathon in a Church",
-      "organizer": "Luma",
-      "url": "https://lu.ma/12zicsyw",
-      "source": "luma",
-      "location": "London, London, United Kingdom, United Kingdom",
-      "format": "in_person",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-04",
-      "registration_deadline": null,
-      "tags": [],
-      "uid": "hk:28fe671a85b07287"
-    },
     {
       "name": "Charity Tools Hack Day #1",
       "organizer": "Luma",
@@ -117,19 +78,6 @@
       "registration_deadline": null,
       "tags": [],
       "uid": "hk:5e8e7872968b09a1"
-    },
-    {
-      "name": "AI Sales Hackathon Stockholm",
-      "organizer": "Luma",
-      "url": "https://lu.ma/glbtr3yz",
-      "source": "luma",
-      "location": "Stockholm, Stockholm, Sweden, Sweden",
-      "format": "in_person",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "registration_deadline": null,
-      "tags": [],
-      "uid": "hk:c908bb9883ad7893"
     },
     {
       "name": "ALFRD Hackathon: Building the financial infrastructure of tomorrow",
@@ -223,6 +171,36 @@
       "uid": "hk:26e7e99bfdebd3db"
     },
     {
+      "name": "ISPE Emerging Leader Hackathon: Plug-and-Play Orchestration across Laboratory, Manufacturing and Warehouse",
+      "organizer": "Luma",
+      "url": "https://lu.ma/jzu02pjb",
+      "source": "luma",
+      "location": "Berlin, Berlin, Germany, Germany",
+      "format": "in_person",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-09",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:6a44b272e46f35eb"
+    },
+    {
+      "name": "Code of Law: The Legal Tech Hackathon",
+      "organizer": "UCL Data Science Society",
+      "url": "https://ucl-legal-tech-hackathon.devpost.com/",
+      "source": "devpost",
+      "location": "University College London",
+      "format": "in_person",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-10",
+      "registration_deadline": "2026-12-10",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Low/No Code"
+      ],
+      "uid": "hk:0e3c91b644138356"
+    },
+    {
       "name": "Disrupt the Ordinary Hackathon",
       "organizer": "Luma",
       "url": "https://lu.ma/c8iyop9v",
@@ -234,19 +212,6 @@
       "registration_deadline": null,
       "tags": [],
       "uid": "hk:05f28cc3c5350116"
-    },
-    {
-      "name": "Let's Make Computers Fun: A Cozy Winter Hackathon",
-      "organizer": "Luma",
-      "url": "https://lu.ma/exe-xnj5",
-      "source": "luma",
-      "location": "London, London, United Kingdom, United Kingdom",
-      "format": "in_person",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "registration_deadline": null,
-      "tags": [],
-      "uid": "hk:b1087138b950888c"
     },
     {
       "name": "SICK X ATech Buildathon",
@@ -286,6 +251,19 @@
       "registration_deadline": null,
       "tags": [],
       "uid": "hk:377deab258daf79d"
+    },
+    {
+      "name": "Paris AI Hackathon",
+      "organizer": "Luma",
+      "url": "https://lu.ma/59bj0lgf",
+      "source": "luma",
+      "location": "Paris, Paris, France, France",
+      "format": "in_person",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:c9462dc802a03e4e"
     },
     {
       "name": "TU Berlin Machine Learning Hackathon",
@@ -342,6 +320,32 @@
         "Social Good"
       ],
       "uid": "hk:25b1fe8542f6220e"
+    },
+    {
+      "name": "Hack Your Gift HackNight powered by Lovable and Hanse",
+      "organizer": "Luma",
+      "url": "https://lu.ma/yhqk9e81",
+      "source": "luma",
+      "location": "Barcelona, Barcelona, Catalunya, Spain",
+      "format": "in_person",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:1116d35ae63e1208"
+    },
+    {
+      "name": "Grok Build Hackathon Vienna",
+      "organizer": "Luma",
+      "url": "https://lu.ma/spacexai-vienna",
+      "source": "luma",
+      "location": "Wien, Wien, Austria, Austria",
+      "format": "in_person",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:d27f91a504a15fb0"
     },
     {
       "name": "Lightning Hackathon: Build for Hospice",
@@ -409,6 +413,19 @@
       "uid": "hk:bca671ab199b2832"
     },
     {
+      "name": "Delta Build - Hackathon",
+      "organizer": "Luma",
+      "url": "https://lu.ma/aoharias",
+      "source": "luma",
+      "location": "Tartu, Tartu, Estonia, Estonia",
+      "format": "in_person",
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-31",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:b968174b399f414f"
+    },
+    {
       "name": "LeedsHack 2027",
       "organizer": "MLH",
       "url": "https://leedshack.com/",
@@ -420,6 +437,19 @@
       "registration_deadline": null,
       "tags": [],
       "uid": "hk:6cf929b758383f4a"
+    },
+    {
+      "name": "Feyer Hackathon",
+      "organizer": "Luma",
+      "url": "https://lu.ma/a4qca6ln",
+      "source": "luma",
+      "location": "Tübingen, Tübingen, Germany, Germany",
+      "format": "in_person",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-21",
+      "registration_deadline": null,
+      "tags": [],
+      "uid": "hk:82b96b4f2105f527"
     },
     {
       "name": "Longevity AI Hackathon",
