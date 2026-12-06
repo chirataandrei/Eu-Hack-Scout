@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:24:10.656845+00:00",
+  "updated_at": "2026-12-06T23:34:49.342767+00:00",
   "items": [
     {
       "title": "",
@@ -341703,7 +341703,7 @@
       "url": "https://asmi.ro/",
       "crawl": {
         "loadedUrl": "https://asmi.ro/",
-        "loadedTime": "2026-12-06T12:23:33.756Z",
+        "loadedTime": "2026-12-06T23:34:21.835Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341721,14 +341721,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b432fef4cda7a-ORD",
+          "cf-ray": "a65f19cccb1578d4-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:33 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:21 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=JIyYfN72aa3aIsmJS0Ds%2B7vDEXPqhNDPeCRtJoIClQf7PDM0%2F1Um9kewL%2BMuz0OLcnrRpt7BWBExph1w88GVDoTd6vHrq5Wl1rGROYyanoI9moMpm4M%2FFKEX\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=17DKZUiIJfdW3Mlx5wFeFpGAprwVITpgN%2FYtSnq%2FeuJ3VhhfvUKPPQtrb3pRFrzhdAJAcKP3ElHK3Bsqv7G%2Bj1AHEaUwdizx3Vx6rr3pkSK9URTW9Lhn3kQl\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=15,cfOrigin;dur=550",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=27,cfOrigin;dur=759",
           "vary": "accept-encoding"
         }
       },
@@ -341747,7 +341747,7 @@
       "url": "https://lsebucuresti.org/",
       "crawl": {
         "loadedUrl": "https://lsebucuresti.org/",
-        "loadedTime": "2026-12-06T12:23:35.514Z",
+        "loadedTime": "2026-12-06T23:34:23.546Z",
         "referrerUrl": "https://lsebucuresti.org/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341777,7 +341777,7 @@
         ],
         "jsonLd": null,
         "headers": {
-          "age": "17259",
+          "age": "57507",
           "content-encoding": "gzip",
           "content-type": "text/html",
           "date": "Sun, 06 Dec 2026 07:35:57 GMT",
@@ -341785,8 +341785,8 @@
           "last-modified": "Fri, 20 Oct 2023 10:42:00 GMT",
           "server": "AmazonS3",
           "vary": "Accept-Encoding",
-          "via": "1.1 92fd70dbe8c0804cdb0a219a9170ccc4.cloudfront.net (CloudFront)",
-          "x-amz-cf-id": "050j7ddDHAHzdAQn_5t08NFVTry5R7PASLLRgq8FQjfYJ4TdqiHqHw==",
+          "via": "1.1 ff70d2ed51497e957e0d0413c2211f6a.cloudfront.net (CloudFront)",
+          "x-amz-cf-id": "uozs8TXPIMnoBxN9a4d_DSHBrbAFj7f_WiVNTZHS6CqOfItKnh60Ig==",
           "x-amz-cf-pop": "ORD56-P2",
           "x-amz-meta-userid": "93a2303a-c29d-4068-9b8a-80ccacebe515",
           "x-cache": "Hit from cloudfront",
@@ -341805,10 +341805,54 @@
       "title": "Liga Studen\u021bilor Electroni\u0219ti"
     },
     {
+      "url": "https://asmi.ro/Articole/google-hackaton",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/Articole/google-hackaton",
+        "loadedTime": "2026-12-06T23:34:24.127Z",
+        "referrerUrl": "https://asmi.ro/Articole/google-hackaton",
+        "httpStatusCode": 200,
+        "depth": 0,
+        "contentLengthBytes": 1005034,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/Articole/google-hackaton",
+        "title": "24 Hours of Google - Hackathon - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a65f19cc7e79265a-LAX",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sun, 06 Dec 2026 23:34:22 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NmzeV%2FZxOwm7r8zx4YoKvPmNuKAwXQFKRp960ithsH8D6QVqDW2tEdN4iWkes%2Bs2YMDxRLOylupTKl3Bd1dFtDp201iL7UToJnZI11Xrx3LgomwalMPJD4tJ\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=25,cfOrigin;dur=1343",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "24 Hours of Google - Hackathon\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person 24 Hours of Google Hackathon!\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\nThe Challenge (should you choose to accept it!): Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\nHealth\nSafety\nAccessibility\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\ud83d\udcc5 Date: 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\ud83d\udccd Venue: Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\nWanna Join?\nWho: Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\nHow: Teams of 3 - register via the \"Register\" button by 23:59 Sunday, April 19th 2026 EEST. Don\u2019t forget to include CVs for all team members!\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\nReady to hack? Register now!",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# 24 Hours of Google - Hackathon\n\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person\u00a0**24 Hours of Google**\u00a0**Hackathon**!\n\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\n\n**The Challenge (should you choose to accept it!):** Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\n\n*   Health\n*   Safety\n*   Accessibility\n\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\n\ud83d\udcc5\u00a0**Date:** 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\n\ud83d\udccd\u00a0**Venue:** Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\n\n**Wanna Join?**\n\n*   **Who:** Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\n*   **How:** Teams of 3 - register via the \"[Register](https://rsvp.withgoogle.com/events/24-hours-of-google-hackathon-2026)\" button by\u00a0**23:59 Sunday, April 19th 2026 EEST**. Don\u2019t forget to include CVs for all team members!\n\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\n\nReady to hack? Register now!",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "24 Hours of Google - Hackathon - ASMI"
+    },
+    {
       "url": "https://eestec.ro/",
       "crawl": {
         "loadedUrl": "https://eestec.ro/",
-        "loadedTime": "2026-12-06T12:23:36.015Z",
+        "loadedTime": "2026-12-06T23:34:24.335Z",
         "referrerUrl": "https://eestec.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341830,15 +341874,15 @@
           "content-encoding": "br",
           "content-length": "1550",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:35 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:24 GMT",
           "etag": "\"dd3ee4e40f05f89f2600e4499aa307a0a1ba086ffa6d905d96aaba946582c569-br\"",
           "last-modified": "Sun, 01 Nov 2026 10:02:23 GMT",
           "strict-transport-security": "max-age=31556926",
           "vary": "x-fh-requested-host, accept-encoding",
           "x-cache": "HIT",
           "x-cache-hits": "0",
-          "x-served-by": "cache-chi-kigq8000158-CHI",
-          "x-timer": "S1796559816.980560,VS0,VE1"
+          "x-served-by": "cache-bur-kbur8200135-BUR",
+          "x-timer": "S1796600064.226595,VS0,VE1"
         }
       },
       "screenshotUrl": null,
@@ -341856,7 +341900,7 @@
       "url": "https://www.innovationlabs.ro/",
       "crawl": {
         "loadedUrl": "https://www.innovationlabs.ro/",
-        "loadedTime": "2026-12-06T12:23:37.420Z",
+        "loadedTime": "2026-12-06T23:34:25.699Z",
         "referrerUrl": "https://www.innovationlabs.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341875,7 +341919,7 @@
           "connection": "keep-alive",
           "content-encoding": "gzip",
           "content-type": "text/html",
-          "date": "Sun, 06 Dec 2026 12:20:35 GMT",
+          "date": "Sun, 06 Dec 2026 23:31:23 GMT",
           "etag": "W/\"6a7aed06-c9a\"",
           "last-modified": "Tue, 11 Aug 2026 09:36:06 GMT",
           "server": "nginx/1.14.0 (Ubuntu)",
@@ -341897,7 +341941,7 @@
       "url": "https://thebucharesthackathon.com/",
       "crawl": {
         "loadedUrl": "https://thebucharesthackathon.com/",
-        "loadedTime": "2026-12-06T12:23:37.782Z",
+        "loadedTime": "2026-12-06T23:34:25.796Z",
         "referrerUrl": "https://thebucharesthackathon.com/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341962,21 +342006,21 @@
           "content-encoding": "gzip",
           "content-length": "10644",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:37 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:25 GMT",
           "etag": "W/\"698c6c45-1192a\"",
-          "expires": "Sun, 06 Dec 2026 12:33:37 GMT",
+          "expires": "Sun, 06 Dec 2026 23:44:25 GMT",
           "last-modified": "Wed, 11 Feb 2026 11:47:17 GMT",
           "server": "GitHub.com",
           "vary": "Accept-Encoding",
           "via": "1.1 varnish",
           "x-cache": "MISS",
           "x-cache-hits": "0",
-          "x-fastly-request-id": "daba2ce85b337f894917318cd140d6887ff0681b",
-          "x-github-edge-region": "iad",
-          "x-github-request-id": "934E:1ED574:16BB02D:1D95C01:6B1553C5",
+          "x-fastly-request-id": "0b02b2f56d48660259b2e1897fe2b652761d51da",
+          "x-github-edge-region": "westus3",
+          "x-github-request-id": "44EC:1E0BAE:3993D1:42C43E:6B15F101",
           "x-proxy-cache": "MISS",
-          "x-served-by": "cache-chi-kmdw8640042-CHI",
-          "x-timer": "S1796559818.689206,VS0,VE44"
+          "x-served-by": "cache-bur-kbur8200045-BUR",
+          "x-timer": "S1796600066.576560,VS0,VE102"
         }
       },
       "screenshotUrl": null,
@@ -341991,58 +342035,14 @@
       "title": "The Bucharest Hackathon | Bucharest Romania"
     },
     {
-      "url": "https://asmi.ro/Articole/google-hackaton",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Articole/google-hackaton",
-        "loadedTime": "2026-12-06T12:23:39.170Z",
-        "referrerUrl": "https://asmi.ro/Articole/google-hackaton",
-        "httpStatusCode": 200,
-        "depth": 0,
-        "contentLengthBytes": 1005034,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Articole/google-hackaton",
-        "title": "24 Hours of Google - Hackathon - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b43310e4326d2-LAX",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:34 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Hdml9fjf6%2FZaVU9G%2BN1VJm4QciJQ%2FqtYmW50CKLfbcJR8733l4CkcqLhCX0sJ1FXV8Ehz8nXMPrB0hQ3C%2FAWcnn7uw0f4PB49%2F%2FM65MxdaZuRPc8al8JWWkd\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=19,cfOrigin;dur=1449",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "24 Hours of Google - Hackathon\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person 24 Hours of Google Hackathon!\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\nThe Challenge (should you choose to accept it!): Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\nHealth\nSafety\nAccessibility\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\ud83d\udcc5 Date: 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\ud83d\udccd Venue: Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\nWanna Join?\nWho: Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\nHow: Teams of 3 - register via the \"Register\" button by 23:59 Sunday, April 19th 2026 EEST. Don\u2019t forget to include CVs for all team members!\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\nReady to hack? Register now!",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# 24 Hours of Google - Hackathon\n\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person\u00a0**24 Hours of Google**\u00a0**Hackathon**!\n\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\n\n**The Challenge (should you choose to accept it!):** Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\n\n*   Health\n*   Safety\n*   Accessibility\n\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\n\ud83d\udcc5\u00a0**Date:** 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\n\ud83d\udccd\u00a0**Venue:** Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\n\n**Wanna Join?**\n\n*   **Who:** Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\n*   **How:** Teams of 3 - register via the \"[Register](https://rsvp.withgoogle.com/events/24-hours-of-google-hackathon-2026)\" button by\u00a0**23:59 Sunday, April 19th 2026 EEST**. Don\u2019t forget to include CVs for all team members!\n\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\n\nReady to hack? Register now!",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "24 Hours of Google - Hackathon - ASMI"
-    },
-    {
       "url": "https://www.spaceappschallenge.org/2026/",
       "crawl": {
         "loadedUrl": "https://www.spaceappschallenge.org/2026/",
-        "loadedTime": "2026-12-06T12:23:39.608Z",
+        "loadedTime": "2026-12-06T23:34:26.840Z",
         "referrerUrl": "https://www.spaceappschallenge.org/2026/",
         "httpStatusCode": 200,
         "depth": 0,
-        "contentLengthBytes": 85299,
+        "contentLengthBytes": 85582,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
@@ -342070,14 +342070,14 @@
         "headers": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b4355ba278158-ORD",
+          "cf-ray": "a65f19ed8cc53033-LAX",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:39 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:26 GMT",
           "link": "</_next/static/media/173b4e1ecbfe6c3b-s.p.bb4389f3.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6d205b44cc8ff5cb-s.p.4b6ba8b5.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/89c2c771ed51f5b8-s.p.62c6b13f.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/b8b552e8609c5636-s.p.25aba60b.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c76157874a2922f6-s.p.ffb25873.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/cc75fa3e14c3cd04-s.p.0164516d.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d03dd34c0ad8ced2-s.p.dc34d193.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ffa7ca14c228762d-s.p.3f59869a.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/chunks/84cc554577b25c37.css>; rel=preload; as=\"style\", </_next/static/chunks/4ea52d28df79d0b4.css>; rel=preload; as=\"style\", </_next/static/chunks/9dbc7db39af07986.css>; rel=preload; as=\"style\", </_next/static/chunks/afdaf9f515e96376.css>; rel=preload; as=\"style\", </_next/static/chunks/97d06f03a26fc9a4.css>; rel=preload; as=\"style\", </_next/static/chunks/16a33c90f4d5229d.css>; rel=preload; as=\"style\", </_next/static/chunks/3eed70fef4efa9e8.css>; rel=preload; as=\"style\", </_next/static/chunks/9959a25a0dbb9dba.css>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=xotzNLaCNDfkQ%2Fk5s7ZsEo0Flr%2FnA88vkpt9Mzg%2BRKo%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1796559819\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=xotzNLaCNDfkQ%2Fk5s7ZsEo0Flr%2FnA88vkpt9Mzg%2BRKo%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1796559819\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=eFri1TO%2BpGOEOiw8ybaZBx%2F4zaserLx7xx%2FaGFkdeA4%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1796600066\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=eFri1TO%2BpGOEOiw8ybaZBx%2F4zaserLx7xx%2FaGFkdeA4%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1796600066\"",
           "server": "cloudflare",
           "strict-transport-security": "max-age=2592000",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
@@ -342097,10 +342097,57 @@
       "title": "NASA Space Apps Challenge"
     },
     {
+      "url": "https://polihack.osut.org/",
+      "crawl": {
+        "loadedUrl": "https://polihack.osut.org/",
+        "loadedTime": "2026-12-06T23:34:27.580Z",
+        "referrerUrl": "https://polihack.osut.org/",
+        "httpStatusCode": 200,
+        "depth": 0,
+        "contentLengthBytes": 49315,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://polihack.osut.org/",
+        "title": "PoliHack",
+        "description": "PoliHack official website",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "access-control-allow-origin": "*",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "cf-ray": "a65f19f54f1ab84e-LAX",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sun, 06 Dec 2026 23:34:27 GMT",
+          "link": "</assets/Logos/LogoRed.png>; rel=\"preload\"; as=image, </assets/MainBanner.gif>; rel=\"preload\"; as=image, </assets/Logos/LogoWhite.png>; rel=\"preload\"; as=image, </assets/Images/Networking3.jpg>; rel=\"preload\"; as=image, </assets/Images/Networking4.jpg>; rel=\"preload\"; as=image, </assets/Team/Irimiciuc_Cosmin.jpg>; rel=\"preload\"; as=image, </assets/Team/Ioana_Beldean.jpg>; rel=\"preload\"; as=image, </assets/Team/Muresan_Flavia.jpg>; rel=\"preload\"; as=image, </assets/Team/Grama_Silviu.jpg>; rel=\"preload\"; as=image, </assets/Team/Steavu_Irina.jpg>; rel=\"preload\"; as=image, </assets/Team/Teodoritu_Georgiana.jpg>; rel=\"preload\"; as=image, </assets/DocumentBanner.jpg>; rel=\"preload\"; as=image, </assets/Logos/UTCNWhite.png>; rel=\"preload\"; as=image, </assets/Logos/OSUTWhite.png>; rel=\"preload\"; as=image, </assets/LogoText.png>; rel=\"preload\"; as=image",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=jtfU8cObV5Rb%2BOUpdrw7o0OjeS9kNoTzkdOzzw7Sxd86vkegwUN5x%2BeTWpUVjaKzXXfLmH3L0Oys3WN%2F4t8gvWA4M7NnAoMcdxs7W9sCdHb4TCs9rd3SIA4CnFIeobB1kDHg6Q%3D%3D\"}]}",
+          "server": "cloudflare",
+          "server-timing": "earlyhints",
+          "x-content-type-options": "nosniff"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "PoliHack\n#Engineering the future!\nHackathon starts in:\n0d 1h 55m 46s\nWhat Is PoliHack?\nPoliHack is a 48-hour hackathon that brings together high school and university students for an unforgettable experience of innovation, teamwork, and creativity.\nNow reaching its 18th edition, the event unfolds over three intense days filled with learning, collaboration, and opportunities to turn ideas into reality.\nOrganized by the Student Organization of the Technical University of Cluj-Napoca (OSUT Cluj), PoliHack encourages participants to collaborate with esteemed mentors from both industry and academia, offering an authentic experience similar to what they would encounter in big companies.\nWhether you're an experienced coder or just taking your first steps into tech, all you need is a team of 3-5 passionate minds. Our mentors will be there to guide, inspire, and support you as you bring your ideas to life.\nEditions\nParticipants\n+\nSponsors\n+\nReach\n+\nHere is what we do\nAre you a high school or university student passionate about coding or innovation? Get ready to turn your ideas into reality at PoliHack!\nThis hackathon is an unforgettable experience full of coding challenges, trainings, and teamwork. Build your project from scratch with your team, and make the most of the guidance provided by expert mentors whenever you need it. When it's time to take a break, our chill zones give you the perfect space to recharge.\nWith five exciting categories, there's a challenge for everyone: whether you're into web design, app development, embedded systems, cybersecurity, or just starting your tech journey, you'll find your place at PoliHack!\nCategories\nApp Development \nRedefine mobile interaction by transforming your ideas into functional, cutting-edge applications. Whether targeting iOS, Android, or cross-platform environments, this category lets you showcase coding skills while thinking about real-world user needs.\nCybersecurity \nEmbrace the digital frontier by protecting digital assets and networks from threats. Explore the world of cybersecurity, develop robust defense mechanisms, and implement smart security solutions to safeguard the digital realm. You'll learn to think like both a defender and a problem-solver, understanding real-world challenges in digital security.\nEmbedded Systems \nDive into the world of smart devices and advanced hardware solutions. Create projects that demonstrate creativity, technical skill, and innovation in shaping technology for everyday life. This category is perfect for exploring sensors, microcontrollers, and IoT concepts, turning ambitious ideas into tangible devices.\nWeb Development \nBuild captivating digital experiences by designing and developing innovative, browser-friendly websites.This category encourages creativity, problem-solving, and exploring the latest web technologies to craft something truly memorable.\nJunior \nDesigned for high school students, this category is a launchpad to explore web development, app development, embedded systems, and cybersecurity. Gain real-world experience, showcase creativity, and discover your passion for technology. Junior participants will get guidance tailored to their level, making it a perfect start for their journey into tech.\nNetworking\nMeet mentors, participants, and tech professionals, share experiences, and build connections that last long after the event. Whether you arrive with a concrete idea or just the desire to learn, networking expands your horizons and makes you part of a passionate innovation community.\nPoliHack V.16 Networking\nCome and meet at a talk with our mentorss and other participants!\nPoliHack V.16 Networking\nGet to know the other participants and make new friends!\nAt PoliHack, every conversation could be the start of a new adventure. Connect, collaborate, and leave your mark.\nMeet the team\nIrimiciuc Cosmin\nBC Responsible\nBeldean Ioana\nCoordinator\nFlavia Mure\u0219an\nSecretary\nGrama Silviu\nCo-coordinator\nSteavu Irina\nCo-coordinator\nTeodoritu Georgiana\nCo-coordinator",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# PoliHack\n\n![Main Banner](https://polihack.osut.org/assets/MainBanner.gif)\n\n## #Engineering the future!\n\n![Logo PoliHack](https://polihack.osut.org/assets/Logos/LogoWhite.png)\n\n## Hackathon starts in:\n\n0d 1h 55m 46s\n\n## What Is PoliHack?\n\nPoliHack is a 48-hour hackathon that brings together high school and university students for an unforgettable experience of innovation, teamwork, and creativity.  \nNow reaching its 18th edition, the event unfolds over three intense days filled with learning, collaboration, and opportunities to turn ideas into reality.  \nOrganized by the Student Organization of the Technical University of Cluj-Napoca (OSUT Cluj), PoliHack encourages participants to collaborate with esteemed mentors from both industry and academia, offering an authentic experience similar to what they would encounter in big companies.  \nWhether you're an experienced coder or just taking your first steps into tech, all you need is a team of 3-5 passionate minds. Our mentors will be there to guide, inspire, and support you as you bring your ideas to life.\n\nEditions\n\nParticipants\n\n+\n\nSponsors\n\n+\n\nReach\n\n+\n\n## Here is what we do\n\nAre you a high school or university student passionate about coding or innovation? Get ready to turn your ideas into reality at PoliHack!\n\nThis hackathon is an unforgettable experience full of coding challenges, trainings, and teamwork. Build your project from scratch with your team, and make the most of the guidance provided by expert mentors whenever you need it. When it's time to take a break, our chill zones give you the perfect space to recharge.\n\nWith five exciting categories, there's a challenge for everyone: whether you're into web design, app development, embedded systems, cybersecurity, or just starting your tech journey, you'll find your place at PoliHack!\n\n## Categories\n\n### App Development\n\nRedefine mobile interaction by transforming your ideas into functional, cutting-edge applications. Whether targeting iOS, Android, or cross-platform environments, this category lets you showcase coding skills while thinking about real-world user needs.\n\n### Cybersecurity\n\nEmbrace the digital frontier by protecting digital assets and networks from threats. Explore the world of cybersecurity, develop robust defense mechanisms, and implement smart security solutions to safeguard the digital realm. You'll learn to think like both a defender and a problem-solver, understanding real-world challenges in digital security.\n\n### Embedded Systems\n\nDive into the world of smart devices and advanced hardware solutions. Create projects that demonstrate creativity, technical skill, and innovation in shaping technology for everyday life. This category is perfect for exploring sensors, microcontrollers, and IoT concepts, turning ambitious ideas into tangible devices.\n\n### Web Development\n\nBuild captivating digital experiences by designing and developing innovative, browser-friendly websites.This category encourages creativity, problem-solving, and exploring the latest web technologies to craft something truly memorable.\n\n### Junior\n\nDesigned for high school students, this category is a launchpad to explore web development, app development, embedded systems, and cybersecurity. Gain real-world experience, showcase creativity, and discover your passion for technology. Junior participants will get guidance tailored to their level, making it a perfect start for their journey into tech.\n\n## Networking\n\nMeet mentors, participants, and tech professionals, share experiences, and build connections that last long after the event. Whether you arrive with a concrete idea or just the desire to learn, networking expands your horizons and makes you part of a passionate innovation community.\n\n![Networking](https://polihack.osut.org/assets/Images/Networking3.jpg)\n\n##### PoliHack V.16 Networking\n\nCome and meet at a talk with our mentorss and other participants!\n\n![Second slide](https://polihack.osut.org/assets/Images/Networking4.jpg)\n\n##### PoliHack V.16 Networking\n\nGet to know the other participants and make new friends!\n\nAt PoliHack, every conversation could be the start of a new adventure. Connect, collaborate, and leave your mark.\n\n## Meet the team\n\n![Irimiciuc Cosmin](https://polihack.osut.org/assets/Team/Irimiciuc_Cosmin.jpg)\n\n### Irimiciuc Cosmin\n\nBC Responsible\n\n![Beldean Ioana](https://polihack.osut.org/assets/Team/Ioana_Beldean.jpg)\n\n### Beldean Ioana\n\nCoordinator\n\n![Flavia Mure\u0219an](https://polihack.osut.org/assets/Team/Muresan_Flavia.jpg)\n\n### Flavia Mure\u0219an\n\nSecretary\n\n![Grama Silviu](https://polihack.osut.org/assets/Team/Grama_Silviu.jpg)\n\n### Grama Silviu\n\nCo-coordinator\n\n![Steavu Irina](https://polihack.osut.org/assets/Team/Steavu_Irina.jpg)\n\n### Steavu Irina\n\nCo-coordinator\n\n![Teodoritu Georgiana](https://polihack.osut.org/assets/Team/Teodoritu_Georgiana.jpg)\n\n### Teodoritu Georgiana\n\nCo-coordinator",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "PoliHack"
+    },
+    {
       "url": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
       "crawl": {
         "loadedUrl": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
-        "loadedTime": "2026-12-06T12:23:40.809Z",
+        "loadedTime": "2026-12-06T23:34:28.002Z",
         "referrerUrl": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342132,14 +342179,14 @@
         "headers": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b435bacc42efe-LAX",
+          "cf-ray": "a65f19f4ee7b4818-LAX",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:40 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:27 GMT",
           "link": "</_next/static/media/173b4e1ecbfe6c3b-s.p.bb4389f3.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6d205b44cc8ff5cb-s.p.4b6ba8b5.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/89c2c771ed51f5b8-s.p.62c6b13f.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/b8b552e8609c5636-s.p.25aba60b.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c76157874a2922f6-s.p.ffb25873.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/cc75fa3e14c3cd04-s.p.0164516d.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d03dd34c0ad8ced2-s.p.dc34d193.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ffa7ca14c228762d-s.p.3f59869a.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/chunks/84cc554577b25c37.css>; rel=preload; as=\"style\", </_next/static/chunks/4ea52d28df79d0b4.css>; rel=preload; as=\"style\", </_next/static/chunks/9dbc7db39af07986.css>; rel=preload; as=\"style\", </_next/static/chunks/afdaf9f515e96376.css>; rel=preload; as=\"style\", </_next/static/chunks/97d06f03a26fc9a4.css>; rel=preload; as=\"style\", </_next/static/chunks/16a33c90f4d5229d.css>; rel=preload; as=\"style\", </_next/static/chunks/3eed70fef4efa9e8.css>; rel=preload; as=\"style\", </_next/static/chunks/9959a25a0dbb9dba.css>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=VP0FN5nvOupHNq45n%2Bu2uBmeYBP9jlpk1k5tBTbsATA%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1796559820\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=VP0FN5nvOupHNq45n%2Bu2uBmeYBP9jlpk1k5tBTbsATA%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1796559820\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=tHglnLoYHVfOL6XI1L2h6bIBJpyH9kX4SzoBanh018E%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1796600067\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=tHglnLoYHVfOL6XI1L2h6bIBJpyH9kX4SzoBanh018E%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1796600067\"",
           "server": "cloudflare",
           "strict-transport-security": "max-age=2592000",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
@@ -342159,57 +342206,10 @@
       "title": "NASA Space Apps Challenge"
     },
     {
-      "url": "https://polihack.osut.org/",
-      "crawl": {
-        "loadedUrl": "https://polihack.osut.org/",
-        "loadedTime": "2026-12-06T12:23:40.883Z",
-        "referrerUrl": "https://polihack.osut.org/",
-        "httpStatusCode": 200,
-        "depth": 0,
-        "contentLengthBytes": 49315,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://polihack.osut.org/",
-        "title": "PoliHack",
-        "description": "PoliHack official website",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "access-control-allow-origin": "*",
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cache-control": "public, max-age=0, must-revalidate",
-          "cf-ray": "a65b435f3b64806b-LAX",
-          "content-encoding": "br",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:40 GMT",
-          "link": "</assets/Logos/LogoRed.png>; rel=\"preload\"; as=image, </assets/MainBanner.gif>; rel=\"preload\"; as=image, </assets/Logos/LogoWhite.png>; rel=\"preload\"; as=image, </assets/Images/Networking3.jpg>; rel=\"preload\"; as=image, </assets/Images/Networking4.jpg>; rel=\"preload\"; as=image, </assets/Team/Irimiciuc_Cosmin.jpg>; rel=\"preload\"; as=image, </assets/Team/Ioana_Beldean.jpg>; rel=\"preload\"; as=image, </assets/Team/Muresan_Flavia.jpg>; rel=\"preload\"; as=image, </assets/Team/Grama_Silviu.jpg>; rel=\"preload\"; as=image, </assets/Team/Steavu_Irina.jpg>; rel=\"preload\"; as=image, </assets/Team/Teodoritu_Georgiana.jpg>; rel=\"preload\"; as=image, </assets/DocumentBanner.jpg>; rel=\"preload\"; as=image, </assets/Logos/UTCNWhite.png>; rel=\"preload\"; as=image, </assets/Logos/OSUTWhite.png>; rel=\"preload\"; as=image, </assets/LogoText.png>; rel=\"preload\"; as=image",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "referrer-policy": "strict-origin-when-cross-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=lVPcNpSiK0jVfSS2AKzdwqvyzc%2Be%2B7IlKK8mOXkqsBh3Mlv01pgEKBc6TbQ5bdXvGmJ5u%2BPvU7ex%2FBu1VNX5OBtAkeXy2oC0e%2FkzyF6AfTdMcV152g6yp0Xkox8TWiLbh5MhPw%3D%3D\"}]}",
-          "server": "cloudflare",
-          "server-timing": "earlyhints",
-          "x-content-type-options": "nosniff"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "PoliHack\n#Engineering the future!\nHackathon starts in:\n0d 1h 55m 46s\nWhat Is PoliHack?\nPoliHack is a 48-hour hackathon that brings together high school and university students for an unforgettable experience of innovation, teamwork, and creativity.\nNow reaching its 18th edition, the event unfolds over three intense days filled with learning, collaboration, and opportunities to turn ideas into reality.\nOrganized by the Student Organization of the Technical University of Cluj-Napoca (OSUT Cluj), PoliHack encourages participants to collaborate with esteemed mentors from both industry and academia, offering an authentic experience similar to what they would encounter in big companies.\nWhether you're an experienced coder or just taking your first steps into tech, all you need is a team of 3-5 passionate minds. Our mentors will be there to guide, inspire, and support you as you bring your ideas to life.\nEditions\nParticipants\n+\nSponsors\n+\nReach\n+\nHere is what we do\nAre you a high school or university student passionate about coding or innovation? Get ready to turn your ideas into reality at PoliHack!\nThis hackathon is an unforgettable experience full of coding challenges, trainings, and teamwork. Build your project from scratch with your team, and make the most of the guidance provided by expert mentors whenever you need it. When it's time to take a break, our chill zones give you the perfect space to recharge.\nWith five exciting categories, there's a challenge for everyone: whether you're into web design, app development, embedded systems, cybersecurity, or just starting your tech journey, you'll find your place at PoliHack!\nCategories\nApp Development \nRedefine mobile interaction by transforming your ideas into functional, cutting-edge applications. Whether targeting iOS, Android, or cross-platform environments, this category lets you showcase coding skills while thinking about real-world user needs.\nCybersecurity \nEmbrace the digital frontier by protecting digital assets and networks from threats. Explore the world of cybersecurity, develop robust defense mechanisms, and implement smart security solutions to safeguard the digital realm. You'll learn to think like both a defender and a problem-solver, understanding real-world challenges in digital security.\nEmbedded Systems \nDive into the world of smart devices and advanced hardware solutions. Create projects that demonstrate creativity, technical skill, and innovation in shaping technology for everyday life. This category is perfect for exploring sensors, microcontrollers, and IoT concepts, turning ambitious ideas into tangible devices.\nWeb Development \nBuild captivating digital experiences by designing and developing innovative, browser-friendly websites.This category encourages creativity, problem-solving, and exploring the latest web technologies to craft something truly memorable.\nJunior \nDesigned for high school students, this category is a launchpad to explore web development, app development, embedded systems, and cybersecurity. Gain real-world experience, showcase creativity, and discover your passion for technology. Junior participants will get guidance tailored to their level, making it a perfect start for their journey into tech.\nNetworking\nMeet mentors, participants, and tech professionals, share experiences, and build connections that last long after the event. Whether you arrive with a concrete idea or just the desire to learn, networking expands your horizons and makes you part of a passionate innovation community.\nPoliHack V.16 Networking\nCome and meet at a talk with our mentorss and other participants!\nPoliHack V.16 Networking\nGet to know the other participants and make new friends!\nAt PoliHack, every conversation could be the start of a new adventure. Connect, collaborate, and leave your mark.\nMeet the team\nIrimiciuc Cosmin\nBC Responsible\nBeldean Ioana\nCoordinator\nFlavia Mure\u0219an\nSecretary\nGrama Silviu\nCo-coordinator\nSteavu Irina\nCo-coordinator\nTeodoritu Georgiana\nCo-coordinator",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# PoliHack\n\n![Main Banner](https://polihack.osut.org/assets/MainBanner.gif)\n\n## #Engineering the future!\n\n![Logo PoliHack](https://polihack.osut.org/assets/Logos/LogoWhite.png)\n\n## Hackathon starts in:\n\n0d 1h 55m 46s\n\n## What Is PoliHack?\n\nPoliHack is a 48-hour hackathon that brings together high school and university students for an unforgettable experience of innovation, teamwork, and creativity.  \nNow reaching its 18th edition, the event unfolds over three intense days filled with learning, collaboration, and opportunities to turn ideas into reality.  \nOrganized by the Student Organization of the Technical University of Cluj-Napoca (OSUT Cluj), PoliHack encourages participants to collaborate with esteemed mentors from both industry and academia, offering an authentic experience similar to what they would encounter in big companies.  \nWhether you're an experienced coder or just taking your first steps into tech, all you need is a team of 3-5 passionate minds. Our mentors will be there to guide, inspire, and support you as you bring your ideas to life.\n\nEditions\n\nParticipants\n\n+\n\nSponsors\n\n+\n\nReach\n\n+\n\n## Here is what we do\n\nAre you a high school or university student passionate about coding or innovation? Get ready to turn your ideas into reality at PoliHack!\n\nThis hackathon is an unforgettable experience full of coding challenges, trainings, and teamwork. Build your project from scratch with your team, and make the most of the guidance provided by expert mentors whenever you need it. When it's time to take a break, our chill zones give you the perfect space to recharge.\n\nWith five exciting categories, there's a challenge for everyone: whether you're into web design, app development, embedded systems, cybersecurity, or just starting your tech journey, you'll find your place at PoliHack!\n\n## Categories\n\n### App Development\n\nRedefine mobile interaction by transforming your ideas into functional, cutting-edge applications. Whether targeting iOS, Android, or cross-platform environments, this category lets you showcase coding skills while thinking about real-world user needs.\n\n### Cybersecurity\n\nEmbrace the digital frontier by protecting digital assets and networks from threats. Explore the world of cybersecurity, develop robust defense mechanisms, and implement smart security solutions to safeguard the digital realm. You'll learn to think like both a defender and a problem-solver, understanding real-world challenges in digital security.\n\n### Embedded Systems\n\nDive into the world of smart devices and advanced hardware solutions. Create projects that demonstrate creativity, technical skill, and innovation in shaping technology for everyday life. This category is perfect for exploring sensors, microcontrollers, and IoT concepts, turning ambitious ideas into tangible devices.\n\n### Web Development\n\nBuild captivating digital experiences by designing and developing innovative, browser-friendly websites.This category encourages creativity, problem-solving, and exploring the latest web technologies to craft something truly memorable.\n\n### Junior\n\nDesigned for high school students, this category is a launchpad to explore web development, app development, embedded systems, and cybersecurity. Gain real-world experience, showcase creativity, and discover your passion for technology. Junior participants will get guidance tailored to their level, making it a perfect start for their journey into tech.\n\n## Networking\n\nMeet mentors, participants, and tech professionals, share experiences, and build connections that last long after the event. Whether you arrive with a concrete idea or just the desire to learn, networking expands your horizons and makes you part of a passionate innovation community.\n\n![Networking](https://polihack.osut.org/assets/Images/Networking3.jpg)\n\n##### PoliHack V.16 Networking\n\nCome and meet at a talk with our mentorss and other participants!\n\n![Second slide](https://polihack.osut.org/assets/Images/Networking4.jpg)\n\n##### PoliHack V.16 Networking\n\nGet to know the other participants and make new friends!\n\nAt PoliHack, every conversation could be the start of a new adventure. Connect, collaborate, and leave your mark.\n\n## Meet the team\n\n![Irimiciuc Cosmin](https://polihack.osut.org/assets/Team/Irimiciuc_Cosmin.jpg)\n\n### Irimiciuc Cosmin\n\nBC Responsible\n\n![Beldean Ioana](https://polihack.osut.org/assets/Team/Ioana_Beldean.jpg)\n\n### Beldean Ioana\n\nCoordinator\n\n![Flavia Mure\u0219an](https://polihack.osut.org/assets/Team/Muresan_Flavia.jpg)\n\n### Flavia Mure\u0219an\n\nSecretary\n\n![Grama Silviu](https://polihack.osut.org/assets/Team/Grama_Silviu.jpg)\n\n### Grama Silviu\n\nCo-coordinator\n\n![Steavu Irina](https://polihack.osut.org/assets/Team/Steavu_Irina.jpg)\n\n### Steavu Irina\n\nCo-coordinator\n\n![Teodoritu Georgiana](https://polihack.osut.org/assets/Team/Teodoritu_Georgiana.jpg)\n\n### Teodoritu Georgiana\n\nCo-coordinator",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "PoliHack"
-    },
-    {
       "url": "https://lablab.ai/event",
       "crawl": {
         "loadedUrl": "https://starfieldlabs.ai/ai-hackathons?utm_source=lablab&utm_medium=redirect",
-        "loadedTime": "2026-12-06T12:23:41.871Z",
+        "loadedTime": "2026-12-06T23:34:29.340Z",
         "referrerUrl": "https://lablab.ai/event",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342422,30 +342422,30 @@
           "alt-svc": "h3=\":443\"; ma=86400",
           "cache-control": "public, max-age=0, s-maxage=86400, stale-if-error=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b43637a96eaf3-ORD",
+          "cf-ray": "a65f19fcfc3179cf-LAX",
           "content-encoding": "br",
-          "content-security-policy": "default-src 'self'; script-src 'self' 'sha256-sg5SZFzxiLxdVUxscHlSjzQa+xmJYjjIM/Z3US2pqZs=' 'sha256-LexGr206miiIsxfrLHYiOtlXkuX8kbSaFLWH5k8DJoc=' 'sha256-i+L9t/bVTTJdSRvFCoylRQO/mNDn3WKjLbFoZOkZB0k=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-SKuH9zcLba6r7JeCT3SfR+RqRyuKmhYE4PVX6BFvt9c='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://images.starfieldlabs.ai https://storage.googleapis.com/starfield-labs-prod-events-host/variants/ https://storage.googleapis.com/starfield-labs-prod-content-covers/checked/ https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/; media-src 'self' https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/ https://images.starfieldlabs.ai/site/; font-src 'self'; connect-src 'self' https://storage.googleapis.com/starfield-labs-prod-identity/incoming/ https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://storage.googleapis.com/starfield-labs-prod-team-files/incoming/ https://storage.googleapis.com/starfield-labs-prod-judging/incoming/ https://storage.googleapis.com/starfield-labs-prod-events-host/incoming/ https://storage.googleapis.com/starfield-labs-prod-content-covers/incoming/; worker-src starfieldlabs.ai/sw.js starfieldlabs.ai/_next/static/; frame-src 'none'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'",
+          "content-security-policy": "default-src 'self'; script-src 'self' 'sha256-sg5SZFzxiLxdVUxscHlSjzQa+xmJYjjIM/Z3US2pqZs=' 'sha256-LexGr206miiIsxfrLHYiOtlXkuX8kbSaFLWH5k8DJoc=' 'sha256-i+L9t/bVTTJdSRvFCoylRQO/mNDn3WKjLbFoZOkZB0k=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-yRRAnBwCjXkUycDsEv6e+3qTZ2zF3NMBQbhGD/Jgwhs='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://images.starfieldlabs.ai https://storage.googleapis.com/starfield-labs-prod-events-host/variants/ https://storage.googleapis.com/starfield-labs-prod-content-covers/checked/ https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/; media-src 'self' https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/ https://images.starfieldlabs.ai/site/; font-src 'self'; connect-src 'self' https://storage.googleapis.com/starfield-labs-prod-identity/incoming/ https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://storage.googleapis.com/starfield-labs-prod-team-files/incoming/ https://storage.googleapis.com/starfield-labs-prod-judging/incoming/ https://storage.googleapis.com/starfield-labs-prod-events-host/incoming/ https://storage.googleapis.com/starfield-labs-prod-content-covers/incoming/; worker-src starfieldlabs.ai/sw.js starfieldlabs.ai/_next/static/; frame-src 'none'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:41 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:28 GMT",
           "link": "</_next/static/media/archivo_latin_wdth_normal-s.p.1h4hl0m83hjjz.woff2?dpl=17440053dbf00527fc9e3e3f696ad5d795ae190b>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </icons/lablab-logo.png>; rel=preload; as=\"image\", </_next/static/chunks/3kxk39xm2gzgu.css?dpl=17440053dbf00527fc9e3e3f696ad5d795ae190b>; rel=preload; as=\"style\", </_next/static/chunks/1_bld3brjr81-.css?dpl=17440053dbf00527fc9e3e3f696ad5d795ae190b>; rel=preload; as=\"style\", </_next/static/chunks/2hj-f513ghutr.css?dpl=17440053dbf00527fc9e3e3f696ad5d795ae190b>; rel=preload; as=\"style\", </_next/static/chunks/1ijcf3w62oq7f.css?dpl=17440053dbf00527fc9e3e3f696ad5d795ae190b>; rel=preload; as=\"style\", </_next/static/chunks/3ywn_x_julxy0.css?dpl=17440053dbf00527fc9e3e3f696ad5d795ae190b>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
           "permissions-policy": "accelerometer=(), browsing-topics=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), hid=(), magnetometer=(), microphone=(), midi=(), payment=(), serial=(), usb=()",
           "referrer-policy": "strict-origin-when-cross-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=bIS6tg7k%2BRO4KdVtKRSwcQFZ21GhbnmwumL40XGt4tLaZWqOBNG4Y4KQtLS25r0DPW4ejBW1PSJSkrhkfdGtbsBtr7Q%2F9Z7vCE2jxXPIVWd1KmUTRNMWLgAwdXKj2zRt7hA%3D\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=8HxrqZfH%2F7u0M2h6nWQQUkSt0%2F2JTxzyMqXVIeTGInci7fEeTIQOpzoN7b6CHJg4F8YF354AIrSh1evCnFmSmwHgm5soZpzqZ%2B8KVR5DqVVwXVUo%2BTqUYz1zDAR4ablUeJM%3D\"}]}",
           "server": "cloudflare",
           "strict-transport-security": "max-age=31536000; includeSubDomains",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
           "via": "1.1 google",
-          "x-cloud-trace-context": "fe18a03b3814ec8af9ee7feb9fbc5064",
+          "x-cloud-trace-context": "5c7aef4a767772813437943ff3827d31",
           "x-content-type-options": "nosniff",
           "x-robots-tag": "index, follow"
         }
       },
       "screenshotUrl": null,
-      "text": "AI hackathons | Starfield Labs\nEvents\nJoin upcoming online and in-person AI hackathons and build real AI projects with developers from around the world. Whether you're a beginner writing your first prompt, AI researcher or a professional developer shipping production apps, every hackathon is open to all skill levels.\nBuild AI agents, LLM apps and generative AI tools, team up or go solo, claim free credits, access new tools and AI models, and compete for cash prizes and recognition.\nBrowse upcoming AI hackathons and coding competitions, and register for free today.\nUltimate AI Game Hackathon\nTook the week off for GTA VI? Respect. Now build your own game. Inspired by GTA VI.\nNov 30, 2026 \u2013 Jan 31, 2027235 joined\nTop prizePS5 Pro + GTA VI\nOpens the hackathon to register. You'll sign in to Starfield Labs first if you aren't signed in.\nLive\nOnline\nDark Factory Hackathon\nOpen models. Real code. One BAND of agents. Build a multi-agent system where at least three agents plan, hand off and check each other's work through BAND. Any model works, with a focus on open-weight ones, via an API or locally. Teams of 1-6, fully online, free to join.\nDec 14 \u2013 21414 joined\nOpens the hackathon to register. You'll sign in to Starfield Labs first if you aren't signed in.\nOpen\nOnline\nAI for Connectivity Hackathon II: Building Resilient Networks\nThe second AI for Connectivity hackathon, held February 28 to March 2, 2025, online and at the NTT DATA Living Lab in Barcelona during MWC 2025, where teams built open-source AI for public sector networks in underserved regions, for $5,000 in prizes.\nFeb 28 \u2013 Mar 2, 20252,128 joined\nEnded\nGenerative AI Hackathon with IBM Granite\nA 48-hour online hackathon with IBM on building generative AI solutions with IBM Granite models that automate workflows and make business operations more efficient, solo or in teams, for a $10,000 prize pool.\nFeb 21 \u2013 23, 20253,096 joined\nEnded\nFall in Love with Deepseek\nA two-day online hackathon on building applications with DeepSeek's AI search and discovery models, solo or in teams, where the top teams won a fast-track interview for the lablab NEXT accelerator, EigentBOT plans, and a cash award for the best use of AI/ML API.\nFeb 14 \u2013 16, 20251,550 joined\nEnded\nAIstronauts: Space Agents on a mission\nA two-day online hackathon from 7 to 9 February 2025 on building AI agents for space exploration, from automating mission operations to opening up space data, solo or in teams, where the top teams won a fast-track interview for the lablab NEXT accelerator.\nFeb 7 \u2013 9, 20251,056 joined\nEnded\nAI for connectivity hackathon\nA hackathon from 24 to 26 January 2025, online and on site in Geneva, run with Giga, a UNICEF and ITU initiative, on open-source AI that helps plan, buy, run, and maintain internet networks for schools and health centers in underserved regions; top teams joined an incubator.\nJan 24 \u2013 26, 20253,491 joined\nEnded\nLokahi Innovation in Healthcare\nLokahi Innovation in Healthcare was a two-day hybrid hackathon in December 2024, on site in Honolulu, Hawaii, and online. Solo builders and teams used AI, data analytics, and cloud computing to improve healthcare in Hawaii and beyond, for $5,000 in cash prizes.\nDec 7 \u2013 11, 20246,890 joined\nEnded\nGemma 2 AI Challenge\nGemma 2 AI Challenge ran from November 28 to December 1, 2024, online and with hands-on workshops at Google Cloud Space in London on the first evening. Solo builders and teams worked with Google's open Gemma 2 models, competing for Google swag and time with the Gemma team.\nNov 28 \u2013 Dec 1, 20242,418 joined\nEnded\nHackathon Llama Impatto Roma\nHackathon online e in presenza a Binario F, lo spazio di Meta a Roma, dal 29 novembre al 1 dicembre 2024, riservato a chi vive in Italia. I partecipanti hanno usato Llama 3.1 per migliorare il benessere dei cittadini, con fino a $5.000 in premi.\nNov 29 \u2013 Dec 1, 2024839 joined\nEnded\nLlama Impact Pan-LATAM Hackathon-es\nHackathon en l\u00ednea del 22 al 25 de noviembre de 2024, solo para participantes de Am\u00e9rica Latina. Los equipos usaron los modelos Llama de Meta para mejorar la educaci\u00f3n, impulsar el desarrollo econ\u00f3mico y llevar la IA a zonas con poca conectividad, con $5,000 d\u00f3lares en premios.\nNov 22 \u2013 25, 20242,042 joined\nEnded\nIBM watsonx Assistant\nIBM watsonx Assistant was a 48-hour online hackathon from November 15 to 18, 2024. Solo builders and teams designed conversational AI assistants with IBM watsonx Assistant, competing for a $14,500 prize pool and a fast-track interview for the Lablab NEXT accelerator.\nNov 15 \u2013 18, 202411,672 joined\nEnded\nLlama Impact Hackathon\nLlama Impact Hackathon ran from November 8 to 10, 2024, online and on site at MindsDB in San Francisco. Solo builders and teams used Meta's Llama models for low-resource languages, public services, and Llama developer tools, competing for a $22,250 prize pool.\nNov 9 \u2013 11, 20243,418 joined\nEnded\nEdge Runners 3.2\nEdge Runners 3.2 was a 48-hour online hackathon, October 18 to 20, 2024, where builders made apps with Meta's Llama 3.2. It offered $5,000 in prizes, a fast-track to the Lablab NEXT accelerator, and a telecom side quest whose winners could join UNICEF Giga Hackathons.\nOct 18 \u2013 20, 20241,089 joined\nEnded\nBuild fast Ship fast with Replit & Cursor Hackathon\nAn online hackathon from October 11 to 13, 2024, where developers used Replit, Cursor, and Anthropic's Claude Sonnet to build, prototype, and ship apps faster. The best teams won a fast-track interview for the lablab NEXT accelerator.\nOct 11 \u2013 13, 2024836 joined\nEnded\nElevenLabs AI Audio Challenge\nElevenLabs AI Audio Challenge ran from September 11 to October 11, 2024, for teams of 2 to 6 building AI audio solutions with ElevenLabs technology. Finalists presented at the ML in PL Conference in Warsaw on November 7, and the prize pool was $6,666.\nSep 11 \u2013 Oct 12, 2024492 joined\nEnded\nReasoning with o1\nA one-week online hackathon, October 4 to 11, 2024, to build early apps on OpenAI's o1 reasoning models, solo or in teams. The top projects won a fast-track interview for the lablab NEXT accelerator.\nOct 4 \u2013 11, 20241,439 joined\nEnded\nAI Agents Hack with LabLab and MindsDB\nBuilders made proactive AI agents over a weekend in September 2024, online or on site in San Francisco, alone or in teams, for a $10,000 prize pool plus partner awards in cash and API credits.\nSep 14 \u2013 16, 20244,018 joined\nEnded\nGenerative AI Hackathon with IBM watsonx\nA two-day online hackathon in August 2024 for generative AI apps built on IBM watsonx.ai and Granite, solo or in teams, with $10,000 in cash, IBM Cloud credits, and a Granite award.\nAug 23 \u2013 26, 20248,956 joined\nEnded\nBuild Your AI Startup #2: Edge Runners\nThe second Build Your AI Startup hackathon, online in August 2024, asked solo builders and teams to turn a prototype into a startup, with a fast-track interview for the lablab NEXT accelerator as the prize.\nAug 16 \u2013 23, 20242,402 joined\nEnded\nFalcon Hackathon\nBuilders made apps with TII's Falcon models through AI71's API Hub, online from July 26 to August 7, 2024, alone or in teams, competing for $20,000 in cash and compute credits.\nJul 26 \u2013 Aug 7, 202414,353 joined\nEnded\nLlama 3 Hackathon\nA 48-hour online hackathon in July 2024 for apps built on Meta's Llama 3, with a fast-track to the lablab NEXT accelerator, cash, credits, and gear from LlamaIndex, Together AI, and Zilliz.\nJul 19 \u2013 21, 20247,653 joined\nEnded\nCodestral Hackathon: 24 Hours Challenge\nA 24-hour challenge in July 2024 to build a product with Codestral, Mistral AI's first open-weight code model, at its core, alone or in a team, for a fast-track interview with the lablab NEXT accelerator.\nJul 16 \u2013 17, 20243,230 joined\nEnded\nBuild with Low-Code: Langflow Hack\nA 48-hour online hackathon in July 2024 for apps built with Langflow's low-code framework and API, with $5,000 in prizes across three places and two special awards.\nJul 12 \u2013 15, 20241,346 joined\nEnded",
+      "text": "AI hackathons | Starfield Labs\nEvents\nJoin upcoming online and in-person AI hackathons and build real AI projects with developers from around the world. Whether you're a beginner writing your first prompt, AI researcher or a professional developer shipping production apps, every hackathon is open to all skill levels.\nBuild AI agents, LLM apps and generative AI tools, team up or go solo, claim free credits, access new tools and AI models, and compete for cash prizes and recognition.\nBrowse upcoming AI hackathons and coding competitions, and register for free today.\nUltimate AI Game Hackathon\nTook the week off for GTA VI? Respect. Now build your own game. Inspired by GTA VI.\nNov 30, 2026 \u2013 Jan 31, 2027254 joined\nTop prizePS5 Pro + GTA VI\nOpens the hackathon to register. You'll sign in to Starfield Labs first if you aren't signed in.\nLive\nOnline\nDark Factory Hackathon\nOpen models. Real code. One BAND of agents. Build a multi-agent system where at least three agents plan, hand off and check each other's work through BAND. Any model works, with a focus on open-weight ones, via an API or locally. Teams of 1-6, fully online, free to join.\nDec 14 \u2013 21454 joined\nOpens the hackathon to register. You'll sign in to Starfield Labs first if you aren't signed in.\nOpen\nOnline\nAI for Connectivity Hackathon II: Building Resilient Networks\nThe second AI for Connectivity hackathon, held February 28 to March 2, 2025, online and at the NTT DATA Living Lab in Barcelona during MWC 2025, where teams built open-source AI for public sector networks in underserved regions, for $5,000 in prizes.\nFeb 28 \u2013 Mar 2, 20252,128 joined\nEnded\nGenerative AI Hackathon with IBM Granite\nA 48-hour online hackathon with IBM on building generative AI solutions with IBM Granite models that automate workflows and make business operations more efficient, solo or in teams, for a $10,000 prize pool.\nFeb 21 \u2013 23, 20253,096 joined\nEnded\nFall in Love with Deepseek\nA two-day online hackathon on building applications with DeepSeek's AI search and discovery models, solo or in teams, where the top teams won a fast-track interview for the lablab NEXT accelerator, EigentBOT plans, and a cash award for the best use of AI/ML API.\nFeb 14 \u2013 16, 20251,550 joined\nEnded\nAIstronauts: Space Agents on a mission\nA two-day online hackathon from 7 to 9 February 2025 on building AI agents for space exploration, from automating mission operations to opening up space data, solo or in teams, where the top teams won a fast-track interview for the lablab NEXT accelerator.\nFeb 7 \u2013 9, 20251,056 joined\nEnded\nAI for connectivity hackathon\nA hackathon from 24 to 26 January 2025, online and on site in Geneva, run with Giga, a UNICEF and ITU initiative, on open-source AI that helps plan, buy, run, and maintain internet networks for schools and health centers in underserved regions; top teams joined an incubator.\nJan 24 \u2013 26, 20253,491 joined\nEnded\nLokahi Innovation in Healthcare\nLokahi Innovation in Healthcare was a two-day hybrid hackathon in December 2024, on site in Honolulu, Hawaii, and online. Solo builders and teams used AI, data analytics, and cloud computing to improve healthcare in Hawaii and beyond, for $5,000 in cash prizes.\nDec 7 \u2013 11, 20246,890 joined\nEnded\nGemma 2 AI Challenge\nGemma 2 AI Challenge ran from November 28 to December 1, 2024, online and with hands-on workshops at Google Cloud Space in London on the first evening. Solo builders and teams worked with Google's open Gemma 2 models, competing for Google swag and time with the Gemma team.\nNov 28 \u2013 Dec 1, 20242,418 joined\nEnded\nHackathon Llama Impatto Roma\nHackathon online e in presenza a Binario F, lo spazio di Meta a Roma, dal 29 novembre al 1 dicembre 2024, riservato a chi vive in Italia. I partecipanti hanno usato Llama 3.1 per migliorare il benessere dei cittadini, con fino a $5.000 in premi.\nNov 29 \u2013 Dec 1, 2024839 joined\nEnded\nLlama Impact Pan-LATAM Hackathon-es\nHackathon en l\u00ednea del 22 al 25 de noviembre de 2024, solo para participantes de Am\u00e9rica Latina. Los equipos usaron los modelos Llama de Meta para mejorar la educaci\u00f3n, impulsar el desarrollo econ\u00f3mico y llevar la IA a zonas con poca conectividad, con $5,000 d\u00f3lares en premios.\nNov 22 \u2013 25, 20242,042 joined\nEnded\nIBM watsonx Assistant\nIBM watsonx Assistant was a 48-hour online hackathon from November 15 to 18, 2024. Solo builders and teams designed conversational AI assistants with IBM watsonx Assistant, competing for a $14,500 prize pool and a fast-track interview for the Lablab NEXT accelerator.\nNov 15 \u2013 18, 202411,672 joined\nEnded\nLlama Impact Hackathon\nLlama Impact Hackathon ran from November 8 to 10, 2024, online and on site at MindsDB in San Francisco. Solo builders and teams used Meta's Llama models for low-resource languages, public services, and Llama developer tools, competing for a $22,250 prize pool.\nNov 9 \u2013 11, 20243,418 joined\nEnded\nEdge Runners 3.2\nEdge Runners 3.2 was a 48-hour online hackathon, October 18 to 20, 2024, where builders made apps with Meta's Llama 3.2. It offered $5,000 in prizes, a fast-track to the Lablab NEXT accelerator, and a telecom side quest whose winners could join UNICEF Giga Hackathons.\nOct 18 \u2013 20, 20241,089 joined\nEnded\nBuild fast Ship fast with Replit & Cursor Hackathon\nAn online hackathon from October 11 to 13, 2024, where developers used Replit, Cursor, and Anthropic's Claude Sonnet to build, prototype, and ship apps faster. The best teams won a fast-track interview for the lablab NEXT accelerator.\nOct 11 \u2013 13, 2024836 joined\nEnded\nElevenLabs AI Audio Challenge\nElevenLabs AI Audio Challenge ran from September 11 to October 11, 2024, for teams of 2 to 6 building AI audio solutions with ElevenLabs technology. Finalists presented at the ML in PL Conference in Warsaw on November 7, and the prize pool was $6,666.\nSep 11 \u2013 Oct 12, 2024492 joined\nEnded\nReasoning with o1\nA one-week online hackathon, October 4 to 11, 2024, to build early apps on OpenAI's o1 reasoning models, solo or in teams. The top projects won a fast-track interview for the lablab NEXT accelerator.\nOct 4 \u2013 11, 20241,439 joined\nEnded\nAI Agents Hack with LabLab and MindsDB\nBuilders made proactive AI agents over a weekend in September 2024, online or on site in San Francisco, alone or in teams, for a $10,000 prize pool plus partner awards in cash and API credits.\nSep 14 \u2013 16, 20244,018 joined\nEnded\nGenerative AI Hackathon with IBM watsonx\nA two-day online hackathon in August 2024 for generative AI apps built on IBM watsonx.ai and Granite, solo or in teams, with $10,000 in cash, IBM Cloud credits, and a Granite award.\nAug 23 \u2013 26, 20248,956 joined\nEnded\nBuild Your AI Startup #2: Edge Runners\nThe second Build Your AI Startup hackathon, online in August 2024, asked solo builders and teams to turn a prototype into a startup, with a fast-track interview for the lablab NEXT accelerator as the prize.\nAug 16 \u2013 23, 20242,402 joined\nEnded\nFalcon Hackathon\nBuilders made apps with TII's Falcon models through AI71's API Hub, online from July 26 to August 7, 2024, alone or in teams, competing for $20,000 in cash and compute credits.\nJul 26 \u2013 Aug 7, 202414,353 joined\nEnded\nLlama 3 Hackathon\nA 48-hour online hackathon in July 2024 for apps built on Meta's Llama 3, with a fast-track to the lablab NEXT accelerator, cash, credits, and gear from LlamaIndex, Together AI, and Zilliz.\nJul 19 \u2013 21, 20247,653 joined\nEnded\nCodestral Hackathon: 24 Hours Challenge\nA 24-hour challenge in July 2024 to build a product with Codestral, Mistral AI's first open-weight code model, at its core, alone or in a team, for a fast-track interview with the lablab NEXT accelerator.\nJul 16 \u2013 17, 20243,230 joined\nEnded\nBuild with Low-Code: Langflow Hack\nA 48-hour online hackathon in July 2024 for apps built with Langflow's low-code framework and API, with $5,000 in prizes across three places and two special awards.\nJul 12 \u2013 15, 20241,346 joined\nEnded",
       "html": null,
       "htmlUrl": null,
-      "markdown": "# AI hackathons | Starfield Labs\n\nEvents\n\nJoin upcoming online and in-person AI hackathons and build real AI projects with developers from around the world. Whether you're a beginner writing your first prompt, AI researcher or a professional developer shipping production apps, every hackathon is open to all skill levels.\n\nBuild AI agents, LLM apps and generative AI tools, team up or go solo, claim free credits, access new tools and AI models, and compete for cash prizes and recognition.\n\nBrowse upcoming AI hackathons and coding competitions, and register for free today.\n\n*   ## [Ultimate AI Game Hackathon](https://lablab.ai/ai-hackathons/ultimate-ai-game-hackathon)\n    \n    Took the week off for GTA VI? Respect. Now build your own game. Inspired by GTA VI.\n    \n    Nov 30, 2026\u2009\u2013\u2009Jan 31, 2027235 joined\n    \n    Top prizePS5 Pro + GTA VI\n    \n    Opens the hackathon to register. You'll sign in to Starfield Labs first if you aren't signed in.\n    \n    Live\n    \n    Online\n    \n*   ## [Dark Factory Hackathon](https://lablab.ai/ai-hackathons/dark-factory-hackathon)\n    \n    Open models. Real code. One BAND of agents. Build a multi-agent system where at least three agents plan, hand off and check each other's work through BAND. Any model works, with a focus on open-weight ones, via an API or locally. Teams of 1-6, fully online, free to join.\n    \n    Dec 14\u2009\u2013\u200921414 joined\n    \n    Opens the hackathon to register. You'll sign in to Starfield Labs first if you aren't signed in.\n    \n    Open\n    \n    Online\n    \n*   ## [AI for Connectivity Hackathon II: Building Resilient Networks](https://lablab.ai/ai-hackathons/ai-for-connectivity-hackathon-building-resilient-networks)\n    \n    The second AI for Connectivity hackathon, held February 28 to March 2, 2025, online and at the NTT DATA Living Lab in Barcelona during MWC 2025, where teams built open-source AI for public sector networks in underserved regions, for $5,000 in prizes.\n    \n    Feb 28\u2009\u2013\u2009Mar 2, 20252,128 joined\n    \n    Ended\n    \n*   ## [Generative AI Hackathon with IBM Granite](https://lablab.ai/ai-hackathons/generative-ai-hackathon-with-ibm-granite)\n    \n    A 48-hour online hackathon with IBM on building generative AI solutions with IBM Granite models that automate workflows and make business operations more efficient, solo or in teams, for a $10,000 prize pool.\n    \n    Feb 21\u2009\u2013\u200923, 20253,096 joined\n    \n    Ended\n    \n*   ## [Fall in Love with Deepseek](https://lablab.ai/ai-hackathons/fall-in-love-with-deepseek)\n    \n    A two-day online hackathon on building applications with DeepSeek's AI search and discovery models, solo or in teams, where the top teams won a fast-track interview for the lablab NEXT accelerator, EigentBOT plans, and a cash award for the best use of AI/ML API.\n    \n    Feb 14\u2009\u2013\u200916, 20251,550 joined\n    \n    Ended\n    \n*   ## [AIstronauts: Space Agents on a mission](https://lablab.ai/ai-hackathons/aistronauts-space-agents-on-a-mission)\n    \n    A two-day online hackathon from 7 to 9 February 2025 on building AI agents for space exploration, from automating mission operations to opening up space data, solo or in teams, where the top teams won a fast-track interview for the lablab NEXT accelerator.\n    \n    Feb 7\u2009\u2013\u20099, 20251,056 joined\n    \n    Ended\n    \n*   ## [AI for connectivity hackathon](https://lablab.ai/ai-hackathons/ai-for-connectivity-hackathon)\n    \n    A hackathon from 24 to 26 January 2025, online and on site in Geneva, run with Giga, a UNICEF and ITU initiative, on open-source AI that helps plan, buy, run, and maintain internet networks for schools and health centers in underserved regions; top teams joined an incubator.\n    \n    Jan 24\u2009\u2013\u200926, 20253,491 joined\n    \n    Ended\n    \n*   ## [Lokahi Innovation in Healthcare](https://lablab.ai/ai-hackathons/lokahi-innovation-in-healthcare)\n    \n    Lokahi Innovation in Healthcare was a two-day hybrid hackathon in December 2024, on site in Honolulu, Hawaii, and online. Solo builders and teams used AI, data analytics, and cloud computing to improve healthcare in Hawaii and beyond, for $5,000 in cash prizes.\n    \n    Dec 7\u2009\u2013\u200911, 20246,890 joined\n    \n    Ended\n    \n*   ## [Gemma 2 AI Challenge](https://lablab.ai/ai-hackathons/gemma-2-ai-challenge)\n    \n    Gemma 2 AI Challenge ran from November 28 to December 1, 2024, online and with hands-on workshops at Google Cloud Space in London on the first evening. Solo builders and teams worked with Google's open Gemma 2 models, competing for Google swag and time with the Gemma team.\n    \n    Nov 28\u2009\u2013\u2009Dec 1, 20242,418 joined\n    \n    Ended\n    \n*   ## [Hackathon Llama Impatto Roma](https://lablab.ai/ai-hackathons/hackathon-llama-impatto-roma)\n    \n    Hackathon online e in presenza a Binario F, lo spazio di Meta a Roma, dal 29 novembre al 1 dicembre 2024, riservato a chi vive in Italia. I partecipanti hanno usato Llama 3.1 per migliorare il benessere dei cittadini, con fino a $5.000 in premi.\n    \n    Nov 29\u2009\u2013\u2009Dec 1, 2024839 joined\n    \n    Ended\n    \n*   ## [Llama Impact Pan-LATAM Hackathon-es](https://lablab.ai/ai-hackathons/hackathon-llama-impact-pan-latam-es)\n    \n    Hackathon en l\u00ednea del 22 al 25 de noviembre de 2024, solo para participantes de Am\u00e9rica Latina. Los equipos usaron los modelos Llama de Meta para mejorar la educaci\u00f3n, impulsar el desarrollo econ\u00f3mico y llevar la IA a zonas con poca conectividad, con $5,000 d\u00f3lares en premios.\n    \n    Nov 22\u2009\u2013\u200925, 20242,042 joined\n    \n    Ended\n    \n*   ## [IBM watsonx Assistant](https://lablab.ai/ai-hackathons/ibm-watsonx-assistant)\n    \n    IBM watsonx Assistant was a 48-hour online hackathon from November 15 to 18, 2024. Solo builders and teams designed conversational AI assistants with IBM watsonx Assistant, competing for a $14,500 prize pool and a fast-track interview for the Lablab NEXT accelerator.\n    \n    Nov 15\u2009\u2013\u200918, 202411,672 joined\n    \n    Ended\n    \n*   ## [Llama Impact Hackathon](https://lablab.ai/ai-hackathons/llama-impact-hackathon)\n    \n    Llama Impact Hackathon ran from November 8 to 10, 2024, online and on site at MindsDB in San Francisco. Solo builders and teams used Meta's Llama models for low-resource languages, public services, and Llama developer tools, competing for a $22,250 prize pool.\n    \n    Nov 9\u2009\u2013\u200911, 20243,418 joined\n    \n    Ended\n    \n*   ## [Edge Runners 3.2](https://lablab.ai/ai-hackathons/edge-runners-3-point-2)\n    \n    Edge Runners 3.2 was a 48-hour online hackathon, October 18 to 20, 2024, where builders made apps with Meta's Llama 3.2. It offered $5,000 in prizes, a fast-track to the Lablab NEXT accelerator, and a telecom side quest whose winners could join UNICEF Giga Hackathons.\n    \n    Oct 18\u2009\u2013\u200920, 20241,089 joined\n    \n    Ended\n    \n*   ## [Build fast Ship fast with Replit & Cursor Hackathon](https://lablab.ai/ai-hackathons/replit-and-cursor-hackathon)\n    \n    An online hackathon from October 11 to 13, 2024, where developers used Replit, Cursor, and Anthropic's Claude Sonnet to build, prototype, and ship apps faster. The best teams won a fast-track interview for the lablab NEXT accelerator.\n    \n    Oct 11\u2009\u2013\u200913, 2024836 joined\n    \n    Ended\n    \n*   ## [ElevenLabs AI Audio Challenge](https://lablab.ai/ai-hackathons/elevenlabs-ai-audio-challenge)\n    \n    ElevenLabs AI Audio Challenge ran from September 11 to October 11, 2024, for teams of 2 to 6 building AI audio solutions with ElevenLabs technology. Finalists presented at the ML in PL Conference in Warsaw on November 7, and the prize pool was $6,666.\n    \n    Sep 11\u2009\u2013\u2009Oct 12, 2024492 joined\n    \n    Ended\n    \n*   ## [Reasoning with o1](https://lablab.ai/ai-hackathons/strawberry-reasoning-with-o1)\n    \n    A one-week online hackathon, October 4 to 11, 2024, to build early apps on OpenAI's o1 reasoning models, solo or in teams. The top projects won a fast-track interview for the lablab NEXT accelerator.\n    \n    Oct 4\u2009\u2013\u200911, 20241,439 joined\n    \n    Ended\n    \n*   ## [AI Agents Hack with LabLab and MindsDB](https://lablab.ai/ai-hackathons/ai-agents-hack-with-lablab-and-mindsdb)\n    \n    Builders made proactive AI agents over a weekend in September 2024, online or on site in San Francisco, alone or in teams, for a $10,000 prize pool plus partner awards in cash and API credits.\n    \n    Sep 14\u2009\u2013\u200916, 20244,018 joined\n    \n    Ended\n    \n*   ## [Generative AI Hackathon with IBM watsonx](https://lablab.ai/ai-hackathons/ibm-watsonx-challenge)\n    \n    A two-day online hackathon in August 2024 for generative AI apps built on IBM watsonx.ai and Granite, solo or in teams, with $10,000 in cash, IBM Cloud credits, and a Granite award.\n    \n    Aug 23\u2009\u2013\u200926, 20248,956 joined\n    \n    Ended\n    \n*   ## [Build Your AI Startup #2: Edge Runners](https://lablab.ai/ai-hackathons/next2-edge-runners)\n    \n    The second Build Your AI Startup hackathon, online in August 2024, asked solo builders and teams to turn a prototype into a startup, with a fast-track interview for the lablab NEXT accelerator as the prize.\n    \n    Aug 16\u2009\u2013\u200923, 20242,402 joined\n    \n    Ended\n    \n*   ## [Falcon Hackathon](https://lablab.ai/ai-hackathons/falcon-hackathon)\n    \n    Builders made apps with TII's Falcon models through AI71's API Hub, online from July 26 to August 7, 2024, alone or in teams, competing for $20,000 in cash and compute credits.\n    \n    Jul 26\u2009\u2013\u2009Aug 7, 202414,353 joined\n    \n    Ended\n    \n*   ## [Llama 3 Hackathon](https://lablab.ai/ai-hackathons/llama-3-ai-hackathon)\n    \n    A 48-hour online hackathon in July 2024 for apps built on Meta's Llama 3, with a fast-track to the lablab NEXT accelerator, cash, credits, and gear from LlamaIndex, Together AI, and Zilliz.\n    \n    Jul 19\u2009\u2013\u200921, 20247,653 joined\n    \n    Ended\n    \n*   ## [Codestral Hackathon: 24 Hours Challenge](https://lablab.ai/ai-hackathons/codestral-ai-hackathon)\n    \n    A 24-hour challenge in July 2024 to build a product with Codestral, Mistral AI's first open-weight code model, at its core, alone or in a team, for a fast-track interview with the lablab NEXT accelerator.\n    \n    Jul 16\u2009\u2013\u200917, 20243,230 joined\n    \n    Ended\n    \n*   ## [Build with Low-Code: Langflow Hack](https://lablab.ai/ai-hackathons/langflow-hackathon)\n    \n    A 48-hour online hackathon in July 2024 for apps built with Langflow's low-code framework and API, with $5,000 in prizes across three places and two special awards.\n    \n    Jul 12\u2009\u2013\u200915, 20241,346 joined\n    \n    Ended",
+      "markdown": "# AI hackathons | Starfield Labs\n\nEvents\n\nJoin upcoming online and in-person AI hackathons and build real AI projects with developers from around the world. Whether you're a beginner writing your first prompt, AI researcher or a professional developer shipping production apps, every hackathon is open to all skill levels.\n\nBuild AI agents, LLM apps and generative AI tools, team up or go solo, claim free credits, access new tools and AI models, and compete for cash prizes and recognition.\n\nBrowse upcoming AI hackathons and coding competitions, and register for free today.\n\n*   ## [Ultimate AI Game Hackathon](https://lablab.ai/ai-hackathons/ultimate-ai-game-hackathon)\n    \n    Took the week off for GTA VI? Respect. Now build your own game. Inspired by GTA VI.\n    \n    Nov 30, 2026\u2009\u2013\u2009Jan 31, 2027254 joined\n    \n    Top prizePS5 Pro + GTA VI\n    \n    Opens the hackathon to register. You'll sign in to Starfield Labs first if you aren't signed in.\n    \n    Live\n    \n    Online\n    \n*   ## [Dark Factory Hackathon](https://lablab.ai/ai-hackathons/dark-factory-hackathon)\n    \n    Open models. Real code. One BAND of agents. Build a multi-agent system where at least three agents plan, hand off and check each other's work through BAND. Any model works, with a focus on open-weight ones, via an API or locally. Teams of 1-6, fully online, free to join.\n    \n    Dec 14\u2009\u2013\u200921454 joined\n    \n    Opens the hackathon to register. You'll sign in to Starfield Labs first if you aren't signed in.\n    \n    Open\n    \n    Online\n    \n*   ## [AI for Connectivity Hackathon II: Building Resilient Networks](https://lablab.ai/ai-hackathons/ai-for-connectivity-hackathon-building-resilient-networks)\n    \n    The second AI for Connectivity hackathon, held February 28 to March 2, 2025, online and at the NTT DATA Living Lab in Barcelona during MWC 2025, where teams built open-source AI for public sector networks in underserved regions, for $5,000 in prizes.\n    \n    Feb 28\u2009\u2013\u2009Mar 2, 20252,128 joined\n    \n    Ended\n    \n*   ## [Generative AI Hackathon with IBM Granite](https://lablab.ai/ai-hackathons/generative-ai-hackathon-with-ibm-granite)\n    \n    A 48-hour online hackathon with IBM on building generative AI solutions with IBM Granite models that automate workflows and make business operations more efficient, solo or in teams, for a $10,000 prize pool.\n    \n    Feb 21\u2009\u2013\u200923, 20253,096 joined\n    \n    Ended\n    \n*   ## [Fall in Love with Deepseek](https://lablab.ai/ai-hackathons/fall-in-love-with-deepseek)\n    \n    A two-day online hackathon on building applications with DeepSeek's AI search and discovery models, solo or in teams, where the top teams won a fast-track interview for the lablab NEXT accelerator, EigentBOT plans, and a cash award for the best use of AI/ML API.\n    \n    Feb 14\u2009\u2013\u200916, 20251,550 joined\n    \n    Ended\n    \n*   ## [AIstronauts: Space Agents on a mission](https://lablab.ai/ai-hackathons/aistronauts-space-agents-on-a-mission)\n    \n    A two-day online hackathon from 7 to 9 February 2025 on building AI agents for space exploration, from automating mission operations to opening up space data, solo or in teams, where the top teams won a fast-track interview for the lablab NEXT accelerator.\n    \n    Feb 7\u2009\u2013\u20099, 20251,056 joined\n    \n    Ended\n    \n*   ## [AI for connectivity hackathon](https://lablab.ai/ai-hackathons/ai-for-connectivity-hackathon)\n    \n    A hackathon from 24 to 26 January 2025, online and on site in Geneva, run with Giga, a UNICEF and ITU initiative, on open-source AI that helps plan, buy, run, and maintain internet networks for schools and health centers in underserved regions; top teams joined an incubator.\n    \n    Jan 24\u2009\u2013\u200926, 20253,491 joined\n    \n    Ended\n    \n*   ## [Lokahi Innovation in Healthcare](https://lablab.ai/ai-hackathons/lokahi-innovation-in-healthcare)\n    \n    Lokahi Innovation in Healthcare was a two-day hybrid hackathon in December 2024, on site in Honolulu, Hawaii, and online. Solo builders and teams used AI, data analytics, and cloud computing to improve healthcare in Hawaii and beyond, for $5,000 in cash prizes.\n    \n    Dec 7\u2009\u2013\u200911, 20246,890 joined\n    \n    Ended\n    \n*   ## [Gemma 2 AI Challenge](https://lablab.ai/ai-hackathons/gemma-2-ai-challenge)\n    \n    Gemma 2 AI Challenge ran from November 28 to December 1, 2024, online and with hands-on workshops at Google Cloud Space in London on the first evening. Solo builders and teams worked with Google's open Gemma 2 models, competing for Google swag and time with the Gemma team.\n    \n    Nov 28\u2009\u2013\u2009Dec 1, 20242,418 joined\n    \n    Ended\n    \n*   ## [Hackathon Llama Impatto Roma](https://lablab.ai/ai-hackathons/hackathon-llama-impatto-roma)\n    \n    Hackathon online e in presenza a Binario F, lo spazio di Meta a Roma, dal 29 novembre al 1 dicembre 2024, riservato a chi vive in Italia. I partecipanti hanno usato Llama 3.1 per migliorare il benessere dei cittadini, con fino a $5.000 in premi.\n    \n    Nov 29\u2009\u2013\u2009Dec 1, 2024839 joined\n    \n    Ended\n    \n*   ## [Llama Impact Pan-LATAM Hackathon-es](https://lablab.ai/ai-hackathons/hackathon-llama-impact-pan-latam-es)\n    \n    Hackathon en l\u00ednea del 22 al 25 de noviembre de 2024, solo para participantes de Am\u00e9rica Latina. Los equipos usaron los modelos Llama de Meta para mejorar la educaci\u00f3n, impulsar el desarrollo econ\u00f3mico y llevar la IA a zonas con poca conectividad, con $5,000 d\u00f3lares en premios.\n    \n    Nov 22\u2009\u2013\u200925, 20242,042 joined\n    \n    Ended\n    \n*   ## [IBM watsonx Assistant](https://lablab.ai/ai-hackathons/ibm-watsonx-assistant)\n    \n    IBM watsonx Assistant was a 48-hour online hackathon from November 15 to 18, 2024. Solo builders and teams designed conversational AI assistants with IBM watsonx Assistant, competing for a $14,500 prize pool and a fast-track interview for the Lablab NEXT accelerator.\n    \n    Nov 15\u2009\u2013\u200918, 202411,672 joined\n    \n    Ended\n    \n*   ## [Llama Impact Hackathon](https://lablab.ai/ai-hackathons/llama-impact-hackathon)\n    \n    Llama Impact Hackathon ran from November 8 to 10, 2024, online and on site at MindsDB in San Francisco. Solo builders and teams used Meta's Llama models for low-resource languages, public services, and Llama developer tools, competing for a $22,250 prize pool.\n    \n    Nov 9\u2009\u2013\u200911, 20243,418 joined\n    \n    Ended\n    \n*   ## [Edge Runners 3.2](https://lablab.ai/ai-hackathons/edge-runners-3-point-2)\n    \n    Edge Runners 3.2 was a 48-hour online hackathon, October 18 to 20, 2024, where builders made apps with Meta's Llama 3.2. It offered $5,000 in prizes, a fast-track to the Lablab NEXT accelerator, and a telecom side quest whose winners could join UNICEF Giga Hackathons.\n    \n    Oct 18\u2009\u2013\u200920, 20241,089 joined\n    \n    Ended\n    \n*   ## [Build fast Ship fast with Replit & Cursor Hackathon](https://lablab.ai/ai-hackathons/replit-and-cursor-hackathon)\n    \n    An online hackathon from October 11 to 13, 2024, where developers used Replit, Cursor, and Anthropic's Claude Sonnet to build, prototype, and ship apps faster. The best teams won a fast-track interview for the lablab NEXT accelerator.\n    \n    Oct 11\u2009\u2013\u200913, 2024836 joined\n    \n    Ended\n    \n*   ## [ElevenLabs AI Audio Challenge](https://lablab.ai/ai-hackathons/elevenlabs-ai-audio-challenge)\n    \n    ElevenLabs AI Audio Challenge ran from September 11 to October 11, 2024, for teams of 2 to 6 building AI audio solutions with ElevenLabs technology. Finalists presented at the ML in PL Conference in Warsaw on November 7, and the prize pool was $6,666.\n    \n    Sep 11\u2009\u2013\u2009Oct 12, 2024492 joined\n    \n    Ended\n    \n*   ## [Reasoning with o1](https://lablab.ai/ai-hackathons/strawberry-reasoning-with-o1)\n    \n    A one-week online hackathon, October 4 to 11, 2024, to build early apps on OpenAI's o1 reasoning models, solo or in teams. The top projects won a fast-track interview for the lablab NEXT accelerator.\n    \n    Oct 4\u2009\u2013\u200911, 20241,439 joined\n    \n    Ended\n    \n*   ## [AI Agents Hack with LabLab and MindsDB](https://lablab.ai/ai-hackathons/ai-agents-hack-with-lablab-and-mindsdb)\n    \n    Builders made proactive AI agents over a weekend in September 2024, online or on site in San Francisco, alone or in teams, for a $10,000 prize pool plus partner awards in cash and API credits.\n    \n    Sep 14\u2009\u2013\u200916, 20244,018 joined\n    \n    Ended\n    \n*   ## [Generative AI Hackathon with IBM watsonx](https://lablab.ai/ai-hackathons/ibm-watsonx-challenge)\n    \n    A two-day online hackathon in August 2024 for generative AI apps built on IBM watsonx.ai and Granite, solo or in teams, with $10,000 in cash, IBM Cloud credits, and a Granite award.\n    \n    Aug 23\u2009\u2013\u200926, 20248,956 joined\n    \n    Ended\n    \n*   ## [Build Your AI Startup #2: Edge Runners](https://lablab.ai/ai-hackathons/next2-edge-runners)\n    \n    The second Build Your AI Startup hackathon, online in August 2024, asked solo builders and teams to turn a prototype into a startup, with a fast-track interview for the lablab NEXT accelerator as the prize.\n    \n    Aug 16\u2009\u2013\u200923, 20242,402 joined\n    \n    Ended\n    \n*   ## [Falcon Hackathon](https://lablab.ai/ai-hackathons/falcon-hackathon)\n    \n    Builders made apps with TII's Falcon models through AI71's API Hub, online from July 26 to August 7, 2024, alone or in teams, competing for $20,000 in cash and compute credits.\n    \n    Jul 26\u2009\u2013\u2009Aug 7, 202414,353 joined\n    \n    Ended\n    \n*   ## [Llama 3 Hackathon](https://lablab.ai/ai-hackathons/llama-3-ai-hackathon)\n    \n    A 48-hour online hackathon in July 2024 for apps built on Meta's Llama 3, with a fast-track to the lablab NEXT accelerator, cash, credits, and gear from LlamaIndex, Together AI, and Zilliz.\n    \n    Jul 19\u2009\u2013\u200921, 20247,653 joined\n    \n    Ended\n    \n*   ## [Codestral Hackathon: 24 Hours Challenge](https://lablab.ai/ai-hackathons/codestral-ai-hackathon)\n    \n    A 24-hour challenge in July 2024 to build a product with Codestral, Mistral AI's first open-weight code model, at its core, alone or in a team, for a fast-track interview with the lablab NEXT accelerator.\n    \n    Jul 16\u2009\u2013\u200917, 20243,230 joined\n    \n    Ended\n    \n*   ## [Build with Low-Code: Langflow Hack](https://lablab.ai/ai-hackathons/langflow-hackathon)\n    \n    A 48-hour online hackathon in July 2024 for apps built with Langflow's low-code framework and API, with $5,000 in prizes across three places and two special awards.\n    \n    Jul 12\u2009\u2013\u200915, 20241,346 joined\n    \n    Ended",
       "debug": {
         "requestHandlerMode": "http"
       },
@@ -342453,54 +342453,10 @@
       "title": "AI hackathons | Starfield Labs"
     },
     {
-      "url": "https://asmi.ro/Departamente",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Departamente",
-        "loadedTime": "2026-12-06T12:23:42.993Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 200,
-        "depth": 1,
-        "contentLengthBytes": 34031,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Departamente",
-        "title": "Departamente - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b43681a712f4f-LAX",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:42 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Tq8yt7zmgWV5Ln3qhiqoBwi%2BumMO4PV0YNc7rHndudvz3MMXhbWRbJfAOP4K%2FNAy2AmxsPztOtAGKC7V4QVP8hvb8PEF%2BHjtBEpurdaTPNtgIExzETkG6x9N\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=779",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Departamente - ASMI\nDesign & PR\nDac\u0103 am putea descrie acest departament \u00een dou\u0103 cuvinte acelea sigur ar fi \"Imaginea Asocia\u021biei\". Imagineaz\u0103-\u021bi pentru c\u00e2teva secunde cum ar ar\u0103ta un proiect f\u0103r\u0103 afi\u0219e, post\u0103ri pe Facebook sau pe Instagram. Fie c\u0103 este vorba de Recrut\u0103ri sau Petreceri, f\u0103r\u0103 o promovare ca la carte, lumea nu ar fi atras\u0103 de evenimentele noastre iar informa\u021bia ar ajunge la mult mai pu\u021bini oameni. De aceea, avem nevoie de mult ajutor din partea acestui departament pentru a transmite informa\u021bia \u00eentr-un mod c\u00e2t mai pl\u0103cut \u0219i mai atr\u0103g\u0103tor.\nTe consideri creativ \u0219i mereu \u021bi-ai dorit s\u0103 \u00eenve\u021bi concepte de baz\u0103 \u00een editare grafic\u0103? Sau deja te pricepi la programe de editare foto/video? Ai talent la desen, pasiune pentru fotografie sau pur \u0219i simplu \u00ee\u021bi dore\u0219ti s\u0103 \u00eenve\u021bi tot ce \u021bi-am enumerat? \u00censeamn\u0103 c\u0103 ai nimerit unde trebuie! La Design & PR \u00ee\u021bi po\u021bi dezvolta hard skillurile \u0219i po\u021bi s\u0103 aju\u021bi la toate proiectele Asocia\u021biei!\nMicah Iordache Director de departament\nAmelia Roibu Director de departament\nEduca\u021bional\nDepartamentul Educa\u021bional se ocup\u0103 direct de \u00eentreaga interac\u021biune at\u00e2t cu studen\u021bii facult\u0103\u021bii noastre, c\u00e2t \u0219i cu elevi care \u0219i-ar dori s\u0103 urmeze FMI. Noi coordon\u0103m voluntarii din \u00eentreaga Asocia\u021bie \u00een gestionarea proiectelor precum: R\u0103\u021bu\u0219ca, Admiterea, Caravana Educa\u021bional\u0103, Ziua Por\u021bilor Deschise. Cu ajutorul acestora reu\u0219im s\u0103 motiv\u0103m \u0219i s\u0103 oferim ajutor constant studen\u021bilor pentru a le crea o experien\u021b\u0103 de neuitat \u00eentr-una din cele mai semnificative perioade a vie\u021bii lor.\nMembrii departamentului dezvolt\u0103 abilit\u0103\u0163i de public speaking, project management, teamwork \u015fi leadership pe care le pot folosi \u00een proiectele Asocia\u0163iei \u0219i nu numai.\n\u00cen c\u00e2teva cuvinte, Edu este cu \u015fi pentru studen\u0163i!\nDac\u0103 \u015fi tu vrei s\u0103 \u00ee\u0163i aju\u0163i colegii \u015fi s\u0103 \u00eencerci s\u0103 faci anii petrecu\u0163i \u00een facultate mai buni, hai \u00een echipa Edu!\nHuman Resources\nNoi suntem, pe scurt, \u201einima Asocia\u021biei\u201d ! Ne ocup\u0103m de integrarea bobocilor ce ni se al\u0103tur\u0103 \u00een fiecare toamn\u0103 \u0219i prim\u0103var\u0103, astfel \u00eenc\u00e2t ace\u0219tia s\u0103 ajung\u0103 s\u0103 se simt\u0103 cu adev\u0103rat parte din familia noastr\u0103. De asemenea, asigur\u0103m dezvoltarea \u0219i motivarea constant\u0103 a voluntarilor no\u0219tri prin organizarea activit\u0103\u021bilor de socializare.\nPe l\u00e2ng\u0103 procesul de recrutare, proiecte precum Marea Ie\u0219eal\u0103, Tre' s\u0103 Caut, chiar \u0219i Petrecerile, sunt organizate de voluntarii acestui departament. A\u0219a c\u0103, dac\u0103 e\u0219ti o persoan\u0103 empatic\u0103, altruist\u0103, \u00ee\u021bi place s\u0103 aju\u021bi, s\u0103 comunici cu oamenii \u0219i s\u0103 organizezi activit\u0103\u021bi, departamentul Human Resources te a\u0219teapt\u0103 cu bra\u021bele deschise!\nM\u0103d\u0103lina Moraru Director de departament\nMarius Manea Director de departament\nManagement & Fundraising\nPentru ca un proiect s\u0103 decurg\u0103 cum ne dorim este nevoie de munc\u0103, dedicare \u0219i comunicare, \u00eens\u0103 pentru a crea ceva memorabil este nevoie de un element special, ceva s\u0103 uneasc\u0103 efortul comun \u0219i s\u0103 ne dea aripi viselor. Aici intervin sponsorii no\u0219trii care ne sus\u021bin \u00een \u00eencercarea de a-i ajuta pe studen\u021bi. Noi suntem reprezentan\u021bii externi fiind primii cu care iau leg\u0103tura firmele atunci c\u00e2nd ne ofer\u0103 sprijinul lor. De asemenea noi oferim o voce oamenilor dornici s\u0103 spun\u0103 ce le-a pl\u0103cut \u00een cadrul evenimentelor, dar \u0219i ce trebuie \u00eembun\u0103t\u0103\u021bit, astfel \u00eenc\u00e2t edi\u021biile urm\u0103toare s\u0103 fie din ce \u00een ce mai bune. \u00cen cadrul departamentului vei \u00eenv\u0103\u021ba ce \u00eenseamn\u0103 s\u0103 organizezi un proiect, cum s\u0103 discu\u021bi \u0219i s\u0103 negociezi cu firme mari din domeniul IT \u0219i nu numai, dar \u0219i ce \u00eenseamn\u0103 munca \u00een echipa, gestionarea resurselor \u0219i distrac\u021bia al\u0103turi de colegi. Dac\u0103 te intereseaz\u0103 leg\u0103tura dintre Asocia\u021bie \u0219i companiile partenere \u0219i \u00ee\u021bi dore\u0219ti s\u0103 consolidezi mai departe aceste rela\u021bii, dar \u0219i s\u0103 creezi unele noi, atunci Management & Fundraising te a\u0219teapt\u0103!",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Departamente - ASMI\n\n### Design & PR\n\nDac\u0103 am putea descrie acest departament \u00een dou\u0103 cuvinte acelea sigur ar fi \"Imaginea Asocia\u021biei\". Imagineaz\u0103-\u021bi pentru c\u00e2teva secunde cum ar ar\u0103ta un proiect f\u0103r\u0103 afi\u0219e, post\u0103ri pe Facebook sau pe Instagram. Fie c\u0103 este vorba de Recrut\u0103ri sau Petreceri, f\u0103r\u0103 o promovare ca la carte, lumea nu ar fi atras\u0103 de evenimentele noastre iar informa\u021bia ar ajunge la mult mai pu\u021bini oameni. De aceea, avem nevoie de mult ajutor din partea acestui departament pentru a transmite informa\u021bia \u00eentr-un mod c\u00e2t mai pl\u0103cut \u0219i mai atr\u0103g\u0103tor.\n\nTe consideri creativ \u0219i mereu \u021bi-ai dorit s\u0103 \u00eenve\u021bi concepte de baz\u0103 \u00een editare grafic\u0103? Sau deja te pricepi la programe de editare foto/video? Ai talent la desen, pasiune pentru fotografie sau pur \u0219i simplu \u00ee\u021bi dore\u0219ti s\u0103 \u00eenve\u021bi tot ce \u021bi-am enumerat? \u00censeamn\u0103 c\u0103 ai nimerit unde trebuie! La Design & PR \u00ee\u021bi po\u021bi dezvolta hard skillurile \u0219i po\u021bi s\u0103 aju\u021bi la toate proiectele Asocia\u021biei!\n\n![](https://asmi.ro/images/cd/MicahIordache.webp) Micah Iordache Director de departament\n\n![gal-item](https://asmi.ro/images/design/1-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/2-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/3-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/4-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/5-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/6-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/7-design.jpg)\n\n![gal-item](https://asmi.ro/images/design/8-DESIGN.jpg)\n\n![](https://asmi.ro/images/cd/AmeliaRoibu.webp) Amelia Roibu Director de departament\n\n### Educa\u021bional\n\nDepartamentul Educa\u021bional se ocup\u0103 direct de \u00eentreaga interac\u021biune at\u00e2t cu studen\u021bii facult\u0103\u021bii noastre, c\u00e2t \u0219i cu elevi care \u0219i-ar dori s\u0103 urmeze FMI. Noi coordon\u0103m voluntarii din \u00eentreaga Asocia\u021bie \u00een gestionarea proiectelor precum: R\u0103\u021bu\u0219ca, Admiterea, Caravana Educa\u021bional\u0103, Ziua Por\u021bilor Deschise. Cu ajutorul acestora reu\u0219im s\u0103 motiv\u0103m \u0219i s\u0103 oferim ajutor constant studen\u021bilor pentru a le crea o experien\u021b\u0103 de neuitat \u00eentr-una din cele mai semnificative perioade a vie\u021bii lor.\n\nMembrii departamentului dezvolt\u0103 abilit\u0103\u0163i de public speaking, project management, teamwork \u015fi leadership pe care le pot folosi \u00een proiectele Asocia\u0163iei \u0219i nu numai.\n\n\u00cen c\u00e2teva cuvinte, Edu este cu \u015fi pentru studen\u0163i!\n\nDac\u0103 \u015fi tu vrei s\u0103 \u00ee\u0163i aju\u0163i colegii \u015fi s\u0103 \u00eencerci s\u0103 faci anii petrecu\u0163i \u00een facultate mai buni, hai \u00een echipa Edu!\n\n![gal-item](https://asmi.ro/images/edu/1-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/2-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/3-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/4-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/5-EDU.jpg)\n\n### Human Resources\n\nNoi suntem, pe scurt, \u201einima Asocia\u021biei\u201d ! Ne ocup\u0103m de integrarea bobocilor ce ni se al\u0103tur\u0103 \u00een fiecare toamn\u0103 \u0219i prim\u0103var\u0103, astfel \u00eenc\u00e2t ace\u0219tia s\u0103 ajung\u0103 s\u0103 se simt\u0103 cu adev\u0103rat parte din familia noastr\u0103. De asemenea, asigur\u0103m dezvoltarea \u0219i motivarea constant\u0103 a voluntarilor no\u0219tri prin organizarea activit\u0103\u021bilor de socializare.\n\nPe l\u00e2ng\u0103 procesul de recrutare, proiecte precum Marea Ie\u0219eal\u0103, Tre' s\u0103 Caut, chiar \u0219i Petrecerile, sunt organizate de voluntarii acestui departament. A\u0219a c\u0103, dac\u0103 e\u0219ti o persoan\u0103 empatic\u0103, altruist\u0103, \u00ee\u021bi place s\u0103 aju\u021bi, s\u0103 comunici cu oamenii \u0219i s\u0103 organizezi activit\u0103\u021bi, departamentul Human Resources te a\u0219teapt\u0103 cu bra\u021bele deschise!\n\n![](https://asmi.ro/images/cd/Madalina.webp) M\u0103d\u0103lina Moraru Director de departament\n\n![gal-item](https://asmi.ro/images/hr/HR-1.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-2.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-3.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-4.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-5.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-6.jpg)\n\n![](https://asmi.ro/images/cd/MariusManea.webp) Marius Manea Director de departament\n\n### Management & Fundraising\n\nPentru ca un proiect s\u0103 decurg\u0103 cum ne dorim este nevoie de munc\u0103, dedicare \u0219i comunicare, \u00eens\u0103 pentru a crea ceva memorabil este nevoie de un element special, ceva s\u0103 uneasc\u0103 efortul comun \u0219i s\u0103 ne dea aripi viselor. Aici intervin sponsorii no\u0219trii care ne sus\u021bin \u00een \u00eencercarea de a-i ajuta pe studen\u021bi. Noi suntem reprezentan\u021bii externi fiind primii cu care iau leg\u0103tura firmele atunci c\u00e2nd ne ofer\u0103 sprijinul lor. De asemenea noi oferim o voce oamenilor dornici s\u0103 spun\u0103 ce le-a pl\u0103cut \u00een cadrul evenimentelor, dar \u0219i ce trebuie \u00eembun\u0103t\u0103\u021bit, astfel \u00eenc\u00e2t edi\u021biile urm\u0103toare s\u0103 fie din ce \u00een ce mai bune. \u00cen cadrul departamentului vei \u00eenv\u0103\u021ba ce \u00eenseamn\u0103 s\u0103 organizezi un proiect, cum s\u0103 discu\u021bi \u0219i s\u0103 negociezi cu firme mari din domeniul IT \u0219i nu numai, dar \u0219i ce \u00eenseamn\u0103 munca \u00een echipa, gestionarea resurselor \u0219i distrac\u021bia al\u0103turi de colegi. Dac\u0103 te intereseaz\u0103 leg\u0103tura dintre Asocia\u021bie \u0219i companiile partenere \u0219i \u00ee\u021bi dore\u0219ti s\u0103 consolidezi mai departe aceste rela\u021bii, dar \u0219i s\u0103 creezi unele noi, atunci Management & Fundraising te a\u0219teapt\u0103!\n\n![gal-item](https://asmi.ro/images/mf/1-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/2-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/3-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/4-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/5-MF.jpg)",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Departamente - ASMI"
-    },
-    {
       "url": "https://hackathon.com/city/romania/bucharest",
       "crawl": {
         "loadedUrl": "https://www.hackathon.com/city/romania/bucharest",
-        "loadedTime": "2026-12-06T12:23:43.618Z",
+        "loadedTime": "2026-12-06T23:34:30.115Z",
         "referrerUrl": "https://hackathon.com/city/romania/bucharest",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342540,12 +342496,12 @@
           "content-type": "text/html; charset=utf-8",
           "cross-origin-opener-policy": "same-origin",
           "cross-origin-resource-policy": "same-origin",
-          "date": "Sun, 06 Dec 2026 12:23:42 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:29 GMT",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
           "origin-agent-cluster": "?1",
           "referrer-policy": "no-referrer",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=88HcgSMNW99iwQ2r5VPPHTcLIC7xLXOrl7FV3%2FK%2BfX8%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1796559822\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=88HcgSMNW99iwQ2r5VPPHTcLIC7xLXOrl7FV3%2FK%2BfX8%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1796559822\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=%2BqW7r2nxtRgEZKRhX6g%2BOFX%2F1ojm5LgEZ5oR33mGNzU%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1796600069\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=%2BqW7r2nxtRgEZKRhX6g%2BOFX%2F1ojm5LgEZ5oR33mGNzU%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1796600069\"",
           "server": "Heroku",
           "strict-transport-security": "max-age=63072000; preload",
           "vary": "Origin, Accept-Encoding",
@@ -342570,10 +342526,54 @@
       "title": "Find & Organize Hackathons in Bucharest, Romania"
     },
     {
+      "url": "https://asmi.ro/Departamente",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/Departamente",
+        "loadedTime": "2026-12-06T23:34:30.651Z",
+        "referrerUrl": "https://asmi.ro/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentLengthBytes": 34031,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/Departamente",
+        "title": "Departamente - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a65f1a05ca53bfa2-ATL",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sun, 06 Dec 2026 23:34:30 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=aIDfqW8IT%2FD9VxFr6v%2BrVF%2FD1LAhO%2FyaiqGcdjkOzwDMH3gTfwJcvxxeoc8XVZ8PXYHeBWJoySzNsABchs%2FnNtehrGWfOeLm%2FaFAYPiMaqfTaBjsbU0sSNFQ\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=26,cfOrigin;dur=531",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Departamente - ASMI\nDesign & PR\nDac\u0103 am putea descrie acest departament \u00een dou\u0103 cuvinte acelea sigur ar fi \"Imaginea Asocia\u021biei\". Imagineaz\u0103-\u021bi pentru c\u00e2teva secunde cum ar ar\u0103ta un proiect f\u0103r\u0103 afi\u0219e, post\u0103ri pe Facebook sau pe Instagram. Fie c\u0103 este vorba de Recrut\u0103ri sau Petreceri, f\u0103r\u0103 o promovare ca la carte, lumea nu ar fi atras\u0103 de evenimentele noastre iar informa\u021bia ar ajunge la mult mai pu\u021bini oameni. De aceea, avem nevoie de mult ajutor din partea acestui departament pentru a transmite informa\u021bia \u00eentr-un mod c\u00e2t mai pl\u0103cut \u0219i mai atr\u0103g\u0103tor.\nTe consideri creativ \u0219i mereu \u021bi-ai dorit s\u0103 \u00eenve\u021bi concepte de baz\u0103 \u00een editare grafic\u0103? Sau deja te pricepi la programe de editare foto/video? Ai talent la desen, pasiune pentru fotografie sau pur \u0219i simplu \u00ee\u021bi dore\u0219ti s\u0103 \u00eenve\u021bi tot ce \u021bi-am enumerat? \u00censeamn\u0103 c\u0103 ai nimerit unde trebuie! La Design & PR \u00ee\u021bi po\u021bi dezvolta hard skillurile \u0219i po\u021bi s\u0103 aju\u021bi la toate proiectele Asocia\u021biei!\nMicah Iordache Director de departament\nAmelia Roibu Director de departament\nEduca\u021bional\nDepartamentul Educa\u021bional se ocup\u0103 direct de \u00eentreaga interac\u021biune at\u00e2t cu studen\u021bii facult\u0103\u021bii noastre, c\u00e2t \u0219i cu elevi care \u0219i-ar dori s\u0103 urmeze FMI. Noi coordon\u0103m voluntarii din \u00eentreaga Asocia\u021bie \u00een gestionarea proiectelor precum: R\u0103\u021bu\u0219ca, Admiterea, Caravana Educa\u021bional\u0103, Ziua Por\u021bilor Deschise. Cu ajutorul acestora reu\u0219im s\u0103 motiv\u0103m \u0219i s\u0103 oferim ajutor constant studen\u021bilor pentru a le crea o experien\u021b\u0103 de neuitat \u00eentr-una din cele mai semnificative perioade a vie\u021bii lor.\nMembrii departamentului dezvolt\u0103 abilit\u0103\u0163i de public speaking, project management, teamwork \u015fi leadership pe care le pot folosi \u00een proiectele Asocia\u0163iei \u0219i nu numai.\n\u00cen c\u00e2teva cuvinte, Edu este cu \u015fi pentru studen\u0163i!\nDac\u0103 \u015fi tu vrei s\u0103 \u00ee\u0163i aju\u0163i colegii \u015fi s\u0103 \u00eencerci s\u0103 faci anii petrecu\u0163i \u00een facultate mai buni, hai \u00een echipa Edu!\nHuman Resources\nNoi suntem, pe scurt, \u201einima Asocia\u021biei\u201d ! Ne ocup\u0103m de integrarea bobocilor ce ni se al\u0103tur\u0103 \u00een fiecare toamn\u0103 \u0219i prim\u0103var\u0103, astfel \u00eenc\u00e2t ace\u0219tia s\u0103 ajung\u0103 s\u0103 se simt\u0103 cu adev\u0103rat parte din familia noastr\u0103. De asemenea, asigur\u0103m dezvoltarea \u0219i motivarea constant\u0103 a voluntarilor no\u0219tri prin organizarea activit\u0103\u021bilor de socializare.\nPe l\u00e2ng\u0103 procesul de recrutare, proiecte precum Marea Ie\u0219eal\u0103, Tre' s\u0103 Caut, chiar \u0219i Petrecerile, sunt organizate de voluntarii acestui departament. A\u0219a c\u0103, dac\u0103 e\u0219ti o persoan\u0103 empatic\u0103, altruist\u0103, \u00ee\u021bi place s\u0103 aju\u021bi, s\u0103 comunici cu oamenii \u0219i s\u0103 organizezi activit\u0103\u021bi, departamentul Human Resources te a\u0219teapt\u0103 cu bra\u021bele deschise!\nM\u0103d\u0103lina Moraru Director de departament\nMarius Manea Director de departament\nManagement & Fundraising\nPentru ca un proiect s\u0103 decurg\u0103 cum ne dorim este nevoie de munc\u0103, dedicare \u0219i comunicare, \u00eens\u0103 pentru a crea ceva memorabil este nevoie de un element special, ceva s\u0103 uneasc\u0103 efortul comun \u0219i s\u0103 ne dea aripi viselor. Aici intervin sponsorii no\u0219trii care ne sus\u021bin \u00een \u00eencercarea de a-i ajuta pe studen\u021bi. Noi suntem reprezentan\u021bii externi fiind primii cu care iau leg\u0103tura firmele atunci c\u00e2nd ne ofer\u0103 sprijinul lor. De asemenea noi oferim o voce oamenilor dornici s\u0103 spun\u0103 ce le-a pl\u0103cut \u00een cadrul evenimentelor, dar \u0219i ce trebuie \u00eembun\u0103t\u0103\u021bit, astfel \u00eenc\u00e2t edi\u021biile urm\u0103toare s\u0103 fie din ce \u00een ce mai bune. \u00cen cadrul departamentului vei \u00eenv\u0103\u021ba ce \u00eenseamn\u0103 s\u0103 organizezi un proiect, cum s\u0103 discu\u021bi \u0219i s\u0103 negociezi cu firme mari din domeniul IT \u0219i nu numai, dar \u0219i ce \u00eenseamn\u0103 munca \u00een echipa, gestionarea resurselor \u0219i distrac\u021bia al\u0103turi de colegi. Dac\u0103 te intereseaz\u0103 leg\u0103tura dintre Asocia\u021bie \u0219i companiile partenere \u0219i \u00ee\u021bi dore\u0219ti s\u0103 consolidezi mai departe aceste rela\u021bii, dar \u0219i s\u0103 creezi unele noi, atunci Management & Fundraising te a\u0219teapt\u0103!",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# Departamente - ASMI\n\n### Design & PR\n\nDac\u0103 am putea descrie acest departament \u00een dou\u0103 cuvinte acelea sigur ar fi \"Imaginea Asocia\u021biei\". Imagineaz\u0103-\u021bi pentru c\u00e2teva secunde cum ar ar\u0103ta un proiect f\u0103r\u0103 afi\u0219e, post\u0103ri pe Facebook sau pe Instagram. Fie c\u0103 este vorba de Recrut\u0103ri sau Petreceri, f\u0103r\u0103 o promovare ca la carte, lumea nu ar fi atras\u0103 de evenimentele noastre iar informa\u021bia ar ajunge la mult mai pu\u021bini oameni. De aceea, avem nevoie de mult ajutor din partea acestui departament pentru a transmite informa\u021bia \u00eentr-un mod c\u00e2t mai pl\u0103cut \u0219i mai atr\u0103g\u0103tor.\n\nTe consideri creativ \u0219i mereu \u021bi-ai dorit s\u0103 \u00eenve\u021bi concepte de baz\u0103 \u00een editare grafic\u0103? Sau deja te pricepi la programe de editare foto/video? Ai talent la desen, pasiune pentru fotografie sau pur \u0219i simplu \u00ee\u021bi dore\u0219ti s\u0103 \u00eenve\u021bi tot ce \u021bi-am enumerat? \u00censeamn\u0103 c\u0103 ai nimerit unde trebuie! La Design & PR \u00ee\u021bi po\u021bi dezvolta hard skillurile \u0219i po\u021bi s\u0103 aju\u021bi la toate proiectele Asocia\u021biei!\n\n![](https://asmi.ro/images/cd/MicahIordache.webp) Micah Iordache Director de departament\n\n![gal-item](https://asmi.ro/images/design/1-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/2-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/3-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/4-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/5-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/6-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/7-design.jpg)\n\n![gal-item](https://asmi.ro/images/design/8-DESIGN.jpg)\n\n![](https://asmi.ro/images/cd/AmeliaRoibu.webp) Amelia Roibu Director de departament\n\n### Educa\u021bional\n\nDepartamentul Educa\u021bional se ocup\u0103 direct de \u00eentreaga interac\u021biune at\u00e2t cu studen\u021bii facult\u0103\u021bii noastre, c\u00e2t \u0219i cu elevi care \u0219i-ar dori s\u0103 urmeze FMI. Noi coordon\u0103m voluntarii din \u00eentreaga Asocia\u021bie \u00een gestionarea proiectelor precum: R\u0103\u021bu\u0219ca, Admiterea, Caravana Educa\u021bional\u0103, Ziua Por\u021bilor Deschise. Cu ajutorul acestora reu\u0219im s\u0103 motiv\u0103m \u0219i s\u0103 oferim ajutor constant studen\u021bilor pentru a le crea o experien\u021b\u0103 de neuitat \u00eentr-una din cele mai semnificative perioade a vie\u021bii lor.\n\nMembrii departamentului dezvolt\u0103 abilit\u0103\u0163i de public speaking, project management, teamwork \u015fi leadership pe care le pot folosi \u00een proiectele Asocia\u0163iei \u0219i nu numai.\n\n\u00cen c\u00e2teva cuvinte, Edu este cu \u015fi pentru studen\u0163i!\n\nDac\u0103 \u015fi tu vrei s\u0103 \u00ee\u0163i aju\u0163i colegii \u015fi s\u0103 \u00eencerci s\u0103 faci anii petrecu\u0163i \u00een facultate mai buni, hai \u00een echipa Edu!\n\n![gal-item](https://asmi.ro/images/edu/1-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/2-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/3-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/4-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/5-EDU.jpg)\n\n### Human Resources\n\nNoi suntem, pe scurt, \u201einima Asocia\u021biei\u201d ! Ne ocup\u0103m de integrarea bobocilor ce ni se al\u0103tur\u0103 \u00een fiecare toamn\u0103 \u0219i prim\u0103var\u0103, astfel \u00eenc\u00e2t ace\u0219tia s\u0103 ajung\u0103 s\u0103 se simt\u0103 cu adev\u0103rat parte din familia noastr\u0103. De asemenea, asigur\u0103m dezvoltarea \u0219i motivarea constant\u0103 a voluntarilor no\u0219tri prin organizarea activit\u0103\u021bilor de socializare.\n\nPe l\u00e2ng\u0103 procesul de recrutare, proiecte precum Marea Ie\u0219eal\u0103, Tre' s\u0103 Caut, chiar \u0219i Petrecerile, sunt organizate de voluntarii acestui departament. A\u0219a c\u0103, dac\u0103 e\u0219ti o persoan\u0103 empatic\u0103, altruist\u0103, \u00ee\u021bi place s\u0103 aju\u021bi, s\u0103 comunici cu oamenii \u0219i s\u0103 organizezi activit\u0103\u021bi, departamentul Human Resources te a\u0219teapt\u0103 cu bra\u021bele deschise!\n\n![](https://asmi.ro/images/cd/Madalina.webp) M\u0103d\u0103lina Moraru Director de departament\n\n![gal-item](https://asmi.ro/images/hr/HR-1.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-2.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-3.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-4.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-5.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-6.jpg)\n\n![](https://asmi.ro/images/cd/MariusManea.webp) Marius Manea Director de departament\n\n### Management & Fundraising\n\nPentru ca un proiect s\u0103 decurg\u0103 cum ne dorim este nevoie de munc\u0103, dedicare \u0219i comunicare, \u00eens\u0103 pentru a crea ceva memorabil este nevoie de un element special, ceva s\u0103 uneasc\u0103 efortul comun \u0219i s\u0103 ne dea aripi viselor. Aici intervin sponsorii no\u0219trii care ne sus\u021bin \u00een \u00eencercarea de a-i ajuta pe studen\u021bi. Noi suntem reprezentan\u021bii externi fiind primii cu care iau leg\u0103tura firmele atunci c\u00e2nd ne ofer\u0103 sprijinul lor. De asemenea noi oferim o voce oamenilor dornici s\u0103 spun\u0103 ce le-a pl\u0103cut \u00een cadrul evenimentelor, dar \u0219i ce trebuie \u00eembun\u0103t\u0103\u021bit, astfel \u00eenc\u00e2t edi\u021biile urm\u0103toare s\u0103 fie din ce \u00een ce mai bune. \u00cen cadrul departamentului vei \u00eenv\u0103\u021ba ce \u00eenseamn\u0103 s\u0103 organizezi un proiect, cum s\u0103 discu\u021bi \u0219i s\u0103 negociezi cu firme mari din domeniul IT \u0219i nu numai, dar \u0219i ce \u00eenseamn\u0103 munca \u00een echipa, gestionarea resurselor \u0219i distrac\u021bia al\u0103turi de colegi. Dac\u0103 te intereseaz\u0103 leg\u0103tura dintre Asocia\u021bie \u0219i companiile partenere \u0219i \u00ee\u021bi dore\u0219ti s\u0103 consolidezi mai departe aceste rela\u021bii, dar \u0219i s\u0103 creezi unele noi, atunci Management & Fundraising te a\u0219teapt\u0103!\n\n![gal-item](https://asmi.ro/images/mf/1-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/2-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/3-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/4-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/5-MF.jpg)",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "Departamente - ASMI"
+    },
+    {
       "url": "https://asmi.ro/Studenti",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Studenti",
-        "loadedTime": "2026-12-06T12:23:44.148Z",
+        "loadedTime": "2026-12-06T23:34:30.963Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342591,14 +342591,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b4370e835fc3a-ORD",
+          "cf-ray": "a65f1a0979762ae3-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:44 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:30 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mB2KWybwg6xFGCrtgVe4Roi96LvhL8bj5AXRMD%2B0L%2FddAuJNOHeb%2B408HYRok6sUQwQfVosMy4C5NGw74qINtJKdsRj8nC40oDka5DD4DOs%2B%2FZRCRgOchAZU\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=CR0smSPt5xaKPt0ufhhGMV%2Fog1dPAibotetVaZB5xoEW3yEZMQkv%2B3mzBiU2eIbn57JLj%2F3eL3b8ve6bZqx7Qn3U7N5IREI0tCBF9ViNE1tMFxfrVYmwihBY\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=563",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=28,cfOrigin;dur=193",
           "vary": "accept-encoding"
         }
       },
@@ -342617,7 +342617,7 @@
       "url": "https://asmi.ro/Elevi",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Elevi",
-        "loadedTime": "2026-12-06T12:23:45.204Z",
+        "loadedTime": "2026-12-06T23:34:32.006Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342635,14 +342635,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b43773d0e3d9f-ORD",
+          "cf-ray": "a65f1a0e4934dbb4-CMH",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:45 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:31 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=FOswmfZLVlUhKJD5GR8nqgUgS892aErgrWOyt3Boxj5GUFTPFAlRHeByLlsO6UGHZzlzCn5MVxdxggU1i3HQcZ5SS3hQPsAW0iATvA8UJS28LHxmejtnibpu\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=bmGUkBWVxmilePfTh%2F%2BRr0MER2ONfbdhO77u74dSb3CBKnfg0s0JZ8TA0MYD2YYuUOs4lTQ6AUgtwDSovaxmcYhxF8HBtIHULOZP8QpijnUXt58LQMLYeT1r\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=17,cfOrigin;dur=645",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=18,cfOrigin;dur=536",
           "vary": "accept-encoding"
         }
       },
@@ -342661,11 +342661,11 @@
       "url": "https://asmi.ro/Practica",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Practica",
-        "loadedTime": "2026-12-06T12:23:45.251Z",
+        "loadedTime": "2026-12-06T23:34:32.148Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
-        "contentLengthBytes": 159830,
+        "contentLengthBytes": 159845,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
@@ -342679,14 +342679,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b4374fa43a7f5-LAX",
+          "cf-ray": "a65f1a0c1e9fdc36-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:45 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:32 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=yoIYNkG9aMGwKYKA217nSq%2B0SuOx05%2FJpEik4aIVKIAS2nwIJ5DoV1au2mwsntdxTi6guKoxGnMztMIhdFQon4ZA3YB6tMdOptdAQe3Se5Q%2BiGRMwGUUmTSu\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0LPlND9mxfHEFtkg8IRslExM0ejxSO9LiK7Cmy3tUGsHDjKQ4UcuWdaNstoPjvtPaAPMa5WwYD5ycr4XFqBa5ehg8SpD6bI6%2FymXNIc4iYVf9aVZ%2B3NOcMw4\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=13,cfOrigin;dur=975",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=9,cfOrigin;dur=960",
           "vary": "accept-encoding"
         }
       },
@@ -342705,7 +342705,7 @@
       "url": "https://asmi.ro/Proiecte",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Proiecte",
-        "loadedTime": "2026-12-06T12:23:45.991Z",
+        "loadedTime": "2026-12-06T23:34:33.487Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342723,14 +342723,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b437e7ea9049b-LAX",
+          "cf-ray": "a65f1a158e671ddd-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:45 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:33 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Ob2hxRXXbg8lFMo4sK0PFHxt%2FZAvKJ%2Bgm08Xq90VzO2oQOmASMSjR6XeXVfZaRH%2BqlTHUy63IMCLDOOJZogarL%2B%2BL6I2SlZU2Kp3DUhvrEMEIE12sPLqwUmb\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=soTqJx6E45akl9BYK%2FWRbxhKSQxOx1jv7c2z2SN9Ae2rt732O%2BT918EK%2FtwCOEQI86tTEIWX%2FfNuRJEoHwD08ZP8rfiYVwBiQ%2FQ5ZWoTvG1ZA86DQqJ%2BM8cE\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=197",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=23,cfOrigin;dur=794",
           "vary": "accept-encoding"
         }
       },
@@ -342746,54 +342746,10 @@
       "title": "Proiecte - ASMI"
     },
     {
-      "url": "https://asmi.ro/Galerie",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Galerie",
-        "loadedTime": "2026-12-06T12:23:46.859Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 200,
-        "depth": 1,
-        "contentLengthBytes": 16089,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Galerie",
-        "title": "Galerie Foto - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b4381da101969-ORD",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:46 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=SOnQnoVVqbzL57aBeZ6x4Ct4bPuZo4yXC%2BfZ%2FBjKZY1WGYMFo70TsWmzUfdM8CrDyGssDqH0gVH4U1y%2FdVIlRyjOAqhah90qLyt%2BFQCamjcWYwBbnW%2FWfgkC\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=17,cfOrigin;dur=561",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Galerie Foto - ASMI\nPrin proiectele noastre r\u0103m\u00e2nem cu cele mai frumoase amintiri",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Galerie Foto - ASMI\n\n##### Prin proiectele noastre r\u0103m\u00e2nem cu cele mai frumoase amintiri\n\n[![](https://asmi.ro/images/galerie/IMG_3577.png)](https://asmi.ro/images/galerie/IMG_3577.png)\n\n[![](https://asmi.ro/images/galerie/IMG_6153.JPG)](https://asmi.ro/images/galerie/IMG_6153.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_5666.JPG)](https://asmi.ro/images/galerie/IMG_5666.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_1610.JPG)](https://asmi.ro/images/galerie/IMG_1610.JPG)\n\n[![](https://asmi.ro/images/galerie/Copy%20of%20IMG_5414.JPG)](https://asmi.ro/images/galerie/Copy%20of%20IMG_5414.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_6373.JPG)](https://asmi.ro/images/galerie/IMG_6373.JPG)\n\n[![](https://asmi.ro/images/galerie/Copy%20of%20DSC_0893.jpg)](https://asmi.ro/images/galerie/Copy%20of%20DSC_0893.jpg)\n\n[![](https://asmi.ro/images/galerie/IMG_3462.JPG)](https://asmi.ro/images/galerie/IMG_3462.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_5642.JPG)](https://asmi.ro/images/galerie/IMG_5642.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_3591.png)](https://asmi.ro/images/galerie/IMG_3591.png)\n\n[![](https://asmi.ro/images/galerie/IMG_3523.JPG)](https://asmi.ro/images/galerie/IMG_3523.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_7909.jpg)](https://asmi.ro/images/galerie/IMG_7909.jpg)\n\n[![](https://asmi.ro/images/galerie/IMG_5649.JPG)](https://asmi.ro/images/galerie/IMG_5649.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_6078.JPG)](https://asmi.ro/images/galerie/IMG_6078.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_5399.JPG)](https://asmi.ro/images/galerie/IMG_5399.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_7900.JPG)](https://asmi.ro/images/galerie/IMG_7900.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_1695.JPG)](https://asmi.ro/images/galerie/IMG_1695.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_1625.JPG)](https://asmi.ro/images/galerie/IMG_1625.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_5339.JPG)](https://asmi.ro/images/galerie/IMG_5339.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_3505.JPG)](https://asmi.ro/images/galerie/IMG_3505.JPG)\n\n[![](https://asmi.ro/images/galerie/Copy%20of%20DSC_0669.jpg)](https://asmi.ro/images/galerie/Copy%20of%20DSC_0669.jpg)\n\n[![](https://asmi.ro/images/galerie/IMG_3482.JPG)](https://asmi.ro/images/galerie/IMG_3482.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_1011.jpeg)](https://asmi.ro/images/galerie/IMG_1011.jpeg)\n\n[![](https://asmi.ro/images/galerie/IMG_6145.JPG)](https://asmi.ro/images/galerie/IMG_6145.JPG)",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Galerie Foto - ASMI"
-    },
-    {
       "url": "https://asmi.ro/CalendarASMI",
       "crawl": {
         "loadedUrl": "https://asmi.ro/CalendarASMI",
-        "loadedTime": "2026-12-06T12:23:47.243Z",
+        "loadedTime": "2026-12-06T23:34:33.971Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342811,14 +342767,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b4380cbddcb7a-LAX",
+          "cf-ray": "a65f1a18cb51c8d2-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:46 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:33 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5brqCX2z%2B%2BNP4lkhE7YsMJ%2BspOgUXFuwCqLITr4LrHduq2PZVmIg4%2BTp%2FqDK24KxEjo8pSgnIcx53CE750TwrBjjcMJOsJ43%2B30Zj65S%2BXJoFx4f9ORlxAoI\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ks0o%2FcLsztqdtEDgAb7zN%2BSYA5WBWfXZ5GVikIyNwVIoOeBy7s37bMl713Bn5bPTRJydTYSPyiZk1ZqmsKhqQGckmenazZrl4pEMVQW0Hg45wM1ewWc%2BIE6Y\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=17,cfOrigin;dur=773",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=21,cfOrigin;dur=759",
           "vary": "accept-encoding"
         }
       },
@@ -342837,7 +342793,7 @@
       "url": "https://asmi.ro/ButonulRosu",
       "crawl": {
         "loadedUrl": "https://asmi.ro/ButonulRosu",
-        "loadedTime": "2026-12-06T12:23:47.536Z",
+        "loadedTime": "2026-12-06T23:34:34.450Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342855,14 +342811,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b43882fb22f3e-LAX",
+          "cf-ray": "a65f1a203e5d2a9c-CMH",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:47 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:34 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=9XyTGbFkPeNLHsH0kwyIvEYznepQ1Gbg0HXnf67J3JKfpQgwxM1NggxqLosSGCI7u%2BC9Lx6VrLih%2BZOvNB24Dd4XgIyBhdQ8WgUVJmnFRtxOYizUCyu%2BuiSf\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5b1IlyA8oPar1OoPOZsyzTiodaiJzFkTZ7CjK0Sx6RNt4nbsOEivnNDoWOTcTNk7%2Fv%2BPqCpw5pGcPIuFnNtL%2FSGyphfGEtlHdLOe4s8ONQZrx905Gi%2BNqs0H\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=13,cfOrigin;dur=193",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=15,cfOrigin;dur=134",
           "vary": "accept-encoding"
         }
       },
@@ -342878,14 +342834,58 @@
       "title": "ButonulRosu - ASMI"
     },
     {
-      "url": "https://asmi.ro/bugs",
+      "url": "https://asmi.ro/Galerie",
       "crawl": {
-        "loadedUrl": "https://docs.google.com/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/viewform",
-        "loadedTime": "2026-12-06T12:23:48.356Z",
+        "loadedUrl": "https://asmi.ro/Galerie",
+        "loadedTime": "2026-12-06T23:34:34.859Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
-        "contentLengthBytes": 101061,
+        "contentLengthBytes": 16089,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/Galerie",
+        "title": "Galerie Foto - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a65f1a1dfc44f7d6-LAX",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sun, 06 Dec 2026 23:34:34 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=M0mG6aEFPLOlhptR52bl74hmCK59hK%2BqzGV%2FJFS5IbOYeWlNETz%2FgHPTzVqkTYw%2FWziOytZWxlhlZlma8J4DlCkOreUeHnBNqbT3AlhJMHHosgP8cx5DlgUi\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=23,cfOrigin;dur=773",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Galerie Foto - ASMI\nPrin proiectele noastre r\u0103m\u00e2nem cu cele mai frumoase amintiri",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# Galerie Foto - ASMI\n\n##### Prin proiectele noastre r\u0103m\u00e2nem cu cele mai frumoase amintiri\n\n[![](https://asmi.ro/images/galerie/IMG_3577.png)](https://asmi.ro/images/galerie/IMG_3577.png)\n\n[![](https://asmi.ro/images/galerie/IMG_6153.JPG)](https://asmi.ro/images/galerie/IMG_6153.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_5666.JPG)](https://asmi.ro/images/galerie/IMG_5666.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_1610.JPG)](https://asmi.ro/images/galerie/IMG_1610.JPG)\n\n[![](https://asmi.ro/images/galerie/Copy%20of%20IMG_5414.JPG)](https://asmi.ro/images/galerie/Copy%20of%20IMG_5414.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_6373.JPG)](https://asmi.ro/images/galerie/IMG_6373.JPG)\n\n[![](https://asmi.ro/images/galerie/Copy%20of%20DSC_0893.jpg)](https://asmi.ro/images/galerie/Copy%20of%20DSC_0893.jpg)\n\n[![](https://asmi.ro/images/galerie/IMG_3462.JPG)](https://asmi.ro/images/galerie/IMG_3462.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_5642.JPG)](https://asmi.ro/images/galerie/IMG_5642.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_3591.png)](https://asmi.ro/images/galerie/IMG_3591.png)\n\n[![](https://asmi.ro/images/galerie/IMG_3523.JPG)](https://asmi.ro/images/galerie/IMG_3523.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_7909.jpg)](https://asmi.ro/images/galerie/IMG_7909.jpg)\n\n[![](https://asmi.ro/images/galerie/IMG_5649.JPG)](https://asmi.ro/images/galerie/IMG_5649.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_6078.JPG)](https://asmi.ro/images/galerie/IMG_6078.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_5399.JPG)](https://asmi.ro/images/galerie/IMG_5399.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_7900.JPG)](https://asmi.ro/images/galerie/IMG_7900.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_1695.JPG)](https://asmi.ro/images/galerie/IMG_1695.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_1625.JPG)](https://asmi.ro/images/galerie/IMG_1625.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_5339.JPG)](https://asmi.ro/images/galerie/IMG_5339.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_3505.JPG)](https://asmi.ro/images/galerie/IMG_3505.JPG)\n\n[![](https://asmi.ro/images/galerie/Copy%20of%20DSC_0669.jpg)](https://asmi.ro/images/galerie/Copy%20of%20DSC_0669.jpg)\n\n[![](https://asmi.ro/images/galerie/IMG_3482.JPG)](https://asmi.ro/images/galerie/IMG_3482.JPG)\n\n[![](https://asmi.ro/images/galerie/IMG_1011.jpeg)](https://asmi.ro/images/galerie/IMG_1011.jpeg)\n\n[![](https://asmi.ro/images/galerie/IMG_6145.JPG)](https://asmi.ro/images/galerie/IMG_6145.JPG)",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "Galerie Foto - ASMI"
+    },
+    {
+      "url": "https://asmi.ro/bugs",
+      "crawl": {
+        "loadedUrl": "https://docs.google.com/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/viewform",
+        "loadedTime": "2026-12-06T23:34:35.419Z",
+        "referrerUrl": "https://asmi.ro/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentLengthBytes": 101112,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
@@ -342938,24 +342938,24 @@
           "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
           "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
           "content-encoding": "gzip",
-          "content-security-policy": "require-trusted-types-for 'script';report-uri https://csp.withgoogle.com/csp/docs-tt, base-uri 'self';object-src 'none';report-uri https://csp.withgoogle.com/csp/forms/prod;script-src 'nonce-X6yYY3mhlCeuQA5IqvI_Wg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
+          "content-security-policy": "require-trusted-types-for 'script';report-uri https://csp.withgoogle.com/csp/docs-tt, base-uri 'self';object-src 'none';report-uri https://csp.withgoogle.com/csp/forms/prod;script-src 'nonce-QGhes76tkX4jsiKApnaVGg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
           "content-security-policy-report-only": "report-uri https://csp.withgoogle.com/csp/forms/prod;frame-ancestors 'none'",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:48 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:35 GMT",
           "document-policy": "include-js-call-stacks-in-crash-reports",
           "expires": "Mon, 01 Jan 1990 00:00:00 GMT",
           "p3p": "CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"",
           "pragma": "no-cache",
           "referrer-policy": "strict-origin-when-cross-origin",
-          "reporting-endpoints": "default=\"/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/web-reports?bl=apps-forms.freebird_20261201.08_p3&app=27&clss=1&os=9&context=eJwVynlYzQn7BvCv0znPTQtaUFqcTmUqpE7qtJyGJi0YDGacFiltZO3Yd8Y29mkY24xXluxxYTJm3h9jzNjJPoxhhkxE2qi0UP3u94_P9dz3dT-WDdo6xaTktTUpR6xMyp6OJsXNzqRc6GxS5nqZlB69TMoGP5MypY9JeTDGpJRSuwyT4kR_LjYpLylknUmJo5atJqX9NpOSdcukzKSyWpPSRDPrTMoKmjggXplPt5PilWJ65_Na1UJHfn-jOklVxW9V9fR8YI2qgvYG1KmOkMWSOpUVvZlQr2qkZ5kNqjJatLpB9RW1XGlUydVGVcKtRtUYWmPXpNpIbruaVN1Jk9iisiFLpVVlRyUurapyip_TqkqlUfltLDLI94LKQk8uX1lYeNL65xYWm-mvLUb1M2otMKpxxKjeGhKh3knTtkSo59HI7H7q0dTdNVLtRyvjItW5tG5gpHoT9Zj_iTqQ1n0cpd5EB3Oi1Mdp6MwotYl8j0Wp9fTqZJT6DRVkR6sL6YI5Wl1Et85Eq_-kly-i1dXkHxSjDiH32THqADI0xKr7kmpCnNqSrOwHqO0p33GA2oiB6v40dESexkTTT-Vp5pPD2zyNJyXX7tRk0s9VezTnaHxJvmYqLRiyT7OcfqnYr7lBP3c7oDlHwQUHNKqyQxpLih50WDOY6gYf1jTTxIcFmuk0MP2oZjidnVmmuUSL-5ZrVtLk_5ZrZtLZ38o1l-hVfIXmDZ39rkJziRKarGQ0GQ5YS19a2cFGcunkDzZyhnJO2shsun_KRv4h11c24kVtO7cXRzq3o4Ncodb-doJoO-l61E50NLTQTky04Rc72U3H3e3lZwo32Es1jUizlySK-dtBhtDDwZ2kmOLndJJUmrC7s0yjNY87y0Yqc-0ib2nzxC6yg3a3dpFD1MndUVxpcLyjJNPnRx1lFKkvO4o1hexxkn5Utbqr1FP_XGf5lO4NcJGHtOu8ixykFfddZT2hwE2q_nKTWjrw2E2O0L9J3US9qJu0ozoLrTTR99DKHnqQrZWLP2nlBtXscZf3tKLYXdbT5z11Morie-sklaJidRJHKSt0MpaSVukknd4U6eQdTb-hkzl0i_4g9U2dWNzSSVuaSGaKaNFJNNlGeIgT3Z_jIY9o0VwPWUYL5nnIEkqc7yEpdOeQpzyjadc8ZSnt_NpLjlHhYy85TeM8u0sOdVV7i44earylmH4Vb7lM0t5b2lOUrbfE0QTKoVm7vWURZTzwlonUvdRb_EhbEib-dF0Jlw_acIkqCJdBZD4eLjPJ90S49KYFtIRW_RAu6-nuEKM8oqcLjfKC4jZHyGcUu-pjGUrDz_cVE6Wc7ydjyfZ2pDjRmbJIuUC3-kXJU3KYFiUudHJ2lJyhfkujJI4iOveXaPKr6i_BNKNXtNy3i5FTi2PkLK3Mj5FcMubESiStmh4r31BwQax8TNriWPEmZ7848aBZT-NkEQXmPpMQWl75r6yjHsNLJJBiGktkCIVdfi4D6fDGF3Kc5lS-kIU0aFCpjKCSU6XyirxvlIo_FWS8lEKKmPdSGvNfSpu9L-WvMy_lCT2NfyXP6VljmZTRIdvXcoIWBLyWpVQ57rV8eapcVlFwVoV8TMNcK2Uk_cdYKXtp0shKmUq546vEtrBKnKhBWy2Ke7W0ZlYLsqplxPE3UmJ8K-VkOPpWjPR-WI1YDK-R5mO1ojleK6F-ddKXYmkwfUFJZKZZtIiWk3YDe2WdLKDltIZ20X7a0FQnW8j34TvpTd8a62UbfXuxXraT7eV6caIRV-oliUY-qZfRtPdlvRyhqPcNMogOKY1ygvrYNIqRis2N8oq8p34Qfzp14oOcJae0ZnGnedubZTHp9jeLL1mebBY7KrrTLHdot3OLHKLYhhYZSuFHWiWK7Por6ErZyxRMpl21Cg5S70YFBjq5uw3OUFpzG6wKU2E9ec-1gD_t267GUXKsEWjpclxbFNHY8e0wicqa2qGKzO0sMYc2h1piB82fZ4kvad46SyyljFJLTKCHXlawGWIFe1r5rRXW0_VrVrhN3QOt0ZOe3rXGS-pbYo3fmq1xlbq3cqM-FEZ34mzwgGw_ag8nqvVpjw-0tbQ9dlLe_Q7Ip6rKDqinRm1HtFJoUUeYNbaYQ7W9bfFNgC220tzhtlhMUWm2iKOKq9xJ42oHGwrdao-P6dTXDqgscEAtVWR3QjM16LtACeyCMUcdkUWZ_Z0wiXxnO0FPcdVO-Iy8M7uiF91_1hX_0IR3XWGmuInOGExXV7vgJjU6uCKmiytuubji_zxc8Su1ZLnCYqwrvvF3w2ZqoGZKKXZDBrW92Q02tORRN6ymYWot4sms02ImuUzRwpOqnmpRT6sqtFhPWW3dMZmW2LtjJc10d8ernu6oomVN7lhLO6x02EcH_XQ4Rs5ROrjTgjkeWE7OGz3gQY9aPFBMOzt64gDljvXEJjp11xOnqVDlhdNUcccLdZSd2x1mulfUHY_pO_NHyKOvij7C13Tg7kc4Rmn-3hhH5WYfvKHNy3zwPZWu9UE5PfzGB__Qt_k-2E5LT_tgDSU_8EEafV7rgwSyafKBHa1J8EUu_Wv2xaf7fDGMfirxxRna8MEX39GXwT1QFtkDVXR1Ug_cpN_ze-AKpQb0xMbgXthG9TG9sM_TDz9Svb43PtC7DH-8p67P_KEj5_f-8KC7-gA8oimbAzCT6s8EoJUyXgVgAh2uCcDv9QG4TC866_GaHgXq8ZSq--jRQEaDHlE0uliPTGos06OFBoQEYhglUwadmxGIbQsDsYMCmwIRQsZrfdCfGt73gfKhD3RKEHzoC5sgJFH7DkFwIINbEHr1CYKehk8MQiKVbQxCNQ28HIShFPVXEOIo0SoYafSkSzBe0H89gnGOtuiD8R-6HRmM-3TMHAzXvcHwoLILwaiiyDYGxNBsSwMWkLevAb1p-nAD5lFRugF_0PlCA66Q808GaKmmxoBGalNrACivxYB88vAKQceAEHQiy_AQ2NLk6BBMp_GjQ5BD-w-EoO3zEPR_E4K8mhCUKqGoIK2EwosKIkJRSBuyQ7GXAheFIozMlaHobBcGZyoPCkMN3U8MwwvaOSoM-2hYfhhMZL4ThhMDwvETxY4Px6d0_mA4rpFBMULfyYgwOu9uxBXq52lEurcRrdOMUE83YtkSI9aS9p4RXuTwtxFOlPSCfzQuIgLKFxHQkLHWhE9oxrx4XD8cj3vUeiIe9j_EI-x6PBbdjsdXZF0bjw26BPQyJEBPR8h6VgJsaeLeBJjJ5UoCdNRUmQB1VQIqGxJQQyYlEaPoV_tE5HyWiMXUIyUR_pS7MBGb6fKFRBTRgoeJWEo3KhNxn6wckmD7Pz8noQvNb0xCivMo9Lw5CoF0wjEZDdRMST2TMYackpLhTssnJWMNXTQn4zq12zka7andE14aok3BCCpam4K7NMM7FXOpPCIVb8l-QyqcqWB7Ko5T8p1UpJHn36nwpe8rU7GLDtEx-vFtKk7TxeAxuE4Xvh6DqzRrUxoW0ApaS5voe4rsm44YajMkHe2o12fpCKLnw9JRQUHD0xFBy2nd__LzdHxC76vTobxJx7HGdPxI28ZkYBc9WpOBp-SyOwMeNP9mBpZQ3r0M5NPR8gwU0uCaDIygyYMzMY1MmZkYRb8szETxhUyU0qXiTFynwg5Z-JVOmrNwlrptzEL6oyxMoS31Wcgjzb6xsKZ7F8fiIa27NxYjHcdhFLnNGwcP-nT3OAyn2LPjMJieqLPxnEZ0z0YC9ViXDT39sTEbj8htWza8aPGObKygktXjUU7Xzo3HbeowfgIcaEbzBOzZNhEH6bewSbhEaxInI5eWPJ6Cz9fnIJHsrNve2__Hn9Lx8qUXK9t0bTsyO3NWzJSpk3S6MTk503plMU7zy5qamZmWPTUjRe-vDw7Q-wf4-Yek5AT-P37ExHM&build-label=apps-forms.freebird_20261201.08_p3&imp-sid=CNjghvPivpgDFak1igMd48ANrg&is-cached-offline=false&wcrumsspbp=true\"",
+          "reporting-endpoints": "default=\"/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/web-reports?bl=apps-forms.freebird_20261201.08_p3&app=27&clss=1&os=9&context=eJwN1WdU1IcWBPC_y-4dpKiAhSK4LGAoirAIS1lUghQ1WGOWIoI0xQr2rrFFYwnR2BKfWNBY0KMGY3xPY0zsij0aNYliUJTQFJCiwJsPv3Pmnpnv12Kpa71iUvLNTcoRS5Oyt5NJcbE1KRe7mpT5HibFp7dJ2ehrUqb1NSkPx5mUMmqfYVIc6I-lJuUVBa83KbHUus2kdNhuUrJum5TZVF5nUpppdr1JWUV3kuKVEnrn9a-qlY789kZ1kqpL3qoa6MXgWlUl7fOvVx0hs2X1Kkt6M6lB1UTPMxtV5bTky0bVF9R6tUkl15pUCbebVONorW2zahO57G5W9SRNYqvKmiyUNpUtlXZvU1VQ_Lw2VSqNKWhnlkHeF1Vmeur-hZmZO214YWa2hR5vNaqfU1uhUY0jRvW24HD1LpqxNVy9gD7LHqAeSz2dI9S-tDo2Qp1H6wdHqDeTz8KP1QG0vl-kejMdzIlUH6dhsyPVJvI-FqnW0-uTkeo3VJgdpS6ii7lR6mK6fTZK_Qe9ehmlriG_wGh1MLnOjVb7k6ExRt2fVJNi1RZkaTdIbUcF9oPURgxWD6Rho_I1Jpp5Kl-zkDq_zde4U3LdLk0mna7eqzlPE0sLNNNp0dD9mpX0c-X3mpt0uscBzXkKKjygUZUf0lhQ1JDDmjiqjzusaaHJjwo1M2lw-lHNSDo3u1xzmZb2r9Cspqn_rdDMpnO_Vmgu0-v4Ss0bOvdtpeYyjWq2lHgyHLCS_rS6o7Xk0ckfrOUs5Zy0lrn04JS1_E3Or63Fg8y7dhB7Or-zo1wlH28bCaC2gbaCKFtxPGorOhpWZCsm2vizreyh4652cprCDHZSQ6PS7CSJov_qLEPpUVwXKaH4eV0klSbt6SozaO2fXWUTlTt3k7e0ZXI32Ul72rrJIeriai_OFBdvL8n06VF7GUPqK_ZiRcF7HWQAHV_iKKep-ktHaaCBeU7yCd0f1F0e0e4L3eUgrXrgLBsIhS5S_dhF6ujAny5yhP5J6iHqJT2kPdWbaaWZvoNW9tLDbK1c-kkrN6l2r6u8p1UlrrKBPu2lkzEU30cnqRQZo5NYSlmlk_GUtEYn6fSmWCfvaOZNncyj2_Q7qW_pxOy2TsxpMuVSeKtOosgm3E0c6ME8N3lCS-a7yQpatMBNllHiQjdJobuH3OU5zbjuLstp11cecoyK_vSQMzTBvafkkKPaU3T0SOMpJfSLeMoVkg6e0oEibTwlliZRDs3Z4ylLKOOhp0ymnmWe4kva0lDxoxtKmHzQhklkYZgModzjYTKbvE-ESR9aRMtozQ9hsoHuDTXKE3q22CgvKXZLuAynmDX9ZBiNvNBfTJRyYYCMJ5s7EeJAZ8sj5CLdHhApz6jzjEjpTifnRspZGrA8UmIpvOtAiSLf6oESRLN6R8kD22g5tTRaztHqgmjJI2NOjETQmpkx8jUFFcZIP9KWxIgnOfnGihvNeRYrSygg77kE08qqf2Q9-YwslQCKbiqVoRR65YUMpsObXspxmlf1UhbTkCFlMopKT5XJa_K8WSZ-VJjxSooofMEraSp4Je32vZLHZ1_JU3oW_1pe0POmcimnQzb_ygla5P-vLKeqCf_K56cqZA0FZVVKPxriXCXD6T_GKtlHUz6rkumUN7FabIqqxYEatTWiuNZIW2aNIKtGRh1_I6XGt1JBhqNvxUjvR9SK2chaaTlWJ5rjdRLiWy_9KYbiaDQlUS7NoSW0krQbeVfVyyJaSWtpN31PG5vrZSt5P3onfegbY4Nsp28uNcgOsrnSIA406mqDJFHq0waZQPteNcgRinzfKEPokNIkJ6ivdZMYqSS3SV6T5_QP4kenTnyQc-SQ1iKutGBHiywl3fct4k0WJ1vElorvtshd2uPUKocoprFVhlHYkTaJJNuBChwpe4WCqbS7TsFB6tOkwEAn97TDWUpraYc1oSpsIM_5ZvCj_TvUOEr2tQItXYk1RzGNn9geU6i8uT2qKbe9BebRlhAL7KSFCyzwOS1Yb4HllFFmgUn0yMMS1kMtYUerv7HEBrpx3RJ3qGeAFXrRs3tWeEX9S63wa4sVrlHPNnbUl0Lpbqw1HpLNRx3gQHVeHfCBtpV1wC7Kf9ARBVRd1REN1KTthDYKKe6EXI0N5lFdHxus8bdBHs0faYOlFJlmg1h6ec0GFaRxtoU1hWyzQz-qKuyMOqrM7oIWatR3gxLQDeOO2iOLMgc6YAp5z3WAnmJrHDCcPDMd0ZsePHfE3zT8nSNGU-xkJ8RRU2dnRHdzxu3uzvifmzN-odYsZ5iNd8bXfi7YQo3UQiklLsgg81s9YE3LnvTAlzRCrUU85eq0mE3dp2nhTtXPtGigNZVabKAsc1dMpWV2rlhNs11d8bqXK6ppRbMr1tFOSx3200FfHY6RU6QOruS0yQ1u9KTVDSW0q5M7DlDeeHdsplP33HGGilQeOEOVdz1QT9l5PZFL94t74k_6Nvcj5NMXxR_hK9p57yPspzQ_T0ygilwvvKEtK7zwHZWt80IFPfraC3_TNwVe2EHLz3hhLSU_9EIafVrnhQSybvaCLa1N8EYe_ZPrjU_2e2ME_VTqjbO08YM3vqXPg3xQHuGDaro2xQe36LcCH1ylVP9e2BTUG9upIbo39rv74kdq0PfBB3qX4Yf35PjcDzpyeu8HN7qn98cTmrbFH7Op4aw_2ijjtT8m0eFaf_zW4I8r9CRAj2dU01ePRjIa9IiksSV6ZFJTuR6tNCg4ACMomTLo_KwAbF8cgJ0U0ByAYDJe74uB1Pi-L5QPfaFTAuFFo60DkUQdOgaiMxlcAtG7byD0NHJyIBKpfFMgamjwlUAMo8jHgYilRMsgpNHTbkF4Sf91C8J52qkPwj46lhsE531BcKPyi0Gopoh2BkTTXAsDFpGntwF9aOZIAxZQcboBv5P9QQNc6EKRAVfJ6ScDtFRba0ATtaszAJTfakABuXkEo5N_MLqQRVgwbGhqVDBm0sSxwcih7w8Ew_xFMAa-CUZ-bTDKlBBUklZC4EGF4SEooo3ZIdhHAUtCEEq5VSG4UBOCa9TVNhROVBEYilp6kBiKl7RrTCj204iCUJgo924oTgwKw08UMzEMn9CFg2G4TgbFCH0XI0LpgqsRV2mAuxHpnka0zTBCPdOIFcuMWEfa-0Z4UOe_jHCgpJfc0YTwcCijw6EhY50JH9OsBfG4cTge96ntRDzsfohH6I14LLkTjy_Iqi4eG3UJ6G1IgJ6OkNWcBNjQ5H0JyKXuVxOgo-aqBKirE1DVmIBaMimJGEO_2CUiZ3gilpJPSiL8KG9xIrbQlYuJKKZFjxKxnG5WJeIB2XZOgj3ZnE5CN1rYlIQUpzHodWsMAuiEfTIaqYWSeiVjHDkkJcOVVk5Jxlq6lJuMG9Rp11h0pcTDY5FK7Z-ORQcaqk3BKCpel4J7NMszFfOpIjwVb8luYyqcqHBHKo5T8t1UpJH7X6nwpu-qUrGbDtEx-vFtKs7QpaBxuEFzNqdhEa2idbSZviOv8jT4U0T_dEST5dB0_rB09B6ejkB6MSIdlfTVyHRspfAX6fiY3tekQ3mTjmNN6fiRto_LwG56sjYDz6j7ngy40cJbGVhG-fczUEBHKzJQRHG1GRhFU-MyMYNMmZkYQw1ZmfhAPy_ORMnFTJTR5ZJM3KCijln4hU7mZuEc9diUhfQnWZhGWxuykE-a_eNhRY8vjcdTWn9_PIbZT8BoclkwAW70yZ4JGEkx5yYgjp6qs_GCRvXMRgL5rM-Gnn7flI0n5LI9Gx60dGc2VtHnn03EGir9ciIq6Pr5ibhDHSdOQmea1TIJe7dPxkH6NXQKLtPaxKnIow9VU6GqnopPN-QgkWytzNc-f_iHdNpW92BbO0fzz7Iz50RPmz5FpxuXkzOjdxbjDN-s6ZmZadnTM1L0fvogf72fv69fcEpOwP8B1JzIBg&build-label=apps-forms.freebird_20261201.08_p3&imp-sid=CNrmqur4v5gDFR9ZqwIdM7013w&is-cached-offline=false&wcrumsspbp=true\"",
           "server": "GSE",
           "x-content-type-options": "nosniff",
           "x-robots-tag": "noindex, nofollow, nosnippet",
           "x-xss-protection": "1; mode=block",
           "set-cookie": [
-            "S=spreadsheet_forms=vzQluz-U_-x3BdK3ijWjhB6J7VxYh-0r4sbBdsjFp5Q; Domain=.docs.google.com; Expires=Sun, 06-Dec-2026 13:23:48 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
-            "COMPASS=spreadsheet_forms=CjIACWuJV4dHRJm8VWvaW7yc9ALdjOsTMPVR-xbiwSUNax8vFeGsKIT7YUhPGHBchwxX8RDkw9XYBho0AAlriVfbvn4HY1DWBMQWKJTPWSOqZmksBi7wFFxL0JiE9jEZyOtVY3adJaptwaB_eAEuyw==; Domain=.docs.google.com; Expires=Sun, 06-Dec-2026 13:23:48 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
-            "NID=CukBCAESmwEBM9Agl_SGiM0MGIAO7Klhs69iSUfzIAthmhJHACBAy9OAnIxPNh-nviJdCY31LiDLhCbMteU9ZOXuAqiakZDm6x4N4dXYmn6wSzEdpLrzZ07aomiXdv23QtCuhoFMDzvrxogfFX2vo6mtiY6Hv1J5YqUBXAFavqUNuv1T1Ejtn56bUMyy3BqdTWcYPgwUYj3-Gy1uZbZwZQHl7CgBMkUBcEpCz6vRsCBLxt4c-vkITHKNljfkIAmwhyLVsf5ywk2-0s7q_AN2bLjKxI-ThSUFsoahSOiqQgRO8bjKwZDY0uF1Fwo; expires=Mon, 07-Jun-2027 12:23:48 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none"
+            "S=spreadsheet_forms=qjGY8jfNz34beW4LNZq2XaOjBKk284ry-jfyiyhsPJk; Domain=.docs.google.com; Expires=Mon, 07-Dec-2026 00:34:35 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
+            "COMPASS=spreadsheet_forms=CjIACWuJV6W0YNO7j5khZH3ciyeheHIomKwQkUBnN4QQoCYTuaLd4XAZQ-b4ZaVP1TCCqhCb_tfYBho0AAlriVfVLZaxErHdmHBIDiZgxi-Wowt2h6pD0fMD9LLi1oAJRswZTsQhbjQcEoBEb7EZzg==; Domain=.docs.google.com; Expires=Mon, 07-Dec-2026 00:34:35 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
+            "NID=CuoBCAESnAEBM9Agl1h7dUHyua3yCKaKYnHWT6RAvcH9XoyAoi9aqeE6vRjfFwwoUKapuJyPqTdDu8tzpUC6fZd-pqapndOEhRSHHi91F4YgbhSErfAGoLZVGF2Y6rEOTe-EXS_JualkhRJspYe4RiiRsSYM1GJfSfFmgCtARqO_1ESPsFlq_Wu7u8UCS8MNvz2B-kr6BESe7LwhSE8F3rkg1oUoATJFAXBKQs8IGKt5NP8LANdUNsUjrsrTVJMtjhp9sgRt8Mm_UZrTxi_9m8yVgeL1OY-n9yByDt6c-1-xJwkEgRvJnUDyz7MP; expires=Mon, 07-Jun-2027 23:34:35 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none"
           ]
         }
       },
@@ -342974,7 +342974,7 @@
       "url": "https://asmi.ro/scss",
       "crawl": {
         "loadedUrl": "https://asmi.ro/scss",
-        "loadedTime": "2026-12-06T12:23:48.935Z",
+        "loadedTime": "2026-12-06T23:34:36.013Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342992,14 +342992,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b438c2e0278e0-LAX",
+          "cf-ray": "a65f1a271ee5b168-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:48 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:35 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=V3NlBEVLXVIhyrTs1X8T5JIdPzlXZjse8GjYm%2Bz43iv6YFsejU7OiEjMlUbb%2Bupc39G4JGDFYV%2BrBV5b9kD2CYic0yj4Ug%2F5cnUWxmTfxdnaIG%2FZSOjT%2F3KZ\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=OnBNaPGzjkIXtXW7y1Ne1IOiYO01OxwZ%2B8Zb%2FGVKt6qvOXPIKK9I01cXnYGJJqfXC%2FXEV50BvAR%2B%2BqNnYP98CkmYuokV3OYFy4u3O%2F%2F1W1behtFPYRPW7P1k\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=13,cfOrigin;dur=940",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=14,cfOrigin;dur=205",
           "vary": "accept-encoding"
         }
       },
@@ -343018,7 +343018,7 @@
       "url": "https://asmi.ro/Articole",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Articole",
-        "loadedTime": "2026-12-06T12:24:07.806Z",
+        "loadedTime": "2026-12-06T23:34:36.830Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -343036,14 +343036,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a65b436bab16bb31-LAX",
+          "cf-ray": "a65f1a090d66a151-CMH",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 06 Dec 2026 12:23:44 GMT",
+          "date": "Sun, 06 Dec 2026 23:34:31 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=1w%2F8bg2ikglnYGexZ6vYHGqg4xGyIuG%2BHUrIWkOMbV832G03ymBGVK3rAXfdTH0Qc3Po5PfHunhZ%2FKKFpOPTEhrfOcJE398zbOwKB76FQ6lUyZNR7fA7kEgC\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=zfbAAUKMd6bU1TyN4qjpPEDxNnGN6EQGLu4ZKTYTVBDKduri%2Bq4TTfJ406MW%2BakvZCXOv0acfch%2B7cwG0PoKb4ObQHejc8CVjyMR6J1Y%2BumErVXIdP%2FwFVdk\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=4,cfOrigin;dur=1419",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=8,cfOrigin;dur=1096",
           "vary": "accept-encoding"
         }
       },
