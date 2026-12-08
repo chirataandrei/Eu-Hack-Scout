@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:02:27.159688+00:00",
+  "updated_at": "2026-12-08T05:49:06.518451+00:00",
   "items": [
     {
       "title": "",
@@ -341703,7 +341703,7 @@
       "url": "https://asmi.ro/",
       "crawl": {
         "loadedUrl": "https://asmi.ro/",
-        "loadedTime": "2026-12-07T14:01:12.996Z",
+        "loadedTime": "2026-12-08T05:48:37.312Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341721,14 +341721,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640f9a2b5426d2-LAX",
+          "cf-ray": "a6697b686b084b1c-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:12 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:37 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=85YUrfKvx4ZNkBpg085nDNciN1w3Fa2j%2BQ9JbPHvWw4RVG3%2BQVqMnqu89yFnnsTqg18sJhxer0sMJdefNtU5M%2FOOCzpzdYCBZO1U%2FAtIO3XQcrgEDXgWBhtF\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ZrFyjps9pZ8lvzhLku6RVC%2F%2BnfHF1cks69ISUnuV02itZrKl5QzCGIcDBtqYonWvdCc%2BLr%2B5o6Vp2ZpjJjMxSiDntL4QCRJMqrwLDsK2xProqsJFmAOoRyta\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=13,cfOrigin;dur=613",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=27,cfOrigin;dur=598",
           "vary": "accept-encoding"
         }
       },
@@ -341747,7 +341747,7 @@
       "url": "https://lsebucuresti.org/",
       "crawl": {
         "loadedUrl": "https://lsebucuresti.org/",
-        "loadedTime": "2026-12-07T14:01:15.505Z",
+        "loadedTime": "2026-12-08T05:48:39.069Z",
         "referrerUrl": "https://lsebucuresti.org/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341777,17 +341777,17 @@
         ],
         "jsonLd": null,
         "headers": {
-          "age": "56403",
+          "age": "77176",
           "content-encoding": "gzip",
           "content-type": "text/html",
-          "date": "Sun, 06 Dec 2026 22:21:13 GMT",
+          "date": "Mon, 07 Dec 2026 08:22:23 GMT",
           "etag": "W/\"0f46bd68887e35078f3a40c01687117c\"",
           "last-modified": "Fri, 20 Oct 2023 10:42:00 GMT",
           "server": "AmazonS3",
           "vary": "Accept-Encoding",
-          "via": "1.1 097b5de2aef2f90d989b3bd165cf771a.cloudfront.net (CloudFront)",
-          "x-amz-cf-id": "Ht3vNf7tmfoxWbvwg43yUQsVjNYJBkilcSGTSQUMXrW9MYUKmVYtxQ==",
-          "x-amz-cf-pop": "LAX50-P1",
+          "via": "1.1 b8593ba23d897308f2aec684c5bd55f0.cloudfront.net (CloudFront)",
+          "x-amz-cf-id": "ew2BDN1j-jR_VEoVqrp9qtgWCw8F2zcmyiUwbynOJTjzSsowGQqB8g==",
+          "x-amz-cf-pop": "ORD56-P2",
           "x-amz-meta-userid": "93a2303a-c29d-4068-9b8a-80ccacebe515",
           "x-cache": "Hit from cloudfront",
           "x-powered-by": "genezio"
@@ -341805,54 +341805,10 @@
       "title": "Liga Studen\u021bilor Electroni\u0219ti"
     },
     {
-      "url": "https://asmi.ro/Articole/google-hackaton",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Articole/google-hackaton",
-        "loadedTime": "2026-12-07T14:01:15.633Z",
-        "referrerUrl": "https://asmi.ro/Articole/google-hackaton",
-        "httpStatusCode": 200,
-        "depth": 0,
-        "contentLengthBytes": 1005034,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Articole/google-hackaton",
-        "title": "24 Hours of Google - Hackathon - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640f99da16fc10-LAX",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:13 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=o54XwS7ob5wdPMyNlLLLLAThGfB8a50LzOdbqAkJv9wW25SIC%2F7rbz8LfN4HdgbxyAPyiYxjx8w7IB6WwrYHr%2FpvGnnWiJkeTQyRotVkJYK4wdhCR1IAE0Kz\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=21,cfOrigin;dur=1244",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "24 Hours of Google - Hackathon\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person 24 Hours of Google Hackathon!\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\nThe Challenge (should you choose to accept it!): Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\nHealth\nSafety\nAccessibility\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\ud83d\udcc5 Date: 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\ud83d\udccd Venue: Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\nWanna Join?\nWho: Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\nHow: Teams of 3 - register via the \"Register\" button by 23:59 Sunday, April 19th 2026 EEST. Don\u2019t forget to include CVs for all team members!\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\nReady to hack? Register now!",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# 24 Hours of Google - Hackathon\n\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person\u00a0**24 Hours of Google**\u00a0**Hackathon**!\n\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\n\n**The Challenge (should you choose to accept it!):** Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\n\n*   Health\n*   Safety\n*   Accessibility\n\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\n\ud83d\udcc5\u00a0**Date:** 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\n\ud83d\udccd\u00a0**Venue:** Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\n\n**Wanna Join?**\n\n*   **Who:** Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\n*   **How:** Teams of 3 - register via the \"[Register](https://rsvp.withgoogle.com/events/24-hours-of-google-hackathon-2026)\" button by\u00a0**23:59 Sunday, April 19th 2026 EEST**. Don\u2019t forget to include CVs for all team members!\n\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\n\nReady to hack? Register now!",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "24 Hours of Google - Hackathon - ASMI"
-    },
-    {
       "url": "https://eestec.ro/",
       "crawl": {
         "loadedUrl": "https://eestec.ro/",
-        "loadedTime": "2026-12-07T14:01:17.079Z",
+        "loadedTime": "2026-12-08T05:48:39.887Z",
         "referrerUrl": "https://eestec.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341874,15 +341830,15 @@
           "content-encoding": "br",
           "content-length": "1550",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:16 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:39 GMT",
           "etag": "\"dd3ee4e40f05f89f2600e4499aa307a0a1ba086ffa6d905d96aaba946582c569-br\"",
           "last-modified": "Sun, 01 Nov 2026 10:02:23 GMT",
           "strict-transport-security": "max-age=31556926",
           "vary": "x-fh-requested-host, accept-encoding",
           "x-cache": "HIT",
           "x-cache-hits": "0",
-          "x-served-by": "cache-hhr-khhr2060040-HHR",
-          "x-timer": "S1796652077.728029,VS0,VE1"
+          "x-served-by": "cache-bur-kbur8200132-BUR",
+          "x-timer": "S1796708920.781876,VS0,VE1"
         }
       },
       "screenshotUrl": null,
@@ -341897,10 +341853,95 @@
       "title": "EESTEC Bucure\u0219ti"
     },
     {
+      "url": "https://asmi.ro/Articole/google-hackaton",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/Articole/google-hackaton",
+        "loadedTime": "2026-12-08T05:48:40.064Z",
+        "referrerUrl": "https://asmi.ro/Articole/google-hackaton",
+        "httpStatusCode": 200,
+        "depth": 0,
+        "contentLengthBytes": 1005034,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/Articole/google-hackaton",
+        "title": "24 Hours of Google - Hackathon - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a6697b693980a425-LAX",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 05:48:37 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=3y1ekf3t0Ys9t2iv3uAhk5eCxtoXFevDzUQn3Iq%2FQB3IyImkgX2deYjYdFkmd65WICvr7oso4sbky0GAGfQsN%2F9V1%2BWUXQr3EKvrduHze5G83bVErmAzMLoM\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=22,cfOrigin;dur=1219",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "24 Hours of Google - Hackathon\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person 24 Hours of Google Hackathon!\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\nThe Challenge (should you choose to accept it!): Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\nHealth\nSafety\nAccessibility\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\ud83d\udcc5 Date: 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\ud83d\udccd Venue: Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\nWanna Join?\nWho: Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\nHow: Teams of 3 - register via the \"Register\" button by 23:59 Sunday, April 19th 2026 EEST. Don\u2019t forget to include CVs for all team members!\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\nReady to hack? Register now!",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# 24 Hours of Google - Hackathon\n\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person\u00a0**24 Hours of Google**\u00a0**Hackathon**!\n\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\n\n**The Challenge (should you choose to accept it!):** Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\n\n*   Health\n*   Safety\n*   Accessibility\n\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\n\ud83d\udcc5\u00a0**Date:** 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\n\ud83d\udccd\u00a0**Venue:** Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\n\n**Wanna Join?**\n\n*   **Who:** Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\n*   **How:** Teams of 3 - register via the \"[Register](https://rsvp.withgoogle.com/events/24-hours-of-google-hackathon-2026)\" button by\u00a0**23:59 Sunday, April 19th 2026 EEST**. Don\u2019t forget to include CVs for all team members!\n\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\n\nReady to hack? Register now!",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "24 Hours of Google - Hackathon - ASMI"
+    },
+    {
+      "url": "https://www.innovationlabs.ro/",
+      "crawl": {
+        "loadedUrl": "https://www.innovationlabs.ro/",
+        "loadedTime": "2026-12-08T05:48:40.801Z",
+        "referrerUrl": "https://www.innovationlabs.ro/",
+        "httpStatusCode": 200,
+        "depth": 0,
+        "contentLengthBytes": 3203,
+        "contentType": "text/html"
+      },
+      "metadata": {
+        "canonicalUrl": "https://www.innovationlabs.ro/",
+        "title": "Innovation Labs 2026",
+        "description": null,
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "connection": "keep-alive",
+          "content-encoding": "gzip",
+          "content-type": "text/html",
+          "date": "Tue, 08 Dec 2026 05:45:38 GMT",
+          "etag": "W/\"6a7aed06-c9a\"",
+          "last-modified": "Tue, 11 Aug 2026 09:36:06 GMT",
+          "server": "nginx/1.14.0 (Ubuntu)",
+          "transfer-encoding": "chunked"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Innovation Labs 2026\nYou are using an unsupported browser. We cannot guarantee that the website will work properly.\nFor best results, try using Microsoft Edge, Google Chrome, Mozilla Firefox or any currently updated browser.",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# Innovation Labs 2026\n\nYou are using an unsupported browser. We cannot guarantee that the website will work properly.  \nFor best results, try using Microsoft Edge, Google Chrome, Mozilla Firefox or any currently updated browser.\n\n![](https://www.innovationlabs.ro/loader-icon.svg)",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "Innovation Labs 2026"
+    },
+    {
       "url": "https://thebucharesthackathon.com/",
       "crawl": {
         "loadedUrl": "https://thebucharesthackathon.com/",
-        "loadedTime": "2026-12-07T14:01:17.807Z",
+        "loadedTime": "2026-12-08T05:48:41.318Z",
         "referrerUrl": "https://thebucharesthackathon.com/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341965,21 +342006,21 @@
           "content-encoding": "gzip",
           "content-length": "10644",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:17 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:41 GMT",
           "etag": "W/\"698c6c45-1192a\"",
-          "expires": "Mon, 07 Dec 2026 14:11:17 GMT",
+          "expires": "Tue, 08 Dec 2026 05:58:41 GMT",
           "last-modified": "Wed, 11 Feb 2026 11:47:17 GMT",
           "server": "GitHub.com",
           "vary": "Accept-Encoding",
           "via": "1.1 varnish",
           "x-cache": "MISS",
           "x-cache-hits": "0",
-          "x-fastly-request-id": "d14e9bf08e33dc6e764b5e01b72f398be1db56a4",
+          "x-fastly-request-id": "33edeef2c52c0bc09f76a85251a84d349a15ee93",
           "x-github-edge-region": "westus3",
-          "x-github-request-id": "6266:28BEB3:510FB8:5CB171:6B16BC2D",
+          "x-github-request-id": "6240:2BC31D:BB1E3:D78C5:6B179A38",
           "x-proxy-cache": "MISS",
-          "x-served-by": "cache-lax-kwhp1940035-LAX",
-          "x-timer": "S1796652078.532282,VS0,VE144"
+          "x-served-by": "cache-lax-kwhp1940104-LAX",
+          "x-timer": "S1796708921.174045,VS0,VE93"
         }
       },
       "screenshotUrl": null,
@@ -341994,51 +342035,10 @@
       "title": "The Bucharest Hackathon | Bucharest Romania"
     },
     {
-      "url": "https://www.innovationlabs.ro/",
-      "crawl": {
-        "loadedUrl": "https://www.innovationlabs.ro/",
-        "loadedTime": "2026-12-07T14:01:17.916Z",
-        "referrerUrl": "https://www.innovationlabs.ro/",
-        "httpStatusCode": 200,
-        "depth": 0,
-        "contentLengthBytes": 3203,
-        "contentType": "text/html"
-      },
-      "metadata": {
-        "canonicalUrl": "https://www.innovationlabs.ro/",
-        "title": "Innovation Labs 2026",
-        "description": null,
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "connection": "keep-alive",
-          "content-encoding": "gzip",
-          "content-type": "text/html",
-          "date": "Mon, 07 Dec 2026 13:58:15 GMT",
-          "etag": "W/\"6a7aed06-c9a\"",
-          "last-modified": "Tue, 11 Aug 2026 09:36:06 GMT",
-          "server": "nginx/1.14.0 (Ubuntu)",
-          "transfer-encoding": "chunked"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Innovation Labs 2026\nYou are using an unsupported browser. We cannot guarantee that the website will work properly.\nFor best results, try using Microsoft Edge, Google Chrome, Mozilla Firefox or any currently updated browser.",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Innovation Labs 2026\n\nYou are using an unsupported browser. We cannot guarantee that the website will work properly.  \nFor best results, try using Microsoft Edge, Google Chrome, Mozilla Firefox or any currently updated browser.\n\n![](https://www.innovationlabs.ro/loader-icon.svg)",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Innovation Labs 2026"
-    },
-    {
       "url": "https://www.spaceappschallenge.org/2026/",
       "crawl": {
         "loadedUrl": "https://www.spaceappschallenge.org/2026/",
-        "loadedTime": "2026-12-07T14:01:19.524Z",
+        "loadedTime": "2026-12-08T05:48:42.192Z",
         "referrerUrl": "https://www.spaceappschallenge.org/2026/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342070,14 +342070,14 @@
         "headers": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640fc378f3a3e4-ORD",
+          "cf-ray": "a6697b881b372bff-ORD",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:19 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:41 GMT",
           "link": "</_next/static/media/173b4e1ecbfe6c3b-s.p.bb4389f3.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6d205b44cc8ff5cb-s.p.4b6ba8b5.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/89c2c771ed51f5b8-s.p.62c6b13f.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/b8b552e8609c5636-s.p.25aba60b.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c76157874a2922f6-s.p.ffb25873.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/cc75fa3e14c3cd04-s.p.0164516d.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d03dd34c0ad8ced2-s.p.dc34d193.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ffa7ca14c228762d-s.p.3f59869a.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/chunks/84cc554577b25c37.css>; rel=preload; as=\"style\", </_next/static/chunks/4ea52d28df79d0b4.css>; rel=preload; as=\"style\", </_next/static/chunks/9dbc7db39af07986.css>; rel=preload; as=\"style\", </_next/static/chunks/afdaf9f515e96376.css>; rel=preload; as=\"style\", </_next/static/chunks/97d06f03a26fc9a4.css>; rel=preload; as=\"style\", </_next/static/chunks/16a33c90f4d5229d.css>; rel=preload; as=\"style\", </_next/static/chunks/3eed70fef4efa9e8.css>; rel=preload; as=\"style\", </_next/static/chunks/9959a25a0dbb9dba.css>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=yG%2BrYAx0afKvffrHD%2FUS7jVpzzEz3XnDF85FK%2FXedZg%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1796652078\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=yG%2BrYAx0afKvffrHD%2FUS7jVpzzEz3XnDF85FK%2FXedZg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1796652078\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=%2B%2BYl7ullECmqWgznISLTr%2FQ48KRU%2FzolgQ7IDCNPTt0%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1796708921\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=%2B%2BYl7ullECmqWgznISLTr%2FQ48KRU%2FzolgQ7IDCNPTt0%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1796708921\"",
           "server": "cloudflare",
           "strict-transport-security": "max-age=2592000",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
@@ -342100,7 +342100,7 @@
       "url": "https://polihack.osut.org/",
       "crawl": {
         "loadedUrl": "https://polihack.osut.org/",
-        "loadedTime": "2026-12-07T14:01:19.973Z",
+        "loadedTime": "2026-12-08T05:48:43.175Z",
         "referrerUrl": "https://polihack.osut.org/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342119,14 +342119,14 @@
           "access-control-allow-origin": "*",
           "alt-svc": "h3=\":443\"; ma=86400",
           "cache-control": "public, max-age=0, must-revalidate",
-          "cf-ray": "a6640fcabb8a11db-LAX",
+          "cf-ray": "a6697b905ebf0125-ORD",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:19 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:43 GMT",
           "link": "</assets/Logos/LogoRed.png>; rel=\"preload\"; as=image, </assets/MainBanner.gif>; rel=\"preload\"; as=image, </assets/Logos/LogoWhite.png>; rel=\"preload\"; as=image, </assets/Images/Networking3.jpg>; rel=\"preload\"; as=image, </assets/Images/Networking4.jpg>; rel=\"preload\"; as=image, </assets/Team/Irimiciuc_Cosmin.jpg>; rel=\"preload\"; as=image, </assets/Team/Ioana_Beldean.jpg>; rel=\"preload\"; as=image, </assets/Team/Muresan_Flavia.jpg>; rel=\"preload\"; as=image, </assets/Team/Grama_Silviu.jpg>; rel=\"preload\"; as=image, </assets/Team/Steavu_Irina.jpg>; rel=\"preload\"; as=image, </assets/Team/Teodoritu_Georgiana.jpg>; rel=\"preload\"; as=image, </assets/DocumentBanner.jpg>; rel=\"preload\"; as=image, </assets/Logos/UTCNWhite.png>; rel=\"preload\"; as=image, </assets/Logos/OSUTWhite.png>; rel=\"preload\"; as=image, </assets/LogoText.png>; rel=\"preload\"; as=image",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
           "referrer-policy": "strict-origin-when-cross-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NFX1Qqp5gjy0k%2BdoHF6%2BJFgUzuUx5mu9VN67NW%2FQzLQEAXtzgQ%2BziJhoRYfgMqTi0Olhzvq98Zpv0Rp34ECiHY8oPtFlHLidLDHSxdrMinRqgjVM9r8ZHlR8AWblcfsbH6Qqbw%3D%3D\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=N4LMyDWSLhPubt2H8aWqfTFTH2OaHsNgiS%2BPSj01rqigA9ZnLWkbJbs2L5dwcph8coks1W1%2BB%2FEyRBoXEnsqWPG8VvtHeW3iX%2BFiyOIsXmp6Qj5nzsV%2BO5IDZAbXD%2BqxNocIMw%3D%3D\"}]}",
           "server": "cloudflare",
           "server-timing": "earlyhints",
           "x-content-type-options": "nosniff"
@@ -342147,7 +342147,7 @@
       "url": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
       "crawl": {
         "loadedUrl": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
-        "loadedTime": "2026-12-07T14:01:20.076Z",
+        "loadedTime": "2026-12-08T05:48:43.694Z",
         "referrerUrl": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342179,14 +342179,14 @@
         "headers": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640fc85f288626-LAX",
+          "cf-ray": "a6697b8ecc485919-LAX",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:19 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:43 GMT",
           "link": "</_next/static/media/173b4e1ecbfe6c3b-s.p.bb4389f3.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6d205b44cc8ff5cb-s.p.4b6ba8b5.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/89c2c771ed51f5b8-s.p.62c6b13f.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/b8b552e8609c5636-s.p.25aba60b.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c76157874a2922f6-s.p.ffb25873.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/cc75fa3e14c3cd04-s.p.0164516d.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d03dd34c0ad8ced2-s.p.dc34d193.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ffa7ca14c228762d-s.p.3f59869a.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/chunks/84cc554577b25c37.css>; rel=preload; as=\"style\", </_next/static/chunks/4ea52d28df79d0b4.css>; rel=preload; as=\"style\", </_next/static/chunks/9dbc7db39af07986.css>; rel=preload; as=\"style\", </_next/static/chunks/afdaf9f515e96376.css>; rel=preload; as=\"style\", </_next/static/chunks/97d06f03a26fc9a4.css>; rel=preload; as=\"style\", </_next/static/chunks/16a33c90f4d5229d.css>; rel=preload; as=\"style\", </_next/static/chunks/3eed70fef4efa9e8.css>; rel=preload; as=\"style\", </_next/static/chunks/9959a25a0dbb9dba.css>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=u%2FYNPaJakus2CkYKGFmDn%2Bq2tiWYNUmtPr%2FyFwW2Xqw%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1796652079\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=u%2FYNPaJakus2CkYKGFmDn%2Bq2tiWYNUmtPr%2FyFwW2Xqw%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1796652079\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=3XOc9as7gYyuAbCN%2FPCvkUO1T2Ux4w%2By84Ez9k7FI%2FM%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1796708922\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=3XOc9as7gYyuAbCN%2FPCvkUO1T2Ux4w%2By84Ez9k7FI%2FM%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1796708922\"",
           "server": "cloudflare",
           "strict-transport-security": "max-age=2592000",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
@@ -342206,54 +342206,10 @@
       "title": "NASA Space Apps Challenge"
     },
     {
-      "url": "https://asmi.ro/Departamente",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Departamente",
-        "loadedTime": "2026-12-07T14:01:21.669Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 200,
-        "depth": 1,
-        "contentLengthBytes": 34031,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Departamente",
-        "title": "Departamente - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640fd25cf19da2-ATL",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:21 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=pOaoOVrIAArrEyaj%2F80docGtzI%2FJrCMq2u5MRDJFqOSnahLjIurIWEnj2JaCR2hD0FwwfhYXwCwIdTPJ69juy07E6mfuzzxbMYqKnpG23uMCZrKt4tWTiPUX\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=27,cfOrigin;dur=403",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Departamente - ASMI\nDesign & PR\nDac\u0103 am putea descrie acest departament \u00een dou\u0103 cuvinte acelea sigur ar fi \"Imaginea Asocia\u021biei\". Imagineaz\u0103-\u021bi pentru c\u00e2teva secunde cum ar ar\u0103ta un proiect f\u0103r\u0103 afi\u0219e, post\u0103ri pe Facebook sau pe Instagram. Fie c\u0103 este vorba de Recrut\u0103ri sau Petreceri, f\u0103r\u0103 o promovare ca la carte, lumea nu ar fi atras\u0103 de evenimentele noastre iar informa\u021bia ar ajunge la mult mai pu\u021bini oameni. De aceea, avem nevoie de mult ajutor din partea acestui departament pentru a transmite informa\u021bia \u00eentr-un mod c\u00e2t mai pl\u0103cut \u0219i mai atr\u0103g\u0103tor.\nTe consideri creativ \u0219i mereu \u021bi-ai dorit s\u0103 \u00eenve\u021bi concepte de baz\u0103 \u00een editare grafic\u0103? Sau deja te pricepi la programe de editare foto/video? Ai talent la desen, pasiune pentru fotografie sau pur \u0219i simplu \u00ee\u021bi dore\u0219ti s\u0103 \u00eenve\u021bi tot ce \u021bi-am enumerat? \u00censeamn\u0103 c\u0103 ai nimerit unde trebuie! La Design & PR \u00ee\u021bi po\u021bi dezvolta hard skillurile \u0219i po\u021bi s\u0103 aju\u021bi la toate proiectele Asocia\u021biei!\nMicah Iordache Director de departament\nAmelia Roibu Director de departament\nEduca\u021bional\nDepartamentul Educa\u021bional se ocup\u0103 direct de \u00eentreaga interac\u021biune at\u00e2t cu studen\u021bii facult\u0103\u021bii noastre, c\u00e2t \u0219i cu elevi care \u0219i-ar dori s\u0103 urmeze FMI. Noi coordon\u0103m voluntarii din \u00eentreaga Asocia\u021bie \u00een gestionarea proiectelor precum: R\u0103\u021bu\u0219ca, Admiterea, Caravana Educa\u021bional\u0103, Ziua Por\u021bilor Deschise. Cu ajutorul acestora reu\u0219im s\u0103 motiv\u0103m \u0219i s\u0103 oferim ajutor constant studen\u021bilor pentru a le crea o experien\u021b\u0103 de neuitat \u00eentr-una din cele mai semnificative perioade a vie\u021bii lor.\nMembrii departamentului dezvolt\u0103 abilit\u0103\u0163i de public speaking, project management, teamwork \u015fi leadership pe care le pot folosi \u00een proiectele Asocia\u0163iei \u0219i nu numai.\n\u00cen c\u00e2teva cuvinte, Edu este cu \u015fi pentru studen\u0163i!\nDac\u0103 \u015fi tu vrei s\u0103 \u00ee\u0163i aju\u0163i colegii \u015fi s\u0103 \u00eencerci s\u0103 faci anii petrecu\u0163i \u00een facultate mai buni, hai \u00een echipa Edu!\nHuman Resources\nNoi suntem, pe scurt, \u201einima Asocia\u021biei\u201d ! Ne ocup\u0103m de integrarea bobocilor ce ni se al\u0103tur\u0103 \u00een fiecare toamn\u0103 \u0219i prim\u0103var\u0103, astfel \u00eenc\u00e2t ace\u0219tia s\u0103 ajung\u0103 s\u0103 se simt\u0103 cu adev\u0103rat parte din familia noastr\u0103. De asemenea, asigur\u0103m dezvoltarea \u0219i motivarea constant\u0103 a voluntarilor no\u0219tri prin organizarea activit\u0103\u021bilor de socializare.\nPe l\u00e2ng\u0103 procesul de recrutare, proiecte precum Marea Ie\u0219eal\u0103, Tre' s\u0103 Caut, chiar \u0219i Petrecerile, sunt organizate de voluntarii acestui departament. A\u0219a c\u0103, dac\u0103 e\u0219ti o persoan\u0103 empatic\u0103, altruist\u0103, \u00ee\u021bi place s\u0103 aju\u021bi, s\u0103 comunici cu oamenii \u0219i s\u0103 organizezi activit\u0103\u021bi, departamentul Human Resources te a\u0219teapt\u0103 cu bra\u021bele deschise!\nM\u0103d\u0103lina Moraru Director de departament\nMarius Manea Director de departament\nManagement & Fundraising\nPentru ca un proiect s\u0103 decurg\u0103 cum ne dorim este nevoie de munc\u0103, dedicare \u0219i comunicare, \u00eens\u0103 pentru a crea ceva memorabil este nevoie de un element special, ceva s\u0103 uneasc\u0103 efortul comun \u0219i s\u0103 ne dea aripi viselor. Aici intervin sponsorii no\u0219trii care ne sus\u021bin \u00een \u00eencercarea de a-i ajuta pe studen\u021bi. Noi suntem reprezentan\u021bii externi fiind primii cu care iau leg\u0103tura firmele atunci c\u00e2nd ne ofer\u0103 sprijinul lor. De asemenea noi oferim o voce oamenilor dornici s\u0103 spun\u0103 ce le-a pl\u0103cut \u00een cadrul evenimentelor, dar \u0219i ce trebuie \u00eembun\u0103t\u0103\u021bit, astfel \u00eenc\u00e2t edi\u021biile urm\u0103toare s\u0103 fie din ce \u00een ce mai bune. \u00cen cadrul departamentului vei \u00eenv\u0103\u021ba ce \u00eenseamn\u0103 s\u0103 organizezi un proiect, cum s\u0103 discu\u021bi \u0219i s\u0103 negociezi cu firme mari din domeniul IT \u0219i nu numai, dar \u0219i ce \u00eenseamn\u0103 munca \u00een echipa, gestionarea resurselor \u0219i distrac\u021bia al\u0103turi de colegi. Dac\u0103 te intereseaz\u0103 leg\u0103tura dintre Asocia\u021bie \u0219i companiile partenere \u0219i \u00ee\u021bi dore\u0219ti s\u0103 consolidezi mai departe aceste rela\u021bii, dar \u0219i s\u0103 creezi unele noi, atunci Management & Fundraising te a\u0219teapt\u0103!",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Departamente - ASMI\n\n### Design & PR\n\nDac\u0103 am putea descrie acest departament \u00een dou\u0103 cuvinte acelea sigur ar fi \"Imaginea Asocia\u021biei\". Imagineaz\u0103-\u021bi pentru c\u00e2teva secunde cum ar ar\u0103ta un proiect f\u0103r\u0103 afi\u0219e, post\u0103ri pe Facebook sau pe Instagram. Fie c\u0103 este vorba de Recrut\u0103ri sau Petreceri, f\u0103r\u0103 o promovare ca la carte, lumea nu ar fi atras\u0103 de evenimentele noastre iar informa\u021bia ar ajunge la mult mai pu\u021bini oameni. De aceea, avem nevoie de mult ajutor din partea acestui departament pentru a transmite informa\u021bia \u00eentr-un mod c\u00e2t mai pl\u0103cut \u0219i mai atr\u0103g\u0103tor.\n\nTe consideri creativ \u0219i mereu \u021bi-ai dorit s\u0103 \u00eenve\u021bi concepte de baz\u0103 \u00een editare grafic\u0103? Sau deja te pricepi la programe de editare foto/video? Ai talent la desen, pasiune pentru fotografie sau pur \u0219i simplu \u00ee\u021bi dore\u0219ti s\u0103 \u00eenve\u021bi tot ce \u021bi-am enumerat? \u00censeamn\u0103 c\u0103 ai nimerit unde trebuie! La Design & PR \u00ee\u021bi po\u021bi dezvolta hard skillurile \u0219i po\u021bi s\u0103 aju\u021bi la toate proiectele Asocia\u021biei!\n\n![](https://asmi.ro/images/cd/MicahIordache.webp) Micah Iordache Director de departament\n\n![gal-item](https://asmi.ro/images/design/1-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/2-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/3-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/4-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/5-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/6-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/7-design.jpg)\n\n![gal-item](https://asmi.ro/images/design/8-DESIGN.jpg)\n\n![](https://asmi.ro/images/cd/AmeliaRoibu.webp) Amelia Roibu Director de departament\n\n### Educa\u021bional\n\nDepartamentul Educa\u021bional se ocup\u0103 direct de \u00eentreaga interac\u021biune at\u00e2t cu studen\u021bii facult\u0103\u021bii noastre, c\u00e2t \u0219i cu elevi care \u0219i-ar dori s\u0103 urmeze FMI. Noi coordon\u0103m voluntarii din \u00eentreaga Asocia\u021bie \u00een gestionarea proiectelor precum: R\u0103\u021bu\u0219ca, Admiterea, Caravana Educa\u021bional\u0103, Ziua Por\u021bilor Deschise. Cu ajutorul acestora reu\u0219im s\u0103 motiv\u0103m \u0219i s\u0103 oferim ajutor constant studen\u021bilor pentru a le crea o experien\u021b\u0103 de neuitat \u00eentr-una din cele mai semnificative perioade a vie\u021bii lor.\n\nMembrii departamentului dezvolt\u0103 abilit\u0103\u0163i de public speaking, project management, teamwork \u015fi leadership pe care le pot folosi \u00een proiectele Asocia\u0163iei \u0219i nu numai.\n\n\u00cen c\u00e2teva cuvinte, Edu este cu \u015fi pentru studen\u0163i!\n\nDac\u0103 \u015fi tu vrei s\u0103 \u00ee\u0163i aju\u0163i colegii \u015fi s\u0103 \u00eencerci s\u0103 faci anii petrecu\u0163i \u00een facultate mai buni, hai \u00een echipa Edu!\n\n![gal-item](https://asmi.ro/images/edu/1-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/2-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/3-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/4-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/5-EDU.jpg)\n\n### Human Resources\n\nNoi suntem, pe scurt, \u201einima Asocia\u021biei\u201d ! Ne ocup\u0103m de integrarea bobocilor ce ni se al\u0103tur\u0103 \u00een fiecare toamn\u0103 \u0219i prim\u0103var\u0103, astfel \u00eenc\u00e2t ace\u0219tia s\u0103 ajung\u0103 s\u0103 se simt\u0103 cu adev\u0103rat parte din familia noastr\u0103. De asemenea, asigur\u0103m dezvoltarea \u0219i motivarea constant\u0103 a voluntarilor no\u0219tri prin organizarea activit\u0103\u021bilor de socializare.\n\nPe l\u00e2ng\u0103 procesul de recrutare, proiecte precum Marea Ie\u0219eal\u0103, Tre' s\u0103 Caut, chiar \u0219i Petrecerile, sunt organizate de voluntarii acestui departament. A\u0219a c\u0103, dac\u0103 e\u0219ti o persoan\u0103 empatic\u0103, altruist\u0103, \u00ee\u021bi place s\u0103 aju\u021bi, s\u0103 comunici cu oamenii \u0219i s\u0103 organizezi activit\u0103\u021bi, departamentul Human Resources te a\u0219teapt\u0103 cu bra\u021bele deschise!\n\n![](https://asmi.ro/images/cd/Madalina.webp) M\u0103d\u0103lina Moraru Director de departament\n\n![gal-item](https://asmi.ro/images/hr/HR-1.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-2.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-3.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-4.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-5.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-6.jpg)\n\n![](https://asmi.ro/images/cd/MariusManea.webp) Marius Manea Director de departament\n\n### Management & Fundraising\n\nPentru ca un proiect s\u0103 decurg\u0103 cum ne dorim este nevoie de munc\u0103, dedicare \u0219i comunicare, \u00eens\u0103 pentru a crea ceva memorabil este nevoie de un element special, ceva s\u0103 uneasc\u0103 efortul comun \u0219i s\u0103 ne dea aripi viselor. Aici intervin sponsorii no\u0219trii care ne sus\u021bin \u00een \u00eencercarea de a-i ajuta pe studen\u021bi. Noi suntem reprezentan\u021bii externi fiind primii cu care iau leg\u0103tura firmele atunci c\u00e2nd ne ofer\u0103 sprijinul lor. De asemenea noi oferim o voce oamenilor dornici s\u0103 spun\u0103 ce le-a pl\u0103cut \u00een cadrul evenimentelor, dar \u0219i ce trebuie \u00eembun\u0103t\u0103\u021bit, astfel \u00eenc\u00e2t edi\u021biile urm\u0103toare s\u0103 fie din ce \u00een ce mai bune. \u00cen cadrul departamentului vei \u00eenv\u0103\u021ba ce \u00eenseamn\u0103 s\u0103 organizezi un proiect, cum s\u0103 discu\u021bi \u0219i s\u0103 negociezi cu firme mari din domeniul IT \u0219i nu numai, dar \u0219i ce \u00eenseamn\u0103 munca \u00een echipa, gestionarea resurselor \u0219i distrac\u021bia al\u0103turi de colegi. Dac\u0103 te intereseaz\u0103 leg\u0103tura dintre Asocia\u021bie \u0219i companiile partenere \u0219i \u00ee\u021bi dore\u0219ti s\u0103 consolidezi mai departe aceste rela\u021bii, dar \u0219i s\u0103 creezi unele noi, atunci Management & Fundraising te a\u0219teapt\u0103!\n\n![gal-item](https://asmi.ro/images/mf/1-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/2-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/3-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/4-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/5-MF.jpg)",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Departamente - ASMI"
-    },
-    {
       "url": "https://lablab.ai/event",
       "crawl": {
         "loadedUrl": "https://starfieldlabs.ai/ai-hackathons?utm_source=lablab&utm_medium=redirect",
-        "loadedTime": "2026-12-07T14:01:21.792Z",
+        "loadedTime": "2026-12-08T05:48:44.696Z",
         "referrerUrl": "https://lablab.ai/event",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342466,21 +342422,21 @@
           "alt-svc": "h3=\":443\"; ma=86400",
           "cache-control": "public, max-age=0, s-maxage=86400, stale-if-error=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640fd008de6e62-LAX",
+          "cf-ray": "a6697b980ea549e1-LAX",
           "content-encoding": "br",
           "content-security-policy": "default-src 'self'; script-src 'self' 'sha256-sg5SZFzxiLxdVUxscHlSjzQa+xmJYjjIM/Z3US2pqZs=' 'sha256-LexGr206miiIsxfrLHYiOtlXkuX8kbSaFLWH5k8DJoc=' 'sha256-7mu4H06fwDCjmnxxr/xNHyuQC6pLTHr4M2E4jXw5WZs=' 'sha256-i+L9t/bVTTJdSRvFCoylRQO/mNDn3WKjLbFoZOkZB0k=' 'sha256-QAlSewaQLi/NPCznjAZSyvQ72heD0VdxmNDDkZeCxgc=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-ei9S62TIxZOIoG7OdpzkSsNJv3xvsTCXTb7BHrvOcMo='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://images.starfieldlabs.ai https://storage.googleapis.com/starfield-labs-prod-events-host/variants/ https://storage.googleapis.com/starfield-labs-prod-content-covers/checked/ https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/; media-src 'self' https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/ https://images.starfieldlabs.ai/site/; font-src 'self'; connect-src 'self' https://storage.googleapis.com/starfield-labs-prod-identity/incoming/ https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://storage.googleapis.com/starfield-labs-prod-team-files/incoming/ https://storage.googleapis.com/starfield-labs-prod-judging/incoming/ https://storage.googleapis.com/starfield-labs-prod-events-host/incoming/ https://storage.googleapis.com/starfield-labs-prod-content-covers/incoming/; worker-src starfieldlabs.ai/sw.js starfieldlabs.ai/_next/static/; frame-src 'none'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:21 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:44 GMT",
           "link": "</_next/static/media/archivo_latin_wdth_normal-s.p.1h4hl0m83hjjz.woff2?dpl=692490877aaeb48b329614dfbe8fd442c924f07b>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </icons/lablab-logo.png>; rel=preload; as=\"image\", </_next/static/chunks/0xk_pcpf2n2wr.css?dpl=692490877aaeb48b329614dfbe8fd442c924f07b>; rel=preload; as=\"style\", </_next/static/chunks/2mppcfap30i9r.css?dpl=692490877aaeb48b329614dfbe8fd442c924f07b>; rel=preload; as=\"style\", </_next/static/chunks/2hj-f513ghutr.css?dpl=692490877aaeb48b329614dfbe8fd442c924f07b>; rel=preload; as=\"style\", </_next/static/chunks/1ijcf3w62oq7f.css?dpl=692490877aaeb48b329614dfbe8fd442c924f07b>; rel=preload; as=\"style\", </_next/static/chunks/3ywn_x_julxy0.css?dpl=692490877aaeb48b329614dfbe8fd442c924f07b>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
           "permissions-policy": "accelerometer=(), browsing-topics=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), hid=(), magnetometer=(), microphone=(), midi=(), payment=(), serial=(), usb=()",
           "referrer-policy": "strict-origin-when-cross-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vzzE7qzBSk4nTO0UUjFyGdd%2FWf%2FSRe9GzJXu8J0GfVUnOEVNhITSayzIpuxObX8gDimEjXP38EZ5QeMNFCnWDCn1i5t2%2FankK%2FtDLW8CvrUjQpkzK2GtNVsNDek5381P5OQ%3D\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=416ArM2MoaDtPW7VUQzIVwBCtyAXalY3Wmj%2BfssLJ2KqlBZeeIQDwDFu5QZfXW3UfRtKlxK20JooQT2P3g6UywjyjXNo0g6T3rwAOEkjjW617J1%2FVv9nH%2Bu8PL8ffNR9AcI%3D\"}]}",
           "server": "cloudflare",
           "strict-transport-security": "max-age=31536000; includeSubDomains",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
           "via": "1.1 google",
-          "x-cloud-trace-context": "77d4a06e60aab9f2e8c66aa3556daff7",
+          "x-cloud-trace-context": "5ed47b5b4e4e718f752ab8cc61269d08",
           "x-content-type-options": "nosniff",
           "x-robots-tag": "index, follow"
         }
@@ -342497,10 +342453,54 @@
       "title": "AI hackathons | Starfield Labs"
     },
     {
+      "url": "https://asmi.ro/Departamente",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/Departamente",
+        "loadedTime": "2026-12-08T05:48:46.144Z",
+        "referrerUrl": "https://asmi.ro/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentLengthBytes": 34031,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/Departamente",
+        "title": "Departamente - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a6697ba0bb7a0880-ORD",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 05:48:45 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wj3u69MugJl0cKKEanWdsYvtkGERNGEXSO0C3xhB3Wz%2BfOFxfBqzgWvRCV6z7ZVVlfNF7r7Ebtl8B5ilqBY3gF7FMqpclaOh9cX7vxviuZWTvRHBllwtOKVX\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=17,cfOrigin;dur=414",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Departamente - ASMI\nDesign & PR\nDac\u0103 am putea descrie acest departament \u00een dou\u0103 cuvinte acelea sigur ar fi \"Imaginea Asocia\u021biei\". Imagineaz\u0103-\u021bi pentru c\u00e2teva secunde cum ar ar\u0103ta un proiect f\u0103r\u0103 afi\u0219e, post\u0103ri pe Facebook sau pe Instagram. Fie c\u0103 este vorba de Recrut\u0103ri sau Petreceri, f\u0103r\u0103 o promovare ca la carte, lumea nu ar fi atras\u0103 de evenimentele noastre iar informa\u021bia ar ajunge la mult mai pu\u021bini oameni. De aceea, avem nevoie de mult ajutor din partea acestui departament pentru a transmite informa\u021bia \u00eentr-un mod c\u00e2t mai pl\u0103cut \u0219i mai atr\u0103g\u0103tor.\nTe consideri creativ \u0219i mereu \u021bi-ai dorit s\u0103 \u00eenve\u021bi concepte de baz\u0103 \u00een editare grafic\u0103? Sau deja te pricepi la programe de editare foto/video? Ai talent la desen, pasiune pentru fotografie sau pur \u0219i simplu \u00ee\u021bi dore\u0219ti s\u0103 \u00eenve\u021bi tot ce \u021bi-am enumerat? \u00censeamn\u0103 c\u0103 ai nimerit unde trebuie! La Design & PR \u00ee\u021bi po\u021bi dezvolta hard skillurile \u0219i po\u021bi s\u0103 aju\u021bi la toate proiectele Asocia\u021biei!\nMicah Iordache Director de departament\nAmelia Roibu Director de departament\nEduca\u021bional\nDepartamentul Educa\u021bional se ocup\u0103 direct de \u00eentreaga interac\u021biune at\u00e2t cu studen\u021bii facult\u0103\u021bii noastre, c\u00e2t \u0219i cu elevi care \u0219i-ar dori s\u0103 urmeze FMI. Noi coordon\u0103m voluntarii din \u00eentreaga Asocia\u021bie \u00een gestionarea proiectelor precum: R\u0103\u021bu\u0219ca, Admiterea, Caravana Educa\u021bional\u0103, Ziua Por\u021bilor Deschise. Cu ajutorul acestora reu\u0219im s\u0103 motiv\u0103m \u0219i s\u0103 oferim ajutor constant studen\u021bilor pentru a le crea o experien\u021b\u0103 de neuitat \u00eentr-una din cele mai semnificative perioade a vie\u021bii lor.\nMembrii departamentului dezvolt\u0103 abilit\u0103\u0163i de public speaking, project management, teamwork \u015fi leadership pe care le pot folosi \u00een proiectele Asocia\u0163iei \u0219i nu numai.\n\u00cen c\u00e2teva cuvinte, Edu este cu \u015fi pentru studen\u0163i!\nDac\u0103 \u015fi tu vrei s\u0103 \u00ee\u0163i aju\u0163i colegii \u015fi s\u0103 \u00eencerci s\u0103 faci anii petrecu\u0163i \u00een facultate mai buni, hai \u00een echipa Edu!\nHuman Resources\nNoi suntem, pe scurt, \u201einima Asocia\u021biei\u201d ! Ne ocup\u0103m de integrarea bobocilor ce ni se al\u0103tur\u0103 \u00een fiecare toamn\u0103 \u0219i prim\u0103var\u0103, astfel \u00eenc\u00e2t ace\u0219tia s\u0103 ajung\u0103 s\u0103 se simt\u0103 cu adev\u0103rat parte din familia noastr\u0103. De asemenea, asigur\u0103m dezvoltarea \u0219i motivarea constant\u0103 a voluntarilor no\u0219tri prin organizarea activit\u0103\u021bilor de socializare.\nPe l\u00e2ng\u0103 procesul de recrutare, proiecte precum Marea Ie\u0219eal\u0103, Tre' s\u0103 Caut, chiar \u0219i Petrecerile, sunt organizate de voluntarii acestui departament. A\u0219a c\u0103, dac\u0103 e\u0219ti o persoan\u0103 empatic\u0103, altruist\u0103, \u00ee\u021bi place s\u0103 aju\u021bi, s\u0103 comunici cu oamenii \u0219i s\u0103 organizezi activit\u0103\u021bi, departamentul Human Resources te a\u0219teapt\u0103 cu bra\u021bele deschise!\nM\u0103d\u0103lina Moraru Director de departament\nMarius Manea Director de departament\nManagement & Fundraising\nPentru ca un proiect s\u0103 decurg\u0103 cum ne dorim este nevoie de munc\u0103, dedicare \u0219i comunicare, \u00eens\u0103 pentru a crea ceva memorabil este nevoie de un element special, ceva s\u0103 uneasc\u0103 efortul comun \u0219i s\u0103 ne dea aripi viselor. Aici intervin sponsorii no\u0219trii care ne sus\u021bin \u00een \u00eencercarea de a-i ajuta pe studen\u021bi. Noi suntem reprezentan\u021bii externi fiind primii cu care iau leg\u0103tura firmele atunci c\u00e2nd ne ofer\u0103 sprijinul lor. De asemenea noi oferim o voce oamenilor dornici s\u0103 spun\u0103 ce le-a pl\u0103cut \u00een cadrul evenimentelor, dar \u0219i ce trebuie \u00eembun\u0103t\u0103\u021bit, astfel \u00eenc\u00e2t edi\u021biile urm\u0103toare s\u0103 fie din ce \u00een ce mai bune. \u00cen cadrul departamentului vei \u00eenv\u0103\u021ba ce \u00eenseamn\u0103 s\u0103 organizezi un proiect, cum s\u0103 discu\u021bi \u0219i s\u0103 negociezi cu firme mari din domeniul IT \u0219i nu numai, dar \u0219i ce \u00eenseamn\u0103 munca \u00een echipa, gestionarea resurselor \u0219i distrac\u021bia al\u0103turi de colegi. Dac\u0103 te intereseaz\u0103 leg\u0103tura dintre Asocia\u021bie \u0219i companiile partenere \u0219i \u00ee\u021bi dore\u0219ti s\u0103 consolidezi mai departe aceste rela\u021bii, dar \u0219i s\u0103 creezi unele noi, atunci Management & Fundraising te a\u0219teapt\u0103!",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# Departamente - ASMI\n\n### Design & PR\n\nDac\u0103 am putea descrie acest departament \u00een dou\u0103 cuvinte acelea sigur ar fi \"Imaginea Asocia\u021biei\". Imagineaz\u0103-\u021bi pentru c\u00e2teva secunde cum ar ar\u0103ta un proiect f\u0103r\u0103 afi\u0219e, post\u0103ri pe Facebook sau pe Instagram. Fie c\u0103 este vorba de Recrut\u0103ri sau Petreceri, f\u0103r\u0103 o promovare ca la carte, lumea nu ar fi atras\u0103 de evenimentele noastre iar informa\u021bia ar ajunge la mult mai pu\u021bini oameni. De aceea, avem nevoie de mult ajutor din partea acestui departament pentru a transmite informa\u021bia \u00eentr-un mod c\u00e2t mai pl\u0103cut \u0219i mai atr\u0103g\u0103tor.\n\nTe consideri creativ \u0219i mereu \u021bi-ai dorit s\u0103 \u00eenve\u021bi concepte de baz\u0103 \u00een editare grafic\u0103? Sau deja te pricepi la programe de editare foto/video? Ai talent la desen, pasiune pentru fotografie sau pur \u0219i simplu \u00ee\u021bi dore\u0219ti s\u0103 \u00eenve\u021bi tot ce \u021bi-am enumerat? \u00censeamn\u0103 c\u0103 ai nimerit unde trebuie! La Design & PR \u00ee\u021bi po\u021bi dezvolta hard skillurile \u0219i po\u021bi s\u0103 aju\u021bi la toate proiectele Asocia\u021biei!\n\n![](https://asmi.ro/images/cd/MicahIordache.webp) Micah Iordache Director de departament\n\n![gal-item](https://asmi.ro/images/design/1-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/2-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/3-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/4-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/5-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/6-DESIGN.jpg)\n\n![gal-item](https://asmi.ro/images/design/7-design.jpg)\n\n![gal-item](https://asmi.ro/images/design/8-DESIGN.jpg)\n\n![](https://asmi.ro/images/cd/AmeliaRoibu.webp) Amelia Roibu Director de departament\n\n### Educa\u021bional\n\nDepartamentul Educa\u021bional se ocup\u0103 direct de \u00eentreaga interac\u021biune at\u00e2t cu studen\u021bii facult\u0103\u021bii noastre, c\u00e2t \u0219i cu elevi care \u0219i-ar dori s\u0103 urmeze FMI. Noi coordon\u0103m voluntarii din \u00eentreaga Asocia\u021bie \u00een gestionarea proiectelor precum: R\u0103\u021bu\u0219ca, Admiterea, Caravana Educa\u021bional\u0103, Ziua Por\u021bilor Deschise. Cu ajutorul acestora reu\u0219im s\u0103 motiv\u0103m \u0219i s\u0103 oferim ajutor constant studen\u021bilor pentru a le crea o experien\u021b\u0103 de neuitat \u00eentr-una din cele mai semnificative perioade a vie\u021bii lor.\n\nMembrii departamentului dezvolt\u0103 abilit\u0103\u0163i de public speaking, project management, teamwork \u015fi leadership pe care le pot folosi \u00een proiectele Asocia\u0163iei \u0219i nu numai.\n\n\u00cen c\u00e2teva cuvinte, Edu este cu \u015fi pentru studen\u0163i!\n\nDac\u0103 \u015fi tu vrei s\u0103 \u00ee\u0163i aju\u0163i colegii \u015fi s\u0103 \u00eencerci s\u0103 faci anii petrecu\u0163i \u00een facultate mai buni, hai \u00een echipa Edu!\n\n![gal-item](https://asmi.ro/images/edu/1-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/2-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/3-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/4-EDU.jpg)\n\n![gal-item](https://asmi.ro/images/edu/5-EDU.jpg)\n\n### Human Resources\n\nNoi suntem, pe scurt, \u201einima Asocia\u021biei\u201d ! Ne ocup\u0103m de integrarea bobocilor ce ni se al\u0103tur\u0103 \u00een fiecare toamn\u0103 \u0219i prim\u0103var\u0103, astfel \u00eenc\u00e2t ace\u0219tia s\u0103 ajung\u0103 s\u0103 se simt\u0103 cu adev\u0103rat parte din familia noastr\u0103. De asemenea, asigur\u0103m dezvoltarea \u0219i motivarea constant\u0103 a voluntarilor no\u0219tri prin organizarea activit\u0103\u021bilor de socializare.\n\nPe l\u00e2ng\u0103 procesul de recrutare, proiecte precum Marea Ie\u0219eal\u0103, Tre' s\u0103 Caut, chiar \u0219i Petrecerile, sunt organizate de voluntarii acestui departament. A\u0219a c\u0103, dac\u0103 e\u0219ti o persoan\u0103 empatic\u0103, altruist\u0103, \u00ee\u021bi place s\u0103 aju\u021bi, s\u0103 comunici cu oamenii \u0219i s\u0103 organizezi activit\u0103\u021bi, departamentul Human Resources te a\u0219teapt\u0103 cu bra\u021bele deschise!\n\n![](https://asmi.ro/images/cd/Madalina.webp) M\u0103d\u0103lina Moraru Director de departament\n\n![gal-item](https://asmi.ro/images/hr/HR-1.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-2.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-3.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-4.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-5.jpg)\n\n![gal-item](https://asmi.ro/images/hr/HR-6.jpg)\n\n![](https://asmi.ro/images/cd/MariusManea.webp) Marius Manea Director de departament\n\n### Management & Fundraising\n\nPentru ca un proiect s\u0103 decurg\u0103 cum ne dorim este nevoie de munc\u0103, dedicare \u0219i comunicare, \u00eens\u0103 pentru a crea ceva memorabil este nevoie de un element special, ceva s\u0103 uneasc\u0103 efortul comun \u0219i s\u0103 ne dea aripi viselor. Aici intervin sponsorii no\u0219trii care ne sus\u021bin \u00een \u00eencercarea de a-i ajuta pe studen\u021bi. Noi suntem reprezentan\u021bii externi fiind primii cu care iau leg\u0103tura firmele atunci c\u00e2nd ne ofer\u0103 sprijinul lor. De asemenea noi oferim o voce oamenilor dornici s\u0103 spun\u0103 ce le-a pl\u0103cut \u00een cadrul evenimentelor, dar \u0219i ce trebuie \u00eembun\u0103t\u0103\u021bit, astfel \u00eenc\u00e2t edi\u021biile urm\u0103toare s\u0103 fie din ce \u00een ce mai bune. \u00cen cadrul departamentului vei \u00eenv\u0103\u021ba ce \u00eenseamn\u0103 s\u0103 organizezi un proiect, cum s\u0103 discu\u021bi \u0219i s\u0103 negociezi cu firme mari din domeniul IT \u0219i nu numai, dar \u0219i ce \u00eenseamn\u0103 munca \u00een echipa, gestionarea resurselor \u0219i distrac\u021bia al\u0103turi de colegi. Dac\u0103 te intereseaz\u0103 leg\u0103tura dintre Asocia\u021bie \u0219i companiile partenere \u0219i \u00ee\u021bi dore\u0219ti s\u0103 consolidezi mai departe aceste rela\u021bii, dar \u0219i s\u0103 creezi unele noi, atunci Management & Fundraising te a\u0219teapt\u0103!\n\n![gal-item](https://asmi.ro/images/mf/1-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/2-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/3-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/4-MF.jpg)\n\n![gal-item](https://asmi.ro/images/mf/5-MF.jpg)",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "Departamente - ASMI"
+    },
+    {
       "url": "https://hackathon.com/city/romania/bucharest",
       "crawl": {
         "loadedUrl": "https://www.hackathon.com/city/romania/bucharest",
-        "loadedTime": "2026-12-07T14:01:22.487Z",
+        "loadedTime": "2026-12-08T05:48:46.853Z",
         "referrerUrl": "https://hackathon.com/city/romania/bucharest",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342540,12 +342540,12 @@
           "content-type": "text/html; charset=utf-8",
           "cross-origin-opener-policy": "same-origin",
           "cross-origin-resource-policy": "same-origin",
-          "date": "Mon, 07 Dec 2026 14:01:21 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:45 GMT",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
           "origin-agent-cluster": "?1",
           "referrer-policy": "no-referrer",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=j8FbM3Zvq7%2BSF%2Bb0hY0nSzcnETzj%2B2m60qih%2Fxv0S3k%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1796652081\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=j8FbM3Zvq7%2BSF%2Bb0hY0nSzcnETzj%2B2m60qih%2Fxv0S3k%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1796652081\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=EXkklEB96pwSzsM6CzLYSGB4OcslWO552iwzTYDTtxw%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1796708925\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=EXkklEB96pwSzsM6CzLYSGB4OcslWO552iwzTYDTtxw%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1796708925\"",
           "server": "Heroku",
           "strict-transport-security": "max-age=63072000; preload",
           "vary": "Origin, Accept-Encoding",
@@ -342573,7 +342573,7 @@
       "url": "https://asmi.ro/Studenti",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Studenti",
-        "loadedTime": "2026-12-07T14:01:23.848Z",
+        "loadedTime": "2026-12-08T05:48:47.424Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342591,14 +342591,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640fdeb8a6d183-LAX",
+          "cf-ray": "a6697ba80862ead8-ORD",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:23 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:47 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=sV5VWOwmf6EWlC4Gi4UE%2FMjQTZPXHAAOC1qI8F9xai0JsNneSr4MsGLvpMDw46misOpddWMasUfj%2F8bZstg%2F1GQYgm0J6UwtC7X2aIFxWxw9%2FSYuQUbcJHsO\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2FOVHk1BaxBhJFu4RMLJaJlUp%2F6Ha4oTDRXVe24OkHEm0MSouh8HZju9fFWeLP7j9Vw3ML8%2B%2BVHqoiUq%2BJla0%2FfukoOVVt5oAMtjJVyJTM8KwRk9w1IuTz8bk\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=18,cfOrigin;dur=245",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=20,cfOrigin;dur=429",
           "vary": "accept-encoding"
         }
       },
@@ -342617,11 +342617,11 @@
       "url": "https://asmi.ro/Practica",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Practica",
-        "loadedTime": "2026-12-07T14:01:24.343Z",
+        "loadedTime": "2026-12-08T05:48:48.444Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
-        "contentLengthBytes": 159833,
+        "contentLengthBytes": 159827,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
@@ -342635,14 +342635,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640fe12af35565-LAX",
+          "cf-ray": "a6697bac4f24502d-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:24 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:48 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=VMYxyVmBqu0UwdHPnnj%2Fj%2Fpwvm2eUL1pGbaTvd99t2UKikeZLNGxdW1uV43HjHvVYgqDLGejyed8j3oegVPKODRvaC2aButBuO5xTwdj17RlH1PrN2q2rraD\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=J32kwmUSXfgw1dirHb0AMGbNP90ANymqfOCviMIKe0r4JaVxWdH0VrwwNWsI5uUtejhNVtOI7b0GuUWcPVCp3h8Wri%2BB9ckSwmpYof1mDXjHXnJpSSE8Jan4\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=19,cfOrigin;dur=825",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=24,cfOrigin;dur=835",
           "vary": "accept-encoding"
         }
       },
@@ -342661,7 +342661,7 @@
       "url": "https://asmi.ro/Elevi",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Elevi",
-        "loadedTime": "2026-12-07T14:01:25.094Z",
+        "loadedTime": "2026-12-08T05:48:48.567Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342679,14 +342679,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640fe83eefbe15-ATL",
+          "cf-ray": "a6697baf9fa74f3f-ORD",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:24 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:48 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=rbS%2FrmUH%2FIJCN6AapiW%2BLgs8u5BjdqNmFnJZ%2Bp64cyQQ9dcUzwKqhB4ed2ouukHrVxHRfc5hXa%2FY2VSXiEL50zFQN7GYooa9jcQv8grqJA%2B2JxSd7Gt0nQpv\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=WseuL0dKNOWY0PAuzXfJKqZ3i6pZtmxwRnYqr940p20V8UprVheoQK3o51V6dZkF%2B%2FnhU%2FqN%2FE98o%2B2%2BIx%2FLeTY6wiAHH%2B6AGy9Xo6FgyEUdGqqkOP6%2FHjAN\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=10,cfOrigin;dur=399",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=30,cfOrigin;dur=393",
           "vary": "accept-encoding"
         }
       },
@@ -342702,54 +342702,10 @@
       "title": "Elevi - ASMI"
     },
     {
-      "url": "https://asmi.ro/CalendarASMI",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/CalendarASMI",
-        "loadedTime": "2026-12-07T14:01:26.654Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 200,
-        "depth": 1,
-        "contentLengthBytes": 10343,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/CalendarASMI",
-        "title": "Calendar - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640ff21e51bcec-ATL",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:26 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=fTMemDbwFDY6tYI6nl26fB8S42dShK%2BcwNj9xuOqEqfi6BAVh8QwEI81zhaCvGf0FQpgEmR8Dfa5u1GpBML6LCj6j%2BYi6VVtSoPjLFoifYK2BDzHslO8vRjg\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=49,cfOrigin;dur=403",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Calendar - ASMI\nRaporteaz\u0103 un bug",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Calendar - ASMI\n\n[Raporteaz\u0103 un bug](https://asmi.ro/bugs)",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Calendar - ASMI"
-    },
-    {
       "url": "https://asmi.ro/Proiecte",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Proiecte",
-        "loadedTime": "2026-12-07T14:01:27.169Z",
+        "loadedTime": "2026-12-08T05:48:50.026Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342767,14 +342723,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640fefbdf92ec9-LAX",
+          "cf-ray": "a6697bb89ae4f566-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:26 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:49 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=FIID5%2B4ljAqxCSLqh%2BCIU2IkmmIwI5usq0dATSSwUdXZ5llAl5POOI3bfqRKQujEt66UMkJtN8qQLJwoHUmGGWs%2B%2Fg6iIB8bSJw%2Bkf6epouypgfcS%2BQ2p8Xi\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=twYmUGdsO5hGpqAxl%2BGl7ciZ75KsQIcDJoajOkjnuPV9vsJxDeOzug0sGyCYQyP7NflWO6OCOaZ0vAFprdbjYpUqKk%2BtrRG%2FgMCBXS9fw1iqbWbZ4XVgamwV\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=23,cfOrigin;dur=738",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=41,cfOrigin;dur=562",
           "vary": "accept-encoding"
         }
       },
@@ -342790,10 +342746,54 @@
       "title": "Proiecte - ASMI"
     },
     {
+      "url": "https://asmi.ro/CalendarASMI",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/CalendarASMI",
+        "loadedTime": "2026-12-08T05:48:50.168Z",
+        "referrerUrl": "https://asmi.ro/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentLengthBytes": 10343,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/CalendarASMI",
+        "title": "Calendar - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a6697bb8d82dcb46-LAX",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 05:48:50 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=LKLTJBZ3rJuDyt5imAc%2Fu%2B4QGkibhfYx88%2FtfjnGMmo5vS0Pc8Zi1tHhZ4JaI1awtCREnDYMRo8fCfS5VLyAZDFscuWpsZtKMEc%2BzAEDZtQfEbegrzdjjHRY\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=23,cfOrigin;dur=574",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Calendar - ASMI\nRaporteaz\u0103 un bug",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# Calendar - ASMI\n\n[Raporteaz\u0103 un bug](https://asmi.ro/bugs)",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "Calendar - ASMI"
+    },
+    {
       "url": "https://asmi.ro/Galerie",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Galerie",
-        "loadedTime": "2026-12-07T14:01:27.845Z",
+        "loadedTime": "2026-12-08T05:48:50.841Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342811,14 +342811,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640ff9ae3ee337-ATL",
+          "cf-ray": "a6697bbfffb472e4-ORD",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:27 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:50 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=bD5YLBpKuKRiHzZG8c%2FDUdZxImbGk3bdHHizIRnhI0dDdsg5XQNRZLPpqwlSwoMBpvifFi%2B6id0vaW52ueQGXfDi3nfaFa2%2BzGk9flsQShEF6m2FN29ma5On\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=CdaSm7UrAqqhlKKsuVJnvWx9W%2FkUy0kYB9%2FkENma69Qfuw%2FMzYRccJfRuzM8%2BuX75NXsAMLPKudt856WUA7cYUA3FKIZWTQNaH9a0DKOG%2BqBrFvXeK0i6Vf%2B\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=34,cfOrigin;dur=386",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=146",
           "vary": "accept-encoding"
         }
       },
@@ -342837,7 +342837,7 @@
       "url": "https://asmi.ro/ButonulRosu",
       "crawl": {
         "loadedUrl": "https://asmi.ro/ButonulRosu",
-        "loadedTime": "2026-12-07T14:01:27.935Z",
+        "loadedTime": "2026-12-08T05:48:51.154Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342855,14 +342855,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6640ffb9ef043c0-LAX",
+          "cf-ray": "a6697bc13aa8b2f1-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:27 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:50 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=EYd78Nf%2F3ZmZu0Z9epxQq5%2FlCjazBtPcUbhsoY37ZrmA4%2F8fDOiPzNAbsGKlh%2BnRwkvtOpVslRBOwkjOlr6WeHqmOVH1q1HksTNxMurv%2FWLRIbVrqgTCrJwA\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=sbExPsgIR1p2RTtslJ6VFs9MAlBajSjt9XAXoRP6%2BpMwZuKoY%2FS4fTKAf4F%2F7rR5tdfLvd8X6JF%2BIfxtGCeJ6KWub57VUmYc41Ey9nLDnupHO2hwgapr5KlY\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=5,cfOrigin;dur=210",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=18,cfOrigin;dur=199",
           "vary": "accept-encoding"
         }
       },
@@ -342878,14 +342878,58 @@
       "title": "ButonulRosu - ASMI"
     },
     {
-      "url": "https://asmi.ro/bugs",
+      "url": "https://asmi.ro/scss",
       "crawl": {
-        "loadedUrl": "https://docs.google.com/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/viewform",
-        "loadedTime": "2026-12-07T14:01:29.282Z",
+        "loadedUrl": "https://asmi.ro/scss",
+        "loadedTime": "2026-12-08T05:48:52.323Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
-        "contentLengthBytes": 101339,
+        "contentLengthBytes": 44913,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/scss",
+        "title": "SCSS - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a6697bc698e8a158-LAX",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 05:48:52 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=am%2BaFwy%2F91WSnXn6PAQQuY3OrDhWDtcnhYh3gZsuLN5lw1xfusnD8AwbhF6FgTILhRi8ACrquAbtvifIcNcQk9N2zJNraKN9VUOlVloxT2TCBC9espR0tRaB\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=25,cfOrigin;dur=573",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "SCSS - ASMI\nSesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice. \n\u00censcrie-te acum \nInformatic\u0103 \nCryptographic Inventory of Cloud Infrastructure\nInformatic\u0103 sau CTI \nExplicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\nInformatic\u0103 sau CTI \nActive Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\nInformatic\u0103 sau CTI \nAsistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\nMatematic\u0103 sau Informatic\u0103 \nAmplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\nInformatic\u0103 sau CTI \nDetectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\nMatematic\u0103 sau Informatic\u0103 \nGenerarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\nInformatic\u0103 \nPost-Quantum Migration of Cloud Infrastructure\nMatematic\u0103, Informatic\u0103 sau CTI \nGenerarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\nMatematic\u0103 sau Informatic\u0103 \nInferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master \nReinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\nInformatic\u0103 Doar Master \nChoosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\nInformatic\u0103 Doar Master \nModelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute. \nProfesor coordonator: Lect. Dr. Mihai Bucataru \nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice. \nAutor: Daria Mihaela Brosco\u021beanu \nProfesor coordonator: Prof. Dr. Radu Tudor Ionescu \nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA. \nAutor: Matei Alexandru Busoiu \nProfesor coordonator: Lect. Dr. Alexandru Amarioarei \nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq. \nAutor: Radu-Mihai Costache \nProfesor coordonator: Conf. Dr. Denisa Diaconescu \n24.11.2026 - 28.04.2027 \u00censcrieri \n27.02.2027 Workshop de preg\u0103tire \nTBA Prezentarea lucr\u0103rilor \nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti? \nUn concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bi! Alege o tem\u0103 propus\u0103 de firma partener\u0103 sau o tem\u0103 aleas\u0103 de tine, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu format din profesori \u0219i reprezentan\u021bi ai companiilor.\n\u00cen ce const\u0103 o lucrare pentru SCSS? \nOrice lucrare cu preocup\u0103ri \u0219tiin\u021bifice este binevenit\u0103! Nu trebuie s\u0103 prezenta\u021bi rezultate noi sau s\u0103 scrie\u021bi articole complexe pentru a realiza un proiect bun.\nCine poate pariticpa? \nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, sau alte facult\u0103\u021bi cu domenii similare matematicii sau informaticii, indiferent de ciclu de studii sau forma de \u00eenv\u0103\u021b\u0103m\u00e2nt: Licen\u021b\u0103, Masterat sau Doctorat, cu frecven\u021b\u0103 (IF), cu frecven\u021b\u0103 redus\u0103 (IFR) sau la distan\u021b\u0103 (ID).\nC\u00e2nd sunt \u00eenscrierile? \n\u00censcrierile vor fi \u00een perioada 24 noiembrie 2026 - 28 aprilie 2027.\nCum m\u0103 \u00eenscriu? \nPrin intermediul formularului pus mai sus, pe site.\nPot participa \u00een echip\u0103? \nDa, studen\u021bii pot participa \u00een echipe de maximum 3 persoane, dintre care trebuie desemnat un lider ce va p\u0103stra contactul cu organizatorii.\nDac\u0103 particip \u00een echip\u0103 \u0219i nu sunt lider de echip\u0103, trebuie s\u0103 m\u0103 \u00eenscriu separat sau toat\u0103 echipa este \u00eenscris\u0103 de lider? \nFiecare membru al echipei se va \u00eenscrie separat, \u00eens\u0103 liderul echipei va men\u021biona \u00een formularul s\u0103u acest lucru, pentru a-l putea contacta.\nCe teme pot alege? \nTemele propuse de firmele partenere care se \u00eempart \u00een dou\u0103 sec\u021biuni: Licen\u021b\u0103 \u0219i Master & Doctorat. \u00cen cadrul acestei categorii, trebuie s\u0103 alege\u021bi unul din subiectele de cercetare propuse de PPC pentru edi\u021bia 2027. Astel, dac\u0103 dori\u021bi s\u0103 participa\u021bi la una dintre aceste sec\u021biuni, nu pute\u021bi veni cu propria tema \u0219i nu pute\u021bi folosi o tem\u0103 propus\u0103 \u00een edi\u021biile din anii anteriori. SAU Po\u021bi participa la sec\u021biunea Teme la liber\u0103 alegere, unde \u00ee\u021bi po\u021bi alege tu subiectul de cercetare! \u00cen cadrul acestei categorii, nu po\u021bi participa cu o tem\u0103 propus\u0103 de firm\u0103 at\u00e2t pentru edi\u021bia de anul acesta, c\u00e2t nici cu una propus\u0103 pentru edi\u021biile anterioare.\nDac\u0103 particip la sec\u021biunea cu teme propuse de firm\u0103, voi avea un mentor? \nDa, fiec\u0103rei teme \u00eei este asociat\u0103 un mentor. Datele de contact ale mentorilor vor fi trimise individual, \u00een privat, fiec\u0103rui concurent.\nDac\u0103 vreau s\u0103-mi prezint lucrarea de licen\u021b\u0103/diserta\u021bie, \u00eens\u0103 nu o am terminat\u0103 p\u00e2n\u0103 la data concursului, o mai pot prezenta? \nDa, po\u021bi. Nu este necesar s\u0103 o ai terminat\u0103 conteaz\u0103 s\u0103 fie prezentabil\u0103.\nPot s\u0103 particip \u0219i dac\u0103 nu am un profesor coordonator? \nDa, po\u021bi. Redactarea lucr\u0103rii pentru SCSS sub \u00eendrumarea unui profesor nu este necesar\u0103, \u00eens\u0103 noi v\u0103 recomand\u0103m s\u0103 ave\u021bi un coordonator pentru a v\u0103 ajuta cu sfaturi \u0219i sugestii legate de formalizarea proiectului \u0219i alte detalii particulare.\nDac\u0103 sunt la Informatic\u0103 sau CTI, pot s\u0103 fac o lucrare de matematic\u0103? \nDa, nu sunte\u021bi restric\u021biona\u021bi de specializare. Acestea reprezint\u0103 ariile pe care se extind cuno\u0219tin\u021bele necesare pentru realizarea unei lucr\u0103ri pe tema respectiv\u0103. De exemplu, o tem\u0103 de matematic\u0103 necesit\u0103 o cunoa\u0219tere aprofundat\u0103 a conceptelor care sunt, \u00een general, predate la cursurile specifice programelor de studiu dedicate Matematicii.\nCum voi comunica cu organizatorii? \nComunicarea va avea loc prin intermediul unei comunit\u0103\u021bi de Whatsapp \u00een care participan\u021bii vor fi introdu\u0219i periodic, odat\u0103 cu \u00eenscrierea lor \u00een proiect.Ulterior ve\u021bi fi contacta\u021bi de c\u0103tre noi \u00een privin\u021ba mentorilor.\nTotu\u0219i, dac\u0103 \u00eenc\u0103 nu particip, cum pot comunica cu organizatorii? \nOrice student interesat s\u0103 participe, ne poate contacta pentru orice \u00eentrebare prin adresa [email protected].\n\u00cen ce const\u0103 workshop-ul? \nPe 27 februarie: un profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u0219i a c\u00e2\u0219tigat un premiu \u00een edi\u021biile anterioare te vor ajuta cu sfaturi \u0219i bune practici legate de cum s\u0103 faci o lucrare de cercetare reu\u0219it\u0103!\nPot fi admis la un program de Master dac\u0103 am ob\u021binut un premiu? \nDa. Locurile I, II sau III ob\u021binute \u00een cadrul oric\u0103rei sec\u021biuni, \u00eens\u0103 doar dac\u0103 participi individual, \u00ee\u021bi ofer\u0103 \u0219ansa s\u0103 fii admis la un program de Master al Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103. Astfel, c\u00e2\u0219tig\u0103torul Premiului I va fi admis f\u0103r\u0103 sus\u021binerea examenului, cu media 10 (MA = 10). Cei care ob\u021bin Premiile II \u0219i III vor avea proba oral\u0103 echivalat\u0103 cu nota 10 (60% din media de admitere), iar cei care primesc men\u021biune vor beneficia de 0,5 puncte suplimentare la proba de dosar.",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# SCSS - ASMI\n\n![Logo SCSS](https://asmi.ro/images/scss/scss_logo.png)\n\n## Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\n\n![Simboluri matematice](https://asmi.ro/images/scss/math_symbols.svg)\n\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice.\n\n[\u00censcrie-te acum](https://forms.gle/Yohc48sHxz65TKht6)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Cryptographic Inventory of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Explicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Active Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Asistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Amplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Detectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Generarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Post-Quantum Migration of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI\n\n### Generarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Inferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master\n\n### Reinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Choosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Modelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\n\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute.\n\nProfesor coordonator: **Lect. Dr. Mihai Bucataru**\n\nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice.\n\nAutor: **Daria Mihaela Brosco\u021beanu**\n\nProfesor coordonator: **Prof. Dr. Radu Tudor Ionescu**\n\nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA.\n\nAutor: **Matei Alexandru Busoiu**\n\nProfesor coordonator: **Lect. Dr. Alexandru Amarioarei**\n\nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq.\n\nAutor: **Radu-Mihai Costache**\n\nProfesor coordonator: **Conf. Dr. Denisa Diaconescu**\n\n24.11.2026 - 28.04.2027 \u00censcrieri\n\n27.02.2027 Workshop de preg\u0103tire\n\nTBA Prezentarea lucr\u0103rilor\n\nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti?\n\nUn concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bi! Alege o tem\u0103 propus\u0103 de firma partener\u0103 sau o tem\u0103 aleas\u0103 de tine, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu format din profesori \u0219i reprezentan\u021bi ai companiilor.\n\n\u00cen ce const\u0103 o lucrare pentru SCSS?\n\nOrice lucrare cu preocup\u0103ri \u0219tiin\u021bifice este binevenit\u0103! Nu trebuie s\u0103 prezenta\u021bi rezultate noi sau s\u0103 scrie\u021bi articole complexe pentru a realiza un proiect bun.\n\nCine poate pariticpa?\n\nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, sau alte facult\u0103\u021bi cu domenii similare matematicii sau informaticii, indiferent de ciclu de studii sau forma de \u00eenv\u0103\u021b\u0103m\u00e2nt: Licen\u021b\u0103, Masterat sau Doctorat, cu frecven\u021b\u0103 (IF), cu frecven\u021b\u0103 redus\u0103 (IFR) sau la distan\u021b\u0103 (ID).\n\nC\u00e2nd sunt \u00eenscrierile?\n\n\u00censcrierile vor fi \u00een perioada 24 noiembrie 2026 - 28 aprilie 2027.\n\nCum m\u0103 \u00eenscriu?\n\nPrin intermediul formularului pus mai sus, pe site.\n\nPot participa \u00een echip\u0103?\n\nDa, studen\u021bii pot participa \u00een echipe de maximum 3 persoane, dintre care trebuie desemnat un lider ce va p\u0103stra contactul cu organizatorii.\n\nDac\u0103 particip \u00een echip\u0103 \u0219i nu sunt lider de echip\u0103, trebuie s\u0103 m\u0103 \u00eenscriu separat sau toat\u0103 echipa este \u00eenscris\u0103 de lider?\n\nFiecare membru al echipei se va \u00eenscrie separat, \u00eens\u0103 liderul echipei va men\u021biona \u00een formularul s\u0103u acest lucru, pentru a-l putea contacta.\n\nCe teme pot alege?\n\nTemele propuse de firmele partenere care se \u00eempart \u00een dou\u0103 sec\u021biuni: Licen\u021b\u0103 \u0219i Master & Doctorat. \u00cen cadrul acestei categorii, trebuie s\u0103 alege\u021bi unul din subiectele de cercetare propuse de PPC pentru edi\u021bia 2027. Astel, dac\u0103 dori\u021bi s\u0103 participa\u021bi la una dintre aceste sec\u021biuni, nu pute\u021bi veni cu propria tema \u0219i nu pute\u021bi folosi o tem\u0103 propus\u0103 \u00een edi\u021biile din anii anteriori. SAU Po\u021bi participa la sec\u021biunea Teme la liber\u0103 alegere, unde \u00ee\u021bi po\u021bi alege tu subiectul de cercetare! \u00cen cadrul acestei categorii, nu po\u021bi participa cu o tem\u0103 propus\u0103 de firm\u0103 at\u00e2t pentru edi\u021bia de anul acesta, c\u00e2t nici cu una propus\u0103 pentru edi\u021biile anterioare.\n\nDac\u0103 particip la sec\u021biunea cu teme propuse de firm\u0103, voi avea un mentor?\n\nDa, fiec\u0103rei teme \u00eei este asociat\u0103 un mentor. Datele de contact ale mentorilor vor fi trimise individual, \u00een privat, fiec\u0103rui concurent.\n\nDac\u0103 vreau s\u0103-mi prezint lucrarea de licen\u021b\u0103/diserta\u021bie, \u00eens\u0103 nu o am terminat\u0103 p\u00e2n\u0103 la data concursului, o mai pot prezenta?\n\nDa, po\u021bi. Nu este necesar s\u0103 o ai terminat\u0103 conteaz\u0103 s\u0103 fie prezentabil\u0103.\n\nPot s\u0103 particip \u0219i dac\u0103 nu am un profesor coordonator?\n\nDa, po\u021bi. Redactarea lucr\u0103rii pentru SCSS sub \u00eendrumarea unui profesor nu este necesar\u0103, \u00eens\u0103 noi v\u0103 recomand\u0103m s\u0103 ave\u021bi un coordonator pentru a v\u0103 ajuta cu sfaturi \u0219i sugestii legate de formalizarea proiectului \u0219i alte detalii particulare.\n\nDac\u0103 sunt la Informatic\u0103 sau CTI, pot s\u0103 fac o lucrare de matematic\u0103?\n\nDa, nu sunte\u021bi restric\u021biona\u021bi de specializare. Acestea reprezint\u0103 ariile pe care se extind cuno\u0219tin\u021bele necesare pentru realizarea unei lucr\u0103ri pe tema respectiv\u0103. De exemplu, o tem\u0103 de matematic\u0103 necesit\u0103 o cunoa\u0219tere aprofundat\u0103 a conceptelor care sunt, \u00een general, predate la cursurile specifice programelor de studiu dedicate Matematicii.\n\nCum voi comunica cu organizatorii?\n\nComunicarea va avea loc prin intermediul unei comunit\u0103\u021bi de Whatsapp \u00een care participan\u021bii vor fi introdu\u0219i periodic, odat\u0103 cu \u00eenscrierea lor \u00een proiect.Ulterior ve\u021bi fi contacta\u021bi de c\u0103tre noi \u00een privin\u021ba mentorilor.\n\nTotu\u0219i, dac\u0103 \u00eenc\u0103 nu particip, cum pot comunica cu organizatorii?\n\nOrice student interesat s\u0103 participe, ne poate contacta pentru orice \u00eentrebare prin adresa [\\[email\u00a0protected\\]](https://asmi.ro/cdn-cgi/l/email-protection).\n\n\u00cen ce const\u0103 workshop-ul?\n\nPe 27 februarie: un profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u0219i a c\u00e2\u0219tigat un premiu \u00een edi\u021biile anterioare te vor ajuta cu sfaturi \u0219i bune practici legate de cum s\u0103 faci o lucrare de cercetare reu\u0219it\u0103!\n\nPot fi admis la un program de Master dac\u0103 am ob\u021binut un premiu?\n\nDa. Locurile I, II sau III ob\u021binute \u00een cadrul oric\u0103rei sec\u021biuni, \u00eens\u0103 doar dac\u0103 participi **individual**, \u00ee\u021bi ofer\u0103 \u0219ansa s\u0103 fii admis la un program de Master al Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103. Astfel, c\u00e2\u0219tig\u0103torul Premiului I va fi admis f\u0103r\u0103 sus\u021binerea examenului, cu media 10 (MA = 10). Cei care ob\u021bin Premiile II \u0219i III vor avea proba oral\u0103 echivalat\u0103 cu nota 10 (60% din media de admitere), iar cei care primesc men\u021biune vor beneficia de 0,5 puncte suplimentare la proba de dosar.",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "SCSS - ASMI"
+    },
+    {
+      "url": "https://asmi.ro/bugs",
+      "crawl": {
+        "loadedUrl": "https://docs.google.com/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/viewform",
+        "loadedTime": "2026-12-08T05:48:53.260Z",
+        "referrerUrl": "https://asmi.ro/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentLengthBytes": 101348,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
@@ -342938,24 +342982,24 @@
           "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
           "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
           "content-encoding": "gzip",
-          "content-security-policy": "require-trusted-types-for 'script';report-uri https://csp.withgoogle.com/csp/docs-tt, base-uri 'self';object-src 'none';report-uri https://csp.withgoogle.com/csp/forms/prod;script-src 'nonce--XI6C_RJKtl1WPNNWyGndw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
+          "content-security-policy": "require-trusted-types-for 'script';report-uri https://csp.withgoogle.com/csp/docs-tt, base-uri 'self';object-src 'none';report-uri https://csp.withgoogle.com/csp/forms/prod;script-src 'nonce-zTOBf_cMsOex_wtK9MnGyA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
           "content-security-policy-report-only": "report-uri https://csp.withgoogle.com/csp/forms/prod;frame-ancestors 'none'",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:29 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:52 GMT",
           "document-policy": "include-js-call-stacks-in-crash-reports",
           "expires": "Mon, 01 Jan 1990 00:00:00 GMT",
           "p3p": "CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"",
           "pragma": "no-cache",
           "referrer-policy": "strict-origin-when-cross-origin",
-          "reporting-endpoints": "default=\"/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/web-reports?bl=apps-forms.freebird_20261201.08_p3&app=27&clss=1&os=9&context=eJwV1WdU1IcSBfC_y-5cBFEpFqS4LKCAjSIsZVEJ1R4xcamCVEFUUGPDFlvsQY1GE58VjQU9ajDG92KMib0HjUZNohgUJTQFpCjwbj78zsycO-fMxzErcmpQjMouU6Ny1Nyo7OtqVBytjMrF7kZlvqtR6TfAqGwaaFSmDzYqDyYZlXLqmGZUbOn3JUblJfmvNypR1LbNqHTeblQy7hiV2VRRb1RaaHaDUVlJv8bHKKX01v0fVRsd_eW16hTVlL5RNdLzEXWqKtrv1aA6SiZLG1Tm9HpKo6qZnqU3qSpo8Zom1WfUdrVZJdeaVbF3mlWTaK1Vi2ozOe5pUfUhTVybyoLMlHaVFZXZt6sqKWZeuyqZEgo7mKSRx0WViTfZf2Zi4kIbnpuYbKVHXxrUz6i9yKDGUYN6m3-wejfN_DJYnU8TsoapJ5KnQ4jan1ZFhagLaP2IEPUW6rfgA7UPrR8Sqt5Ch3JD1Sdo7OxQtZE8joeqvenVqVD1ayrKClcX08W8cPVNunM2XP07vXwRrq4lT98ItT85zY1Qe5G-KVI9lJqyo9TKlCi1ufVwtTUV9hyuNmCEOozGjt-lMdKs07s0C8jmzS6NCyXW79ak05mafZrzlF1WqJlBC8cc0KygH6u-0dyiM70Pas6TX9FBjarisMaMwkce0YymhtFHNK2U87BIM4tGpB7TRNO52RWay7RkaKVmFU37b6VmNp37uVJzmV7FVGle07mvqjSXKbbFXCaS_mAnGUqrulhIAZ361kLOUu4pC5lL909byF_U95WFDCLT7p2lJ53f2UWuUnuYlSDcSnodsxIdjS22EiNt-tFK9tIJJ2s5Q0F6a6ml8SnWEk8Rf9rIGHo4upuUUsy8bpJMU_Z2l5m09o_uspkKpYcUUYVDD3lDW3N6yE7a295DDlM3p57iQKNjekoifXSspySQ-kpP6UT--2xlGNWs6SWNFFZgJ6Po3nB7eUh7LtjLISq47yDbCEWOUvPIUerp4B-OcpT-ju8t0Rm9xUjqxb2lIzWYaKWFvoZW9tGDLK1c-l4rt6hun5O8o5WlTrKBPuqvkwSKGaSTZAqN1EkUJa3USSbFr9ZJKr2-qZO3NOuWTubRHfqN1Ld1YnJHJ6aUQ3kU3KaTcLIMdhZbuj_PWR7T4vnOspwW5jvLUopb4CxJVHLYRZ7RzOsusox2f-4qx6n4D1f5gSa79JFc6qV2Ex091LhJKf0kbnKFpLObdKZQSzeJoimUS3P2usliSnvgJjnUp9xNBpK2LFA86YYSJO-1QRJaFCQjKe9EkMwmj5NBMogW0lJa_W2QbKC7YwzymJ4uMsgLitoaLB9S5OohMpaiLwwVIyVdGCaZZPlriNjS2YoQuUh3hoXKU7KZGSr2dGpuqJylYctCJYqCu4dJOA2sCRM_-mRAuNy3ipDTSyLkHK0qjJACMuRGSgitnhUpG8mvKFKGkLY0UtzIbmCUONOcp1GymHwKnok_raj-W9ZTv-gy8aGI5jIZQ4FXnssIOrL5hZygedUvZBGNHFku46nsdLm8Irdb5eJJRWkvpZiC819Kc-FL6bD_pTw6-1Ke0NOYV_Kc5sS9kgX0rLlCKuiw5T9ykhZ6_SPLqHryP_Lp6UpZTX4ZVTKExjlUywT6j6Fa9tPUCdUygwqya8SyuEZsqUlbK4pTrbSn1woyamX8iddSZngjlaQ_9kYM9G5cnZhE10nr8XrRnKiXgIENMpQiaTR9TPGUR3NoMa0g7SbO1Q2ykFbQWtpD39Cmlgb5kjwevpVB9IWhUbbTF5caZQdZXmkUWxp_tVHiacKTRplIWS8aJY_2v2yUoxT6rklG0mGlWU7SYItmMVBpXrO8IrcZ78WTTp98L-fINqVVnCh_R6ssId03reJBZqdaxYpulrRKCe21a5PDFNnUJmMp6Gi7hJJVmIJelLVcwTTaU6_gEA1qVqCnU3s74CyltHbA6kAVNpDbfBN40oEdahyjnnUCLc2yNsV8uhJlipuUmd0RU6mipSNqKK-jGebR1gAz7KQF-Wb4lPLXm2EZpZWbYQo9dDWHxRhzWNOqL8yxgUqum-MB9fHphP709G4nvKShZZ3wc2snXKM-7cxoMAVSSZQFHpBl386wpXr3znhP28o7Yzfpx3dBMO263wWFVFPdBY3UrO2Kdgq42RV5GkvMo_pBltjoZYltND_aEksoNMUSUVR1jTlpHKxgQQHbrDGEqotsUE9VWd3QSk3ePaD49MCkYz2RQelhtphKHnNt4U1Rtbb4kNzSe2EA3X_WC39R2tteyKaoHDuMpmtr7HGbmm0cENHDAXfsHfA_Zwf8RG0ZDjDJdMBGT0dspSZqpaRSR6SR6e3esKClj3tjDY1TaxFDc3RaLCT76Vq4UM1TLRppdZUWGyjD1AnTaKm1E1bRbCcnvOrvhBpa3uKEdbTTXIcDdGigDsfJLlQHJ7Lb7AxnetzmjFLa3dUFB6kg0wVb6OxdF_xMxSpX_EBVJa5ooKyCPsijazf7oIS-yuuLXfTZzb74nA7e7YvjlOLphslUmeeO17R1uTu-pvJ17qikhxvd8Rd9UeiOHbTsB3espcQH7kihj-rdEUsWLe6worWxHiigv_M8MOqAB8bR92UeOEub3nvgK_rUrx8qQvqhhq5N7Yfb9EthP1ylZK_-2Ow3ANupMWIADrgMxHfU6D0I7-ltmifeUa9nntCR3TtPONNdby88pulbvTCbGs96oZ3SXnlhCh2p88IvjV64Qo99vPGUagd7o4kMem-E0sRSb6RTc4U32mi4vw_GUSKl0flPfLB9kQ92kk-LD_zJcH0wwqjp3WAo7wdDp_jCnT628EU8de7iCxvSO_piwGBfeFN0ji_iqGKzL2pp1BFfJNCIK74YS6GPfBFFceZ-SKEnPfzwgv7r7Ifz9HuIH_6k43l-cNjvB2equOiHGgrpoEcEzTXTYyG5eegxiGZF65FPN1P1-I0uFOtxley-10NLdXV6NFOHej1Au9r0KCRnV3909fJHNzIL8oclTQv3xyzKnuiPXPrmoD9Mn_sj7LU_dtX5o1wJQBVpJQCuVBQcgGLalBWA_eSzOACBlFcdgO5WgbCjSt9A1NH9uEC8oN0JgThA4woDYaS8kkCcHB6E7ykyOwij6MKhIFwnvWKAdzcDAumCkwFXaZiLAaluBrTPNEA9y4DlSw1YR9p7BriSzZ8G2FL8C-7RNbtglNDk4GAoHwdDQ0OrjQgjQ70RH9An-TG4cSQG96j9ZAysv41B4I0YLP41Bp9Rp_oYbNLFYoA-Ft50lDrNiYUl5eyPRR7ZX42FjlqqY6GuiUV1UyzqyKjEIYF-so5D7odxWEL9kuLgSQWL4rCVrlyMw01a-DAOy-hWdRzuk7lNPCz_dSYePWhBczyS7BLQ_3YCfOhkz0Q0USvF90_EJLKNT4QTrZiaiLV0KS8RN6jr7onoTl2fsNIYbRLG06V1SbhB-W7JWEKVwcl4Q9abkmFHRTuScYISS5KRQi5_JsODvq5Oxh46TMfpuzfJ-IEu-U3CDZqzJQULaSWtoy30NYUMTUUEmY9J5S9Lhf7DVAylmnGpaCTf6FQE0wpa_2__PBUf0LvaVCivU3G8ORXf0fZJadhDj9em4SnZ7E2DHS24nYaltP9eGg7Tsco0FNPoujSMp2mj0zGTjOnpSKAfF6Wj9GI6yulyaTpuUHGXDPxEp_IycI56b85A6uMMTKcvGzOwi0z2ZvJmJrqT5kAmOtG9S5l4SOvvZcKom4wEcsyfDGcatXcyoiny3GSMpifqLDyn8X2yEEsu67PgQb9tzsJjctyeBVdasjMLK6lsTTYqKXNTNnLo-vls_EpdsqfAhj5pnYKP7XMQR_u25-AQ_Rw4FZdpbdw0FNBHG3IRR1bmpmeaHv0uXbdtfB_ay3RCVvqciOkzpup0k3JzZw7IYDtzYMaM9PSUrBlpSd6e3n5e3p5eAz39k3J9_g85wtOZ&build-label=apps-forms.freebird_20261201.08_p3&imp-sid=CI7-usy6wZgDFSP4cAIdDr4VlA&is-cached-offline=false&wcrumsspbp=true\"",
+          "reporting-endpoints": "default=\"/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/web-reports?bl=apps-forms.freebird_20261201.08_p3&app=27&clss=1&os=9&context=eJwN1Xd4zQcfBfCfm3u_hwwkMbLd3CRkGBmSe5PcIM1E7bY3Q4gsSazEJkJqq9KUUsprhhrhQaO0L8Vbe9UqRYuoGbIkkUGS9_zxeZ7vec75_2u-zbVOMSlb25qUAxYmZWdHk-JiY1LOdTEpcz1Mik8vk7Kmt0mZ0tek3BtnUl5SuzSTYk9_FZiUV2RYZVJiqWWDSWm_0aRk3DApM6ms1qQ00cw6k7KUJg2MU_LpZmKcUkrvvd6oWujA79Wqo1RZ-k5VT88H1ajKaZdfneoAmS2sU1lQ9YR6VSM9TW9QldGCrxpUy2hmeqNqPrVcalTJ5UZV_I1G1ThaadOkWksu25tU3UmT0KKyInOlVWVDz5xaVW8pbk6rKplGF7UxSyPvcyozf3JaZmbmTqufm5mtpwffG9VPqbXYqMYBo3qDIUy9jaZ9H6bOoy-yBqjHkK9zuNpAy2PD1YW0alC4eh35zPtEHUCr-kWo19HenAj1YRo2M0JtIu9DEWp_en00Ql1NxVlR6hI6lxulvkY3Tkap_6JXL6LUVeQbGK02kOvsaLUf6Rti1P1JNSFWbU4WtgPVtlRkN1BtxCB1JA0btVVjounHtmrmUad3WzXulFS7TZNOv1Tu1Jyh7GdFmqmUP3S3Zgn9Vv6j5jr90m2P5gwFFe_RqMr2acwpavB-zRCqG7Jf00wT7xdrptOg1IOakXRqZpnmAhX0f6tZTpN_fauZSaf-91ZzgV7HlWuq6dQP5ZoLNKrJQuJIv8dS-tPyDlZSSEd_spKTlHPUSmbT3WNW8oh6vLaSPtS2S3uxozNbOsglao20EUTZiMNBG9HRsBIbMdGa32xkBx12tZVfKFRvK1U0KsVWEin6n04ylO4P6SylFDensyTThB1dZBqt_LuLrKUy567yjtZP7CpbaEdrV9lHnV3txJmGxNlJEn120E5Gk_qinViSYae9DKDKrxykniILHeVTujPQSe7T9rNOspeW3nWW1YRiF6l84CK1tOdvFzlA_yZ2E_WCbtKO6sy00kSboJWddC9LK-ePa-U61ex0lQ-0tNRVVtNnPXUymuL66CSZImJ0Ektjl-pkPCWu0EkqVV_TyXuafl0nc-gG_UnqP3RidkMnbWki5VJYi06iyDrMTezp7hw3eUgL5rrJYsrPc5OFlDDPTcbSrX3u8pSmXXGXRbTtGw85RCV_e8gJynTvLjnkoPYUHd3XeEopnRZPuUjS3lPaU4S1p8TSBMqhWTs8ZQGl3fOUidT9paf0Ju2zEPGlq0qofNSGSkRxqAym3MOhMpO8j4RKH8qnhbTip1BZTbeHGuUhPZlvlBcUuz5MhlPMin4yjEae7S8mGnt2gIwn65vhYk8ny8LlHN0YECFPqNO0CHGio7Mj5CQNWBQhsRTWJVKiqHdlpATRjF5RctcmWo4VRMspWl4ULYVkzImRcFoxPUa-paDiGOlH2tIY8STH3rHiRgGFT8VASyr-lVXkM_KZBFDIxecyiPavfSGHaU7FC5lPgwe_lFH07NhLeU2e11-KLxWnvZISCst7JY1Fr6TNrlfy4OQreUxP4l7Lc3raWCZltM_6jRyhfL83sogqMt_Il8feygoKyiiXfjTYuUKG03-MFbKLJn1RIVOpMLtSrEsqxZ4atFWiuFZJa3qVIKNKRh2ulmfGd_KW9AffiZE-jKgRs5E10nyoVjSHayW4d530pxgaQp9TIuXSLFpAS0i7hrmiTvJpCa2k7fQjrWmqk-_J-_576UPfGetlI313vl42k_XFerGnUZfqJZF8L9eLgZIf10smTXtRL3m061W9HKCIDw0ymPYpjXKE-lo1ipFKcxvlNXlO_Si-dOzIRzlF9inN4kp5m5ulgHQ_Nos3mR9tFhu6dqtZbtEOxxbZRzENLTKMQg-0SgTZRCpwoKzFCibT9loFe6lPowI9Hd3RBicppbkNVoSosJo855rBl3ZvVuMg2dUItHQxti2u0fjsdphEZU3tUEm57cwxh9YHm2MLzcszx5eUt8ociyjtpTkm0H0PC1gNtYAtLf_OAqvp1hUL3KPuAZboSU9uW-IV9X9miePNljhN3VvZUV8KoVuxVrhH1j3aw55qvdrjI2142R7baOvdDiiiyooOqKdGbUe0UvC1jsjVWGMO1faxxrd-1thAc0dao4AiUqwRS-WX2ZPG2QZWFLzBFv2oorgTaqk8qzOaqcG_K5SArhh30A4ZlB5pj0nkPdse_hRbZY_h5JnugF5096kDHlHaewdkU-xERwyhxk7OiO7qjBtOzvivmzNOU0uGM8zGO-NbXxespwZqprGlLkijtn90gxUtfNgNX9EItRZxNEunRT45TdHCnVaUa7GaMtq6YjIttHXFcprp6orXPV1RSYubXPE1bbHQYTft7a3DIXKM0MGV3i_T4QPt0rjhKDmudYMbPWxxQylt6-iOPVQ43h3r6Nhtd5ygEpUHTlD5LQ_U0Z1r3fE3_ZDbA1tp2bUe-Ib23O6BQ5Ti64lMepvrhWpav9gLm-j-t154RN8VeWEzLTrhhZXU5pQX2lHSPS-k0Ge1XognqyYv2NDKeG8U0r-53vh0tzdG0PFn3jhJaz564wf6MsgHZeE-qKTLk3zwB_1e5INLlOzXE2uDemEj1Uf3wm733viZ6v374CO9T_PFB3J46gsdOX7whRvd9vfDQ5qy3g8zqf6kH1op7bUfJtD-Gj_8Xu-Hi_Siiz_e0MMAfzyhqr7-aCCj3h8RNKbUH-nUWOaPFhpoCMAISqI0OjMjABvnB2ALjagJQEBTAAxkvNIXkdTwoS-Uj32hUwLhRZ9bBSKR2ncIRCfSuwSiV99A-NPIiYFIoLK1gaiiwfu5pUEXAzGMIh4EIpYSLIKQQo-7BuEF_eoWhDN0MzwId-lQbhCcdwXBjcrOBaGSwtvoEU2zzfXIJ09vPfrQ9JF65NG1VD3-pLMlelwix-N6aKmmRo9GalOrB2hrix5F5OZhQEc_AzqTeagB1jQ5yoDplD3GgBz6cY8BbZ8bEFltwNYaA14qwSgnrQTDg4rDglFCa7KCsYsCFgQjhHIrgtHFJgSOdDchBC9o2-gQ7CaMC4EVjSgKgYlyb4XgyMBQHKeY7FB8Smf3huIK6RUj_DsbEUJnXY24RAPcjUj1NGJ5qhGF1DrNCPV0IxYvNOJr0t4xwoM6_WOEPSW-4J4uO4bhFmWGhUH5PAwaMtaa8AnNyIvD1f1xuEOtR-Jg-1McQq7GYcHNOCwjy9o4rNHFo4c-Hj3pAFnOioc1TdwVj1xyuhQPHTVVxENdGY-KhnjUkElJwGg6bZuAnOEJKCCfsQnwpcL5CVhPF88l4Brl30_AIrpekYC7ZNMpEXZk_UsiutK8xkSMdRyNnn-MRgAdsUtCAzVTP58kRFJizySMI_vEJLjS-dwkXKWO28agC1WdGIM66viYmYZqx2IUzfBMxlx6G5aMd2S7JhmOVLw5GYcp6VYyUsj9n2R406aKZGynfXSIfn6XjBN0PmgcrtKsdSnIp6X0Na2jTRTePxXRZDE0lX8sFb2GpyKQno9IRTktGZmKVRT2PBWfUJvqVIAONabiZ9o4Lg3b6eHKNDwhpx1pcKNdd9Kwjw6-TUMJDalJwyiaPCQd08iUno7RVJ2Rjvf02_x0ZJ5NR-m5dLykC6XpuEolHTJwmo7mZuAUdVubgdSHGZhCmt3jYUkPzo_HY1p1ZzySdJlIpSKfTOwll7xMuNGnOzIxkmJOZWIIPVZn4Tl1cciCE43qnoV48lmVBX_6c20WHpLLxix4UMGWLCyl2V9ko4D6ZGUjkK6cycZN6pA9AZ1oRvMEfO40EQm0otdE_C9kEi7Q2vpJ2EQrEyajkMwqJ6Md5blOQQF9tjoHCRT3KBc2lm3Pljz6Szru-anhscqh7RdZ6bOip0ydpNONy8mZ1iuD57TeGVPT01OypqaN9ff1D_Lz9_Xr7WsYmxPwf9eWyXk&build-label=apps-forms.freebird_20261201.08_p3&imp-sid=CJHKzK2Ow5gDFYKQIAEdhoMGsg&is-cached-offline=false&wcrumsspbp=true\"",
           "server": "GSE",
           "x-content-type-options": "nosniff",
           "x-robots-tag": "noindex, nofollow, nosnippet",
           "x-xss-protection": "1; mode=block",
           "set-cookie": [
-            "S=spreadsheet_forms=MbPT1F9HLSP1MFmX3Ls91jDWF6zSTO1ra-w6Ep20dGI; Domain=.docs.google.com; Expires=Mon, 07-Dec-2026 15:01:29 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
-            "COMPASS=spreadsheet_forms=CjIACWuJV9PX088_sDD8-5hlRCsiZW51kHfY40URIbBqV9qSasUrFs7Tt2EBoJoPm71V9hDJlNvYBho0AAlriVf1qZau0G5HFbew4UnD94huJc6zbQttSbGRoDIWWeu1AqYH4I3D2NEqm-DONpmWmg==; Domain=.docs.google.com; Expires=Mon, 07-Dec-2026 15:01:29 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
-            "NID=CuoBCAESnAEBM9Aglx48KpGe-BIu45GT7mAkJGNWTEDT7cStfxnIW7kq6lk0E6gJnOZpnQRivmuW6RnhEq-xEfjEfnGVZh8lsnJR8B00pt2CGNltgbQiRuOq2GmBRq4WlUC2cayLHsQb_kc_bpRZZH5Pfwhc5hD0nUNH-9b3SEHRTwtjhyHQiAsA4H_gxRAhJeSGKoAw5ytGvXcKNJKd9iZGCfYoATJFAXBKQs_-MtyJADXgyodOnI9dPmcOKMHoKeJQVSoDEn65zFTJB_ow6RUJUk9_LVIeN1UfS4tpZqP-coGfaPWbhrP4SC8G; expires=Tue, 08-Jun-2027 14:01:28 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none"
+            "S=spreadsheet_forms=-A5dhrXVgV7yA8ZcP_zf_2yQaiEP85IToNub0lN5HFo; Domain=.docs.google.com; Expires=Tue, 08-Dec-2026 06:48:52 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
+            "COMPASS=spreadsheet_forms=CjIACWuJV-SnnVCRLUQZz-ANMMup3b3QT94aZlgYXVfu68mJaooDIJ2OgCf8by7KwYDIdhDU0N7YBho0AAlriVdX1KmW1sYzgof0ZHmQXo1z6UNCKMtXf4Y0019CZGcuHA2mMpllNxjeGhngQ05nfQ==; Domain=.docs.google.com; Expires=Tue, 08-Dec-2026 06:48:52 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
+            "NID=CuoBCAESnAEBktb8Tw41L2orXiDitQ3QLmGIaKhRMM_5BJdq33TKP6JVfSeuDg8NCLf8Of2ltxiBCGfkuWW_ZvXRL26wsoO5h9bfrsotPg-k5khMwO8AtZzqR_8SX87p2O-lzhR7Kzvu7oZ6qBMiLVfHysh8N0KJaUooJtvN6iM_KZ4m6kqjTUTJ_Ij_fqc1UbZHCDu-q-Uw98qGRCynjQ7U_u8oATJFAUbWjh_FOpkJVmyG7ODPBcuDCL26wXdoon3YVa8E3n_41aYfCOe0LjuoMMqxE3k8LZjwB413eiCWvYdgm7Wdlqe4BZIJ; expires=Wed, 09-Jun-2027 05:48:52 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none"
           ]
         }
       },
@@ -342971,19 +343015,19 @@
       "title": "TECH GROUP ASMI - Bug Report"
     },
     {
-      "url": "https://asmi.ro/scss",
+      "url": "https://asmi.ro/Articole",
       "crawl": {
-        "loadedUrl": "https://asmi.ro/scss",
-        "loadedTime": "2026-12-07T14:01:29.582Z",
+        "loadedUrl": "https://asmi.ro/Articole",
+        "loadedTime": "2026-12-08T05:48:54.525Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
-        "contentLengthBytes": 44913,
+        "contentLengthBytes": 4438228,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
-        "canonicalUrl": "https://asmi.ro/scss",
-        "title": "SCSS - ASMI",
+        "canonicalUrl": "https://asmi.ro/Articole",
+        "title": "Articole - ASMI",
         "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
         "author": null,
         "keywords": null,
@@ -342992,71 +343036,27 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a6641002af4d6d20-LAX",
+          "cf-ray": "a6697ba40bda5b5f-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Mon, 07 Dec 2026 14:01:29 GMT",
+          "date": "Tue, 08 Dec 2026 05:48:47 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=oGKXl1yu6VvFTArm2%2Fhahjy16SkxU1fwoRHdXZNT5z6iyeshdtFNj%2FWc2TxugRaW8Qw%2BoqouDs5NgPs6QeAAkOUw8iQU3r%2B1z%2FD0x7B%2FVZOTDHn57kgckXQq\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=iP9rTWIvjmo76Di73CqkH68ctiezxi2tYW06KkttEiiawNUSYmR1Tj0IMjSCKPhQ9KGpIplzEuzkR9rmF%2FSajsXaPEz4cXDTvMf7l6Au0vXn9c7v4lEYALrD\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=15,cfOrigin;dur=287",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=23,cfOrigin;dur=1084",
           "vary": "accept-encoding"
         }
       },
       "screenshotUrl": null,
-      "text": "SCSS - ASMI\nSesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice. \n\u00censcrie-te acum \nInformatic\u0103 \nCryptographic Inventory of Cloud Infrastructure\nInformatic\u0103 sau CTI \nExplicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\nInformatic\u0103 sau CTI \nActive Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\nInformatic\u0103 sau CTI \nAsistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\nMatematic\u0103 sau Informatic\u0103 \nAmplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\nInformatic\u0103 sau CTI \nDetectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\nMatematic\u0103 sau Informatic\u0103 \nGenerarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\nInformatic\u0103 \nPost-Quantum Migration of Cloud Infrastructure\nMatematic\u0103, Informatic\u0103 sau CTI \nGenerarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\nMatematic\u0103 sau Informatic\u0103 \nInferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master \nReinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\nInformatic\u0103 Doar Master \nChoosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\nInformatic\u0103 Doar Master \nModelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute. \nProfesor coordonator: Lect. Dr. Mihai Bucataru \nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice. \nAutor: Daria Mihaela Brosco\u021beanu \nProfesor coordonator: Prof. Dr. Radu Tudor Ionescu \nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA. \nAutor: Matei Alexandru Busoiu \nProfesor coordonator: Lect. Dr. Alexandru Amarioarei \nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq. \nAutor: Radu-Mihai Costache \nProfesor coordonator: Conf. Dr. Denisa Diaconescu \n24.11.2026 - 28.04.2027 \u00censcrieri \n27.02.2027 Workshop de preg\u0103tire \nTBA Prezentarea lucr\u0103rilor \nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti? \nUn concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bi! Alege o tem\u0103 propus\u0103 de firma partener\u0103 sau o tem\u0103 aleas\u0103 de tine, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu format din profesori \u0219i reprezentan\u021bi ai companiilor.\n\u00cen ce const\u0103 o lucrare pentru SCSS? \nOrice lucrare cu preocup\u0103ri \u0219tiin\u021bifice este binevenit\u0103! Nu trebuie s\u0103 prezenta\u021bi rezultate noi sau s\u0103 scrie\u021bi articole complexe pentru a realiza un proiect bun.\nCine poate pariticpa? \nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, sau alte facult\u0103\u021bi cu domenii similare matematicii sau informaticii, indiferent de ciclu de studii sau forma de \u00eenv\u0103\u021b\u0103m\u00e2nt: Licen\u021b\u0103, Masterat sau Doctorat, cu frecven\u021b\u0103 (IF), cu frecven\u021b\u0103 redus\u0103 (IFR) sau la distan\u021b\u0103 (ID).\nC\u00e2nd sunt \u00eenscrierile? \n\u00censcrierile vor fi \u00een perioada 24 noiembrie 2026 - 28 aprilie 2027.\nCum m\u0103 \u00eenscriu? \nPrin intermediul formularului pus mai sus, pe site.\nPot participa \u00een echip\u0103? \nDa, studen\u021bii pot participa \u00een echipe de maximum 3 persoane, dintre care trebuie desemnat un lider ce va p\u0103stra contactul cu organizatorii.\nDac\u0103 particip \u00een echip\u0103 \u0219i nu sunt lider de echip\u0103, trebuie s\u0103 m\u0103 \u00eenscriu separat sau toat\u0103 echipa este \u00eenscris\u0103 de lider? \nFiecare membru al echipei se va \u00eenscrie separat, \u00eens\u0103 liderul echipei va men\u021biona \u00een formularul s\u0103u acest lucru, pentru a-l putea contacta.\nCe teme pot alege? \nTemele propuse de firmele partenere care se \u00eempart \u00een dou\u0103 sec\u021biuni: Licen\u021b\u0103 \u0219i Master & Doctorat. \u00cen cadrul acestei categorii, trebuie s\u0103 alege\u021bi unul din subiectele de cercetare propuse de PPC pentru edi\u021bia 2027. Astel, dac\u0103 dori\u021bi s\u0103 participa\u021bi la una dintre aceste sec\u021biuni, nu pute\u021bi veni cu propria tema \u0219i nu pute\u021bi folosi o tem\u0103 propus\u0103 \u00een edi\u021biile din anii anteriori. SAU Po\u021bi participa la sec\u021biunea Teme la liber\u0103 alegere, unde \u00ee\u021bi po\u021bi alege tu subiectul de cercetare! \u00cen cadrul acestei categorii, nu po\u021bi participa cu o tem\u0103 propus\u0103 de firm\u0103 at\u00e2t pentru edi\u021bia de anul acesta, c\u00e2t nici cu una propus\u0103 pentru edi\u021biile anterioare.\nDac\u0103 particip la sec\u021biunea cu teme propuse de firm\u0103, voi avea un mentor? \nDa, fiec\u0103rei teme \u00eei este asociat\u0103 un mentor. Datele de contact ale mentorilor vor fi trimise individual, \u00een privat, fiec\u0103rui concurent.\nDac\u0103 vreau s\u0103-mi prezint lucrarea de licen\u021b\u0103/diserta\u021bie, \u00eens\u0103 nu o am terminat\u0103 p\u00e2n\u0103 la data concursului, o mai pot prezenta? \nDa, po\u021bi. Nu este necesar s\u0103 o ai terminat\u0103 conteaz\u0103 s\u0103 fie prezentabil\u0103.\nPot s\u0103 particip \u0219i dac\u0103 nu am un profesor coordonator? \nDa, po\u021bi. Redactarea lucr\u0103rii pentru SCSS sub \u00eendrumarea unui profesor nu este necesar\u0103, \u00eens\u0103 noi v\u0103 recomand\u0103m s\u0103 ave\u021bi un coordonator pentru a v\u0103 ajuta cu sfaturi \u0219i sugestii legate de formalizarea proiectului \u0219i alte detalii particulare.\nDac\u0103 sunt la Informatic\u0103 sau CTI, pot s\u0103 fac o lucrare de matematic\u0103? \nDa, nu sunte\u021bi restric\u021biona\u021bi de specializare. Acestea reprezint\u0103 ariile pe care se extind cuno\u0219tin\u021bele necesare pentru realizarea unei lucr\u0103ri pe tema respectiv\u0103. De exemplu, o tem\u0103 de matematic\u0103 necesit\u0103 o cunoa\u0219tere aprofundat\u0103 a conceptelor care sunt, \u00een general, predate la cursurile specifice programelor de studiu dedicate Matematicii.\nCum voi comunica cu organizatorii? \nComunicarea va avea loc prin intermediul unei comunit\u0103\u021bi de Whatsapp \u00een care participan\u021bii vor fi introdu\u0219i periodic, odat\u0103 cu \u00eenscrierea lor \u00een proiect.Ulterior ve\u021bi fi contacta\u021bi de c\u0103tre noi \u00een privin\u021ba mentorilor.\nTotu\u0219i, dac\u0103 \u00eenc\u0103 nu particip, cum pot comunica cu organizatorii? \nOrice student interesat s\u0103 participe, ne poate contacta pentru orice \u00eentrebare prin adresa [email protected].\n\u00cen ce const\u0103 workshop-ul? \nPe 27 februarie: un profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u0219i a c\u00e2\u0219tigat un premiu \u00een edi\u021biile anterioare te vor ajuta cu sfaturi \u0219i bune practici legate de cum s\u0103 faci o lucrare de cercetare reu\u0219it\u0103!\nPot fi admis la un program de Master dac\u0103 am ob\u021binut un premiu? \nDa. Locurile I, II sau III ob\u021binute \u00een cadrul oric\u0103rei sec\u021biuni, \u00eens\u0103 doar dac\u0103 participi individual, \u00ee\u021bi ofer\u0103 \u0219ansa s\u0103 fii admis la un program de Master al Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103. Astfel, c\u00e2\u0219tig\u0103torul Premiului I va fi admis f\u0103r\u0103 sus\u021binerea examenului, cu media 10 (MA = 10). Cei care ob\u021bin Premiile II \u0219i III vor avea proba oral\u0103 echivalat\u0103 cu nota 10 (60% din media de admitere), iar cei care primesc men\u021biune vor beneficia de 0,5 puncte suplimentare la proba de dosar.",
+      "text": "Articole - ASMI\nAcum sunt publicate 51 articole \nAfi\u0219eaz\u0103 c\u00e2te articole \nDecont transport \u00een comun 2026-2027\nInforma\u021bii despre decontul la transportul \u00een comun 2026-2027.\n03 December 2026 \nCite\u0219te mai mult \n\u00censcrierea la Nivelul II al modulului psihopedagogic\nInforma\u021bii despre \u00eenscrierea la Nivelul II al modulului psihopedagogic\n19 November 2026 \nCite\u0219te mai mult \nPractica \u00een anul universitar 2026-2027\nInforma\u021bii despre practic\u0103 \u00een anul universitar 2026-2027.\n04 November 2026 \nCite\u0219te mai mult \nBurse studen\u021be\u0219ti 2026-2027\nInforma\u021bii despre burse studen\u021be\u0219ti \u00een anul universitar 2026-2027\n03 November 2026 \nCite\u0219te mai mult \n\u00censcrierea \u00een an \u0219i plata taxelor de \u0219colarizare - 2026\nInforma\u021bii despre plata taxei de \u0219colarizare \u0219i fi\u0219a de \u00eenscriere \u00een an, 2026 - 2027.\n23 October 2026 \nCite\u0219te mai mult \nBurse PPC 2026\nPPC Rom\u00e2nia va oferi 4 burse studen\u021bilor din an terminal de la FMI.\n20 October 2026 \nCite\u0219te mai mult \nROSPIN Satellite Data Processing Masterclass - de la date satelitare la propriul proiect\nROSPIN Satellite Data Processing Masterclass revine cu edi\u021bia a III-a\n11 October 2026 \nCite\u0219te mai mult \n\u00censcrierea la disciplinele facultative, anul universitar 2026-2027\nInforma\u021bii despre \u00eenscrierea la disciplinele facultative \u00een anul universitar 2026-2027, semestrul I.\n09 October 2026 \nCite\u0219te mai mult \n\u00censcrieri la modulul psihopedagogic \u00een anul universitar 2026-2027\nInforma\u021bii despre \u00eenscrierea la modulul psihopedagogic \u00een anul universitar 2026-2027.\n09 October 2026 \nCite\u0219te mai mult \nAfi\u0219eaz\u0103 c\u00e2te articole",
       "html": null,
       "htmlUrl": null,
-      "markdown": "# SCSS - ASMI\n\n![Logo SCSS](https://asmi.ro/images/scss/scss_logo.png)\n\n## Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\n\n![Simboluri matematice](https://asmi.ro/images/scss/math_symbols.svg)\n\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice.\n\n[\u00censcrie-te acum](https://forms.gle/Yohc48sHxz65TKht6)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Cryptographic Inventory of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Explicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Active Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Asistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Amplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Detectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Generarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Post-Quantum Migration of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI\n\n### Generarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Inferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master\n\n### Reinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Choosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Modelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\n\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute.\n\nProfesor coordonator: **Lect. Dr. Mihai Bucataru**\n\nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice.\n\nAutor: **Daria Mihaela Brosco\u021beanu**\n\nProfesor coordonator: **Prof. Dr. Radu Tudor Ionescu**\n\nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA.\n\nAutor: **Matei Alexandru Busoiu**\n\nProfesor coordonator: **Lect. Dr. Alexandru Amarioarei**\n\nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq.\n\nAutor: **Radu-Mihai Costache**\n\nProfesor coordonator: **Conf. Dr. Denisa Diaconescu**\n\n24.11.2026 - 28.04.2027 \u00censcrieri\n\n27.02.2027 Workshop de preg\u0103tire\n\nTBA Prezentarea lucr\u0103rilor\n\nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti?\n\nUn concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bi! Alege o tem\u0103 propus\u0103 de firma partener\u0103 sau o tem\u0103 aleas\u0103 de tine, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu format din profesori \u0219i reprezentan\u021bi ai companiilor.\n\n\u00cen ce const\u0103 o lucrare pentru SCSS?\n\nOrice lucrare cu preocup\u0103ri \u0219tiin\u021bifice este binevenit\u0103! Nu trebuie s\u0103 prezenta\u021bi rezultate noi sau s\u0103 scrie\u021bi articole complexe pentru a realiza un proiect bun.\n\nCine poate pariticpa?\n\nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, sau alte facult\u0103\u021bi cu domenii similare matematicii sau informaticii, indiferent de ciclu de studii sau forma de \u00eenv\u0103\u021b\u0103m\u00e2nt: Licen\u021b\u0103, Masterat sau Doctorat, cu frecven\u021b\u0103 (IF), cu frecven\u021b\u0103 redus\u0103 (IFR) sau la distan\u021b\u0103 (ID).\n\nC\u00e2nd sunt \u00eenscrierile?\n\n\u00censcrierile vor fi \u00een perioada 24 noiembrie 2026 - 28 aprilie 2027.\n\nCum m\u0103 \u00eenscriu?\n\nPrin intermediul formularului pus mai sus, pe site.\n\nPot participa \u00een echip\u0103?\n\nDa, studen\u021bii pot participa \u00een echipe de maximum 3 persoane, dintre care trebuie desemnat un lider ce va p\u0103stra contactul cu organizatorii.\n\nDac\u0103 particip \u00een echip\u0103 \u0219i nu sunt lider de echip\u0103, trebuie s\u0103 m\u0103 \u00eenscriu separat sau toat\u0103 echipa este \u00eenscris\u0103 de lider?\n\nFiecare membru al echipei se va \u00eenscrie separat, \u00eens\u0103 liderul echipei va men\u021biona \u00een formularul s\u0103u acest lucru, pentru a-l putea contacta.\n\nCe teme pot alege?\n\nTemele propuse de firmele partenere care se \u00eempart \u00een dou\u0103 sec\u021biuni: Licen\u021b\u0103 \u0219i Master & Doctorat. \u00cen cadrul acestei categorii, trebuie s\u0103 alege\u021bi unul din subiectele de cercetare propuse de PPC pentru edi\u021bia 2027. Astel, dac\u0103 dori\u021bi s\u0103 participa\u021bi la una dintre aceste sec\u021biuni, nu pute\u021bi veni cu propria tema \u0219i nu pute\u021bi folosi o tem\u0103 propus\u0103 \u00een edi\u021biile din anii anteriori. SAU Po\u021bi participa la sec\u021biunea Teme la liber\u0103 alegere, unde \u00ee\u021bi po\u021bi alege tu subiectul de cercetare! \u00cen cadrul acestei categorii, nu po\u021bi participa cu o tem\u0103 propus\u0103 de firm\u0103 at\u00e2t pentru edi\u021bia de anul acesta, c\u00e2t nici cu una propus\u0103 pentru edi\u021biile anterioare.\n\nDac\u0103 particip la sec\u021biunea cu teme propuse de firm\u0103, voi avea un mentor?\n\nDa, fiec\u0103rei teme \u00eei este asociat\u0103 un mentor. Datele de contact ale mentorilor vor fi trimise individual, \u00een privat, fiec\u0103rui concurent.\n\nDac\u0103 vreau s\u0103-mi prezint lucrarea de licen\u021b\u0103/diserta\u021bie, \u00eens\u0103 nu o am terminat\u0103 p\u00e2n\u0103 la data concursului, o mai pot prezenta?\n\nDa, po\u021bi. Nu este necesar s\u0103 o ai terminat\u0103 conteaz\u0103 s\u0103 fie prezentabil\u0103.\n\nPot s\u0103 particip \u0219i dac\u0103 nu am un profesor coordonator?\n\nDa, po\u021bi. Redactarea lucr\u0103rii pentru SCSS sub \u00eendrumarea unui profesor nu este necesar\u0103, \u00eens\u0103 noi v\u0103 recomand\u0103m s\u0103 ave\u021bi un coordonator pentru a v\u0103 ajuta cu sfaturi \u0219i sugestii legate de formalizarea proiectului \u0219i alte detalii particulare.\n\nDac\u0103 sunt la Informatic\u0103 sau CTI, pot s\u0103 fac o lucrare de matematic\u0103?\n\nDa, nu sunte\u021bi restric\u021biona\u021bi de specializare. Acestea reprezint\u0103 ariile pe care se extind cuno\u0219tin\u021bele necesare pentru realizarea unei lucr\u0103ri pe tema respectiv\u0103. De exemplu, o tem\u0103 de matematic\u0103 necesit\u0103 o cunoa\u0219tere aprofundat\u0103 a conceptelor care sunt, \u00een general, predate la cursurile specifice programelor de studiu dedicate Matematicii.\n\nCum voi comunica cu organizatorii?\n\nComunicarea va avea loc prin intermediul unei comunit\u0103\u021bi de Whatsapp \u00een care participan\u021bii vor fi introdu\u0219i periodic, odat\u0103 cu \u00eenscrierea lor \u00een proiect.Ulterior ve\u021bi fi contacta\u021bi de c\u0103tre noi \u00een privin\u021ba mentorilor.\n\nTotu\u0219i, dac\u0103 \u00eenc\u0103 nu particip, cum pot comunica cu organizatorii?\n\nOrice student interesat s\u0103 participe, ne poate contacta pentru orice \u00eentrebare prin adresa [\\[email\u00a0protected\\]](https://asmi.ro/cdn-cgi/l/email-protection).\n\n\u00cen ce const\u0103 workshop-ul?\n\nPe 27 februarie: un profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u0219i a c\u00e2\u0219tigat un premiu \u00een edi\u021biile anterioare te vor ajuta cu sfaturi \u0219i bune practici legate de cum s\u0103 faci o lucrare de cercetare reu\u0219it\u0103!\n\nPot fi admis la un program de Master dac\u0103 am ob\u021binut un premiu?\n\nDa. Locurile I, II sau III ob\u021binute \u00een cadrul oric\u0103rei sec\u021biuni, \u00eens\u0103 doar dac\u0103 participi **individual**, \u00ee\u021bi ofer\u0103 \u0219ansa s\u0103 fii admis la un program de Master al Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103. Astfel, c\u00e2\u0219tig\u0103torul Premiului I va fi admis f\u0103r\u0103 sus\u021binerea examenului, cu media 10 (MA = 10). Cei care ob\u021bin Premiile II \u0219i III vor avea proba oral\u0103 echivalat\u0103 cu nota 10 (60% din media de admitere), iar cei care primesc men\u021biune vor beneficia de 0,5 puncte suplimentare la proba de dosar.",
+      "markdown": "# Articole - ASMI\n\nAcum sunt publicate 51 articole\n\nAfi\u0219eaz\u0103 c\u00e2te articole\n\n[\n\n##### Decont transport \u00een comun 2026-2027\n\nInforma\u021bii despre decontul la transportul \u00een comun 2026-2027.\n\n03 December 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/decont-transport-2026)\n\n[\n\n##### \u00censcrierea la Nivelul II al modulului psihopedagogic\n\nInforma\u021bii despre \u00eenscrierea la Nivelul II al modulului psihopedagogic\n\n19 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/psihopedagogic-nivel-ii)\n\n[\n\n##### Practica \u00een anul universitar 2026-2027\n\nInforma\u021bii despre practic\u0103 \u00een anul universitar 2026-2027.\n\n04 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/practica-2026)\n\n[\n\n##### Burse studen\u021be\u0219ti 2026-2027\n\nInforma\u021bii despre burse studen\u021be\u0219ti \u00een anul universitar 2026-2027\n\n03 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/burse-2026)\n\n[\n\n##### \u00censcrierea \u00een an \u0219i plata taxelor de \u0219colarizare - 2026\n\nInforma\u021bii despre plata taxei de \u0219colarizare \u0219i fi\u0219a de \u00eenscriere \u00een an, 2026 - 2027.\n\n23 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/inscriere-si-taxe-2026)\n\n[\n\n##### Burse PPC 2026\n\nPPC Rom\u00e2nia va oferi 4 burse studen\u021bilor din an terminal de la FMI.\n\n20 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/burse-ppc-2026)\n\n[\n\n##### ROSPIN Satellite Data Processing Masterclass - de la date satelitare la propriul proiect\n\nROSPIN Satellite Data Processing Masterclass revine cu edi\u021bia a III-a\n\n11 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/inscrieri-rospin-2026)\n\n[\n\n##### \u00censcrierea la disciplinele facultative, anul universitar 2026-2027\n\nInforma\u021bii despre \u00eenscrierea la disciplinele facultative \u00een anul universitar 2026-2027, semestrul I.\n\n09 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/facultative-2026)\n\n[\n\n##### \u00censcrieri la modulul psihopedagogic \u00een anul universitar 2026-2027\n\nInforma\u021bii despre \u00eenscrierea la modulul psihopedagogic \u00een anul universitar 2026-2027.\n\n09 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/modul-psihopedagogic-2026)\n\nAfi\u0219eaz\u0103 c\u00e2te articole",
       "debug": {
         "requestHandlerMode": "http"
       },
       "query_id": "crawler",
-      "title": "SCSS - ASMI"
-    },
-    {
-      "url": "https://asmi.ro/cdn-cgi/l/email-protection",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/cdn-cgi/l/email-protection",
-        "loadedTime": "2026-12-07T14:01:30.594Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 404,
-        "depth": 1,
-        "contentLengthBytes": 4704,
-        "contentType": "text/html"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/cdn-cgi/l/email-protection",
-        "title": "Email Protection | Cloudflare",
-        "description": null,
-        "author": null,
-        "keywords": null,
-        "languageCode": "en-US",
-        "jsonLd": null,
-        "headers": {
-          "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-          "cf-ray": "a664100b8db2addc-ATL",
-          "content-encoding": "zstd",
-          "content-type": "text/html",
-          "date": "Mon, 07 Dec 2026 14:01:30 GMT",
-          "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "referrer-policy": "same-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=7dKqJYHHORmqKr8G%2B4%2Fw0RCqtBIRzm66AwaUFM9vdUaS7382lqULnWvoMAyYuz3kUUNX2yKHyah9dSsYMnUvfI93agXRi8%2FSoUYwzOGJdY0rH2WyK6ZtmG5e\"}]}",
-          "server": "cloudflare",
-          "x-frame-options": "DENY, SAMEORIGIN"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Email Protection | Cloudflare\nThe website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots. You must enable Javascript in your browser in order to decode the e-mail address.\nIf you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare.",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Email Protection | Cloudflare\n\nThe website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots. **You must enable Javascript in your browser in order to decode the e-mail address**.\n\nIf you have a website and are interested in protecting it in a similar way, you can [sign up for Cloudflare](https://www.cloudflare.com/sign-up?utm_source=email_protection).",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Email Protection | Cloudflare"
+      "title": "Articole - ASMI"
     }
   ]
 }
