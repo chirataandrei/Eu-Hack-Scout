@@ -1,87 +1,6 @@
 {
-  "updated_at": "2026-12-13T19:46:17.419971+00:00",
+  "updated_at": "2026-12-14T22:04:16.733442+00:00",
   "hackathons": [
-    {
-      "name": "AI Sprouts Winter Hackathon",
-      "organizer": "AI Sprouts",
-      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
-      "source": "devpost",
-      "location": "Online",
-      "format": "online",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "registration_deadline": "2026-12-13",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "uid": "hk:659f9717bddb792a"
-    },
-    {
-      "name": "DCC Hackathon 2026 – CyberStrike | ROOT PROBE",
-      "organizer": "Jai Hind College, Mumbai, Maharashtra",
-      "url": "https://unstop.com/hackathons/dcc-hackathon-2026-cyberstrike-root-probe-jai-hind-college-mumbai-maharashtra-1840666",
-      "source": "unstop",
-      "location": "Mumbai",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-13",
-      "registration_deadline": "2026-12-13",
-      "tags": [],
-      "uid": "hk:0d256127ad35ae0d"
-    },
-    {
-      "name": "InnovateHER Hackathon: Girls Who Code",
-      "organizer": "Girls Who Code",
-      "url": "https://hackathon-girls-who-code.devpost.com/",
-      "source": "devpost",
-      "location": "Online",
-      "format": "online",
-      "start_date": "2026-11-10",
-      "end_date": "2026-12-13",
-      "registration_deadline": "2026-12-13",
-      "tags": [
-        "Beginner Friendly",
-        "Open Ended",
-        "Social Good"
-      ],
-      "uid": "hk:794a4eecaa4405a8"
-    },
-    {
-      "name": "Creators AI Winter Challenge",
-      "organizer": "Creators AI ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "source": "devpost",
-      "location": "Online",
-      "format": "online",
-      "start_date": "2026-11-19",
-      "end_date": "2026-12-14",
-      "registration_deadline": "2026-12-14",
-      "tags": [
-        "Enterprise",
-        "Fintech",
-        "Productivity"
-      ],
-      "uid": "hk:c9ed221511fedb64"
-    },
-    {
-      "name": "Dev Winter of Creativity",
-      "organizer": "Hackspire AI",
-      "url": "https://devwoc.devpost.com/",
-      "source": "devpost",
-      "location": "Online",
-      "format": "online",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-14",
-      "registration_deadline": "2026-12-14",
-      "tags": [
-        "Enterprise",
-        "Low/No Code",
-        "Productivity"
-      ],
-      "uid": "hk:582cdab33bcc1062"
-    },
     {
       "name": "Syntax Hacks 2026",
       "organizer": "Syntax Hacks Team",
@@ -224,19 +143,6 @@
       "registration_deadline": "2026-12-18",
       "tags": [],
       "uid": "hk:94f669c551517601"
-    },
-    {
-      "name": "Gronex Engineering Cup #2: Production Incident Debugging Contest",
-      "organizer": "Gronex",
-      "url": "https://unstop.com/hackathons/gronex-engineering-cup-2-production-incident-debugging-contest-gronex-1847086",
-      "source": "unstop",
-      "location": "online",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-18",
-      "registration_deadline": "2026-12-18",
-      "tags": [],
-      "uid": "hk:af5478cff12a30d6"
     },
     {
       "name": "Hack4Service: AcessHack",
@@ -499,21 +405,17 @@
       "uid": "hk:6894a8846e58a2f3"
     },
     {
-      "name": "TechFiesta'27",
-      "organizer": "Pune Institute of Computer Technology",
-      "url": "https://techfiesta-27.devpost.com/",
-      "source": "devpost",
-      "location": "Online",
+      "name": "Script Wars 2026",
+      "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "url": "https://unstop.com/hackathons/script-wars-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1862855",
+      "source": "unstop",
+      "location": "online",
       "format": "online",
-      "start_date": "2026-12-15",
+      "start_date": null,
       "end_date": "2026-12-20",
       "registration_deadline": "2026-12-20",
-      "tags": [
-        "Fintech",
-        "Machine Learning/AI",
-        "Education"
-      ],
-      "uid": "hk:45be1a5b593a04b0"
+      "tags": [],
+      "uid": "hk:58af6f9960e16792"
     },
     {
       "name": "UI/UX Design Challenge 2026 – Design the Future of Skillinf",
@@ -527,6 +429,21 @@
       "registration_deadline": "2026-12-20",
       "tags": [],
       "uid": "hk:017cc7f5bb7d8a32"
+    },
+    {
+      "name": "AI hackathons | Starfield Labs",
+      "organizer": "lablab.ai",
+      "url": "https://lablab.ai/event",
+      "source": "apify",
+      "location": "",
+      "format": "online",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-21",
+      "registration_deadline": null,
+      "tags": [
+        "apify"
+      ],
+      "uid": "hk:5cfbd44d9d06ba49"
     },
     {
       "name": "Arbiter Hacks V1",
@@ -719,6 +636,19 @@
         "Web"
       ],
       "uid": "hk:80b3ac0be90b0e73"
+    },
+    {
+      "name": "Robotrix - IEEE Hackathon",
+      "organizer": "National Institute of Technology Karnataka (NITK), Surathkal",
+      "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419",
+      "source": "unstop",
+      "location": "online",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2026-12-24",
+      "registration_deadline": "2026-12-24",
+      "tags": [],
+      "uid": "hk:91174fd554a08760"
     },
     {
       "name": "12 days of AI",
@@ -944,6 +874,23 @@
       "uid": "hk:8898c18c2c29df5c"
     },
     {
+      "name": "checkpoint x lineage — unfinished business",
+      "organizer": "Checkpoint",
+      "url": "https://checkpoint-x-lineage.devpost.com/",
+      "source": "devpost",
+      "location": "Online",
+      "format": "online",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-27",
+      "registration_deadline": "2026-12-27",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "uid": "hk:513129c2b2682ab0"
+    },
+    {
       "name": "ForgeHacks December 2026",
       "organizer": "ForgeHacks",
       "url": "https://forgehacks-december-2026.devpost.com/",
@@ -1012,19 +959,6 @@
       "uid": "hk:e592fb8454a345ff"
     },
     {
-      "name": "Robotrix - IEEE Hackathon",
-      "organizer": "National Institute of Technology Karnataka (NITK), Surathkal",
-      "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419",
-      "source": "unstop",
-      "location": "online",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2026-12-27",
-      "registration_deadline": "2026-12-27",
-      "tags": [],
-      "uid": "hk:91174fd554a08760"
-    },
-    {
       "name": "Baloon National Hackathon 2.0",
       "organizer": "Baloon",
       "url": "https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127",
@@ -1053,6 +987,19 @@
         "Education"
       ],
       "uid": "hk:0cfc05f5fe27f907"
+    },
+    {
+      "name": "AI Agent Innovation Challenge 2026",
+      "organizer": "Hp Tech Board",
+      "url": "https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307",
+      "source": "unstop",
+      "location": "online",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2026-12-29",
+      "registration_deadline": "2026-12-29",
+      "tags": [],
+      "uid": "hk:fa942a63a7bd99ce"
     },
     {
       "name": "ConstructEd 2026",
@@ -1305,6 +1252,19 @@
       "uid": "hk:808592f3ea0f930d"
     },
     {
+      "name": "Code Guerra 2026",
+      "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695",
+      "source": "unstop",
+      "location": "online",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2027-01-08",
+      "registration_deadline": "2027-01-08",
+      "tags": [],
+      "uid": "hk:c415307b6f081ea2"
+    },
+    {
       "name": "EBHIGNA 2K27 Bug2Gold",
       "organizer": "Pragati university",
       "url": "https://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112",
@@ -1316,19 +1276,6 @@
       "registration_deadline": "2027-01-08",
       "tags": [],
       "uid": "hk:f17240b9111fd934"
-    },
-    {
-      "name": "MeetAndHack Hackathon",
-      "organizer": "BuildX",
-      "url": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820",
-      "source": "unstop",
-      "location": "online",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2027-01-08",
-      "registration_deadline": "2027-01-08",
-      "tags": [],
-      "uid": "hk:0c4388e1da252537"
     },
     {
       "name": "MOROCCO DEV CHALLENGE 2027",
@@ -1363,6 +1310,19 @@
         "Social Good"
       ],
       "uid": "hk:e0e83cb5ec1441b7"
+    },
+    {
+      "name": "HACKnSKY 2027",
+      "organizer": "Christ College of Engineering, Irinjalakuda",
+      "url": "https://unstop.com/hackathons/hacknsky-2027-christ-college-of-engineering-irinjalakuda-1863289",
+      "source": "unstop",
+      "location": "Thrissur",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2027-01-10",
+      "registration_deadline": "2027-01-10",
+      "tags": [],
+      "uid": "hk:d6cb28dfba1f2219"
     },
     {
       "name": "Neural Nexus AI/ML Hackathon | Elevate 3.0",
@@ -1408,6 +1368,19 @@
       "uid": "hk:abcc9b5e8777f331"
     },
     {
+      "name": "Open Source Code Camp 2.0 – Open-Source Coding Competition",
+      "organizer": "Atal Bihari Vajpayee-Indian Institute of Information Technology and Management",
+      "url": "https://unstop.com/hackathons/open-source-code-camp-20-open-source-coding-competition-atal-bihari-vajpayee-indian-institute-of-information--1860594",
+      "source": "unstop",
+      "location": "online",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2027-01-11",
+      "registration_deadline": "2027-01-11",
+      "tags": [],
+      "uid": "hk:ad0691bda5e82bca"
+    },
+    {
       "name": "Singularity",
       "organizer": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi",
       "url": "https://unstop.com/hackathons/singularity-keshav-mahavidyalaya-kmv-university-of-delhi-du-delhi-1786997",
@@ -1432,19 +1405,6 @@
       "registration_deadline": "2027-01-14",
       "tags": [],
       "uid": "hk:cea762b37e5ffed5"
-    },
-    {
-      "name": "CGCU AgentForge 2027 – Building the Future of Enterprise AI & Autonomous Systems",
-      "organizer": "CGC University Mohali",
-      "url": "https://unstop.com/hackathons/cgcu-agentforge-2027-building-the-future-of-enterprise-ai-autonomous-systems-cgc-university-mohali-1847292",
-      "source": "unstop",
-      "location": "Mohali",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2027-01-15",
-      "registration_deadline": "2027-01-15",
-      "tags": [],
-      "uid": "hk:54a022821594d0b0"
     },
     {
       "name": "Dev Conquest (Hackathon) Technika'27",
@@ -1546,6 +1506,19 @@
       "uid": "hk:d89a06b5da7b744e"
     },
     {
+      "name": "Maharashtra Student Innovation Hackathon 2027",
+      "organizer": "Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha",
+      "url": "https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838",
+      "source": "unstop",
+      "location": "Pipri",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2027-01-20",
+      "registration_deadline": "2027-01-20",
+      "tags": [],
+      "uid": "hk:682ea677cc64e013"
+    },
+    {
       "name": "Innovation AI",
       "organizer": "Butt Networks",
       "url": "https://innovation-ai.devpost.com/",
@@ -1593,6 +1566,19 @@
       "uid": "hk:1e650b760752d962"
     },
     {
+      "name": "Hack Devengers 3.0",
+      "organizer": "Devengers",
+      "url": "https://unstop.com/hackathons/hack-devengers-30-devengers-1857389",
+      "source": "unstop",
+      "location": "online",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2027-01-24",
+      "registration_deadline": "2027-01-24",
+      "tags": [],
+      "uid": "hk:810aa370f4c99231"
+    },
+    {
       "name": "Hackwise: The Hackathon Event | IRIS'27",
       "organizer": "Indian Institute of Management (IIM), Indore",
       "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
@@ -1606,19 +1592,6 @@
       "uid": "hk:3246e9d170d162a5"
     },
     {
-      "name": "WCE Hackathon 2027",
-      "organizer": "Walchand College of Engineering",
-      "url": "https://unstop.com/hackathons/wce-hackathon-2027-walchand-college-of-engineering-1844833",
-      "source": "unstop",
-      "location": "Sangli",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2027-01-28",
-      "registration_deadline": "2027-01-28",
-      "tags": [],
-      "uid": "hk:9d33fcc6d9f9c002"
-    },
-    {
       "name": "Sherlock'D : A Detective-Themed CTF Challenge",
       "organizer": "R.V. College of Engineering (RVCE), Bangalore",
       "url": "https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
@@ -1630,19 +1603,6 @@
       "registration_deadline": "2027-01-30",
       "tags": [],
       "uid": "hk:6a153fd6943d5b13"
-    },
-    {
-      "name": "VishwaNova 2.0 - National Level Project Competition",
-      "organizer": "MIT World Peace University, Pune, Maharashtra",
-      "url": "https://unstop.com/hackathons/vishwanova-20-mit-world-peace-university-pune-maharashtra-1830666",
-      "source": "unstop",
-      "location": "Pune",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2027-01-30",
-      "registration_deadline": "2027-01-30",
-      "tags": [],
-      "uid": "hk:3b8c8a0876c546aa"
     },
     {
       "name": "AARAMBH -The HR Hackathon",
@@ -1938,6 +1898,19 @@
       "uid": "hk:65718365c5210fd2"
     },
     {
+      "name": "Hacknova - National Level Innovation and Technology Hackathon",
+      "organizer": "Bharat Academix",
+      "url": "https://unstop.com/hackathons/hacknova-national-level-innovation-and-technology-hackathon-bharat-academix-1863062",
+      "source": "unstop",
+      "location": "online",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2027-02-12",
+      "registration_deadline": "2027-02-12",
+      "tags": [],
+      "uid": "hk:77b1fec944898663"
+    },
+    {
       "name": "We4Tech 6.5",
       "organizer": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool)",
       "url": "https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632",
@@ -1968,19 +1941,6 @@
       "uid": "hk:2da86dc73eaf2479"
     },
     {
-      "name": "Bitathon 2027",
-      "organizer": "Goa Institute of Management (GIM), Goa",
-      "url": "https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626",
-      "source": "unstop",
-      "location": "Sanquelim",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2027-02-13",
-      "registration_deadline": "2027-02-13",
-      "tags": [],
-      "uid": "hk:35b56352b92ec667"
-    },
-    {
       "name": "Cryptic Hunt",
       "organizer": "Indian Institute of Technology (IIT), Jodhpur",
       "url": "https://unstop.com/hackathons/cryptic-hunt-prometeo-70-indian-institute-of-technology-iit-jodhpur-1853976",
@@ -1992,19 +1952,6 @@
       "registration_deadline": "2027-02-20",
       "tags": [],
       "uid": "hk:6c6598768921e455"
-    },
-    {
-      "name": "Ingenium PRAGYAN'27 - Hardware Hackathon",
-      "organizer": "National Institute of Technology (NIT), Tiruchirappalli",
-      "url": "https://unstop.com/hackathons/ingenium-pragyan27-hardware-hackathon-national-institute-of-technology-nit-tiruchirappalli-1847928",
-      "source": "unstop",
-      "location": "online",
-      "format": "online",
-      "start_date": null,
-      "end_date": "2027-02-21",
-      "registration_deadline": "2027-02-21",
-      "tags": [],
-      "uid": "hk:a7b316ababbe35aa"
     },
     {
       "name": "MEGA Hackathon 2027",
@@ -2104,23 +2051,6 @@
       "registration_deadline": "2027-02-27",
       "tags": [],
       "uid": "hk:faa60983fa1ff7fd"
-    },
-    {
-      "name": "delete",
-      "organizer": "Build305",
-      "url": "https://lancerhacks-x-32289.devpost.com/",
-      "source": "devpost",
-      "location": "Online",
-      "format": "online",
-      "start_date": "2027-02-27",
-      "end_date": "2027-02-28",
-      "registration_deadline": "2027-02-28",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Open Ended"
-      ],
-      "uid": "hk:a91e9bddeb290459"
     },
     {
       "name": "Hack On-Line",
@@ -2297,6 +2227,19 @@
       "uid": "hk:1661af3804563544"
     },
     {
+      "name": "𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀𝐓𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎𝐍]",
+      "organizer": "Swastik Community",
+      "url": "https://unstop.com/hackathons/-swastik-community-1863433",
+      "source": "unstop",
+      "location": "New Delhi",
+      "format": "online",
+      "start_date": null,
+      "end_date": "2027-05-15",
+      "registration_deadline": "2027-05-15",
+      "tags": [],
+      "uid": "hk:f7e51d1cf462964e"
+    },
+    {
       "name": "DeveloperWeek New York 2027 Hackathon",
       "organizer": "DevNetwork",
       "url": "https://developerweek-new-york-2027.devpost.com/",
@@ -2314,17 +2257,21 @@
       "uid": "hk:b4d404f1bb3e406a"
     },
     {
-      "name": "CODEX  Buildathon 2026",
-      "organizer": "XEROX",
-      "url": "https://unstop.com/hackathons/codex-buildathon-2026-xerox-1839978",
-      "source": "unstop",
-      "location": "online",
+      "name": "checkpoint 2 — build it better",
+      "organizer": "Checkpoint",
+      "url": "https://checkpoint-2.devpost.com/",
+      "source": "devpost",
+      "location": "Online",
       "format": "online",
-      "start_date": null,
-      "end_date": "2027-12-01",
-      "registration_deadline": "2027-12-01",
-      "tags": [],
-      "uid": "hk:13f2dc0b54e8c304"
+      "start_date": "2027-07-09",
+      "end_date": "2027-07-11",
+      "registration_deadline": "2027-07-11",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "uid": "hk:8edad728e3bf523e"
     },
     {
       "name": "Brewing Codes 4.0",
