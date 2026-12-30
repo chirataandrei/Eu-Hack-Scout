@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:06:20.661457+00:00",
+  "updated_at": "2026-12-30T18:42:42.524412+00:00",
   "items": [
     {
       "title": "",
@@ -341703,7 +341703,7 @@
       "url": "https://asmi.ro/",
       "crawl": {
         "loadedUrl": "https://asmi.ro/",
-        "loadedTime": "2026-12-30T11:05:42.145Z",
+        "loadedTime": "2026-12-30T18:41:15.418Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341721,14 +341721,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a7209221dce188bd-LAX",
+          "cf-ray": "a7232d70acfbe79a-DFW",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:42 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:14 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=dDsjK2yfZG3EaVt0NEWsNgmvq0zd51r0Bff2Ybp%2Fb%2BFDPYgOsXgd2Qy%2F2VoUfrSk%2FKN%2FMpfpwZGAcDXFdYd9kUDNDoVfx13%2B%2FGWpaOt8S3WjDW97pEqARP9W\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=7OUcJjgpgtd1wKNjnRjhDBxi58O%2FGpEykWalzcWq%2FEvyKTyfsfV0yXCBGEio3py7wQMkoz8mZjzg4ROyUnIJr9H1xnAfs4lZgbixr7JxEXyep2hyGfs2zL%2BV\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=21,cfOrigin;dur=591",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=15,cfOrigin;dur=465",
           "vary": "accept-encoding"
         }
       },
@@ -341747,7 +341747,7 @@
       "url": "https://lsebucuresti.org/",
       "crawl": {
         "loadedUrl": "https://lsebucuresti.org/",
-        "loadedTime": "2026-12-30T11:05:44.110Z",
+        "loadedTime": "2026-12-30T18:41:18.061Z",
         "referrerUrl": "https://lsebucuresti.org/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341777,7 +341777,7 @@
         ],
         "jsonLd": null,
         "headers": {
-          "age": "19687",
+          "age": "47021",
           "content-encoding": "gzip",
           "content-type": "text/html",
           "date": "Wed, 30 Dec 2026 05:37:37 GMT",
@@ -341785,8 +341785,8 @@
           "last-modified": "Fri, 20 Oct 2023 10:42:00 GMT",
           "server": "AmazonS3",
           "vary": "Accept-Encoding",
-          "via": "1.1 6e65633866cab274ed8ff7cd9e90659c.cloudfront.net (CloudFront)",
-          "x-amz-cf-id": "1DoMTlyfHzT2RF50PmSX4Zh468xpv5vnsfUbTLmzckmgYA2-8YMjRg==",
+          "via": "1.1 0374a8bfb91fe309192ac0599e725a5c.cloudfront.net (CloudFront)",
+          "x-amz-cf-id": "yS9FQyMxrbKOon0hDLx2F5271Pq9nxJCRytA1JGI8PYPcVoV00VtaQ==",
           "x-amz-cf-pop": "LAX50-P1",
           "x-amz-meta-userid": "93a2303a-c29d-4068-9b8a-80ccacebe515",
           "x-cache": "Hit from cloudfront",
@@ -341808,7 +341808,7 @@
       "url": "https://eestec.ro/",
       "crawl": {
         "loadedUrl": "https://eestec.ro/",
-        "loadedTime": "2026-12-30T11:05:45.406Z",
+        "loadedTime": "2026-12-30T18:41:18.844Z",
         "referrerUrl": "https://eestec.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341830,15 +341830,15 @@
           "content-encoding": "br",
           "content-length": "1550",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:45 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:18 GMT",
           "etag": "\"dd3ee4e40f05f89f2600e4499aa307a0a1ba086ffa6d905d96aaba946582c569-br\"",
           "last-modified": "Sun, 01 Nov 2026 10:02:23 GMT",
           "strict-transport-security": "max-age=31556926",
           "vary": "x-fh-requested-host, accept-encoding",
           "x-cache": "HIT",
           "x-cache-hits": "0",
-          "x-served-by": "cache-yyz-cyyz770041-YYZ",
-          "x-timer": "S1798628745.105336,VS0,VE1"
+          "x-served-by": "cache-lax-kwhp1940118-LAX",
+          "x-timer": "S1798656079.737728,VS0,VE2"
         }
       },
       "screenshotUrl": null,
@@ -341856,7 +341856,7 @@
       "url": "https://www.innovationlabs.ro/",
       "crawl": {
         "loadedUrl": "https://www.innovationlabs.ro/",
-        "loadedTime": "2026-12-30T11:05:46.833Z",
+        "loadedTime": "2026-12-30T18:41:20.805Z",
         "referrerUrl": "https://www.innovationlabs.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341875,7 +341875,7 @@
           "connection": "keep-alive",
           "content-encoding": "gzip",
           "content-type": "text/html",
-          "date": "Wed, 30 Dec 2026 11:02:35 GMT",
+          "date": "Wed, 30 Dec 2026 18:38:08 GMT",
           "etag": "W/\"6a7aed06-c9a\"",
           "last-modified": "Tue, 11 Aug 2026 09:36:06 GMT",
           "server": "nginx/1.14.0 (Ubuntu)",
@@ -341897,7 +341897,7 @@
       "url": "https://thebucharesthackathon.com/",
       "crawl": {
         "loadedUrl": "https://thebucharesthackathon.com/",
-        "loadedTime": "2026-12-30T11:05:47.439Z",
+        "loadedTime": "2026-12-30T18:41:22.894Z",
         "referrerUrl": "https://thebucharesthackathon.com/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341962,21 +341962,21 @@
           "content-encoding": "gzip",
           "content-length": "10644",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:47 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:22 GMT",
           "etag": "W/\"698c6c45-1192a\"",
-          "expires": "Wed, 30 Dec 2026 11:15:47 GMT",
+          "expires": "Wed, 30 Dec 2026 18:51:22 GMT",
           "last-modified": "Wed, 11 Feb 2026 11:47:17 GMT",
           "server": "GitHub.com",
           "vary": "Accept-Encoding",
           "via": "1.1 varnish",
           "x-cache": "MISS",
           "x-cache-hits": "0",
-          "x-fastly-request-id": "f3b2fef2349b6b7b27d19030e74fe272c54bed53",
+          "x-fastly-request-id": "ff0c53ec479e0bf901e68d187885b2fa5b4e39e2",
           "x-github-edge-region": "westus3",
-          "x-github-request-id": "3224:3D2FA2:B17AA:C7CC9:6B34E58A",
+          "x-github-request-id": "1A1A:199FD:12807B:151A2C:6B355051",
           "x-proxy-cache": "MISS",
-          "x-served-by": "cache-bur-kbur8200131-BUR",
-          "x-timer": "S1798628747.217092,VS0,VE104"
+          "x-served-by": "cache-bur-kbur8200161-BUR",
+          "x-timer": "S1798656082.059163,VS0,VE88"
         }
       },
       "screenshotUrl": null,
@@ -341994,7 +341994,7 @@
       "url": "https://www.spaceappschallenge.org/2026/",
       "crawl": {
         "loadedUrl": "https://www.spaceappschallenge.org/2026/",
-        "loadedTime": "2026-12-30T11:05:49.750Z",
+        "loadedTime": "2026-12-30T18:41:25.745Z",
         "referrerUrl": "https://www.spaceappschallenge.org/2026/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342026,14 +342026,14 @@
         "headers": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a72092517c89a5f0-LAX",
+          "cf-ray": "a7232db13a700426-YYZ",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:49 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:25 GMT",
           "link": "</_next/static/media/173b4e1ecbfe6c3b-s.p.bb4389f3.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6d205b44cc8ff5cb-s.p.4b6ba8b5.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/89c2c771ed51f5b8-s.p.62c6b13f.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/b8b552e8609c5636-s.p.25aba60b.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c76157874a2922f6-s.p.ffb25873.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/cc75fa3e14c3cd04-s.p.0164516d.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d03dd34c0ad8ced2-s.p.dc34d193.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ffa7ca14c228762d-s.p.3f59869a.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/chunks/84cc554577b25c37.css>; rel=preload; as=\"style\", </_next/static/chunks/4ea52d28df79d0b4.css>; rel=preload; as=\"style\", </_next/static/chunks/9dbc7db39af07986.css>; rel=preload; as=\"style\", </_next/static/chunks/afdaf9f515e96376.css>; rel=preload; as=\"style\", </_next/static/chunks/97d06f03a26fc9a4.css>; rel=preload; as=\"style\", </_next/static/chunks/16a33c90f4d5229d.css>; rel=preload; as=\"style\", </_next/static/chunks/3eed70fef4efa9e8.css>; rel=preload; as=\"style\", </_next/static/chunks/9959a25a0dbb9dba.css>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=d59D2vwFD8ny2xBSDY3NSWYTEz38y1s8lwz1HEBs16o%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1798628749\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=d59D2vwFD8ny2xBSDY3NSWYTEz38y1s8lwz1HEBs16o%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1798628749\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=LDu%2FTDq3qX25HEiGMW6IRXGoDu4ymgUPvOMVh7D75Cc%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1798656084\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=LDu%2FTDq3qX25HEiGMW6IRXGoDu4ymgUPvOMVh7D75Cc%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1798656084\"",
           "server": "cloudflare",
           "strict-transport-security": "max-age=2592000",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
@@ -342056,7 +342056,7 @@
       "url": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
       "crawl": {
         "loadedUrl": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
-        "loadedTime": "2026-12-30T11:05:50.536Z",
+        "loadedTime": "2026-12-30T18:41:26.022Z",
         "referrerUrl": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342088,14 +342088,14 @@
         "headers": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a72092582be1f085-DFW",
+          "cf-ray": "a7232db44ac9e265-ORD",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:50 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:25 GMT",
           "link": "</_next/static/media/173b4e1ecbfe6c3b-s.p.bb4389f3.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6d205b44cc8ff5cb-s.p.4b6ba8b5.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/89c2c771ed51f5b8-s.p.62c6b13f.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/b8b552e8609c5636-s.p.25aba60b.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c76157874a2922f6-s.p.ffb25873.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/cc75fa3e14c3cd04-s.p.0164516d.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d03dd34c0ad8ced2-s.p.dc34d193.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ffa7ca14c228762d-s.p.3f59869a.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/chunks/84cc554577b25c37.css>; rel=preload; as=\"style\", </_next/static/chunks/4ea52d28df79d0b4.css>; rel=preload; as=\"style\", </_next/static/chunks/9dbc7db39af07986.css>; rel=preload; as=\"style\", </_next/static/chunks/afdaf9f515e96376.css>; rel=preload; as=\"style\", </_next/static/chunks/97d06f03a26fc9a4.css>; rel=preload; as=\"style\", </_next/static/chunks/16a33c90f4d5229d.css>; rel=preload; as=\"style\", </_next/static/chunks/3eed70fef4efa9e8.css>; rel=preload; as=\"style\", </_next/static/chunks/9959a25a0dbb9dba.css>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=eb4%2BmLv0W0hFaoY83ZiM6nUU%2B3IxlUNWQoHj0SBlLxI%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1798628750\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=eb4%2BmLv0W0hFaoY83ZiM6nUU%2B3IxlUNWQoHj0SBlLxI%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1798628750\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=ZGC3RLjrtHCDoLX8AdI%2FFqve2%2BGvnpdRTpofxkCh5zk%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1798656085\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=ZGC3RLjrtHCDoLX8AdI%2FFqve2%2BGvnpdRTpofxkCh5zk%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1798656085\"",
           "server": "cloudflare",
           "strict-transport-security": "max-age=2592000",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
@@ -342118,7 +342118,7 @@
       "url": "https://polihack.osut.org/",
       "crawl": {
         "loadedUrl": "https://polihack.osut.org/",
-        "loadedTime": "2026-12-30T11:05:51.105Z",
+        "loadedTime": "2026-12-30T18:41:26.694Z",
         "referrerUrl": "https://polihack.osut.org/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342137,14 +342137,14 @@
           "access-control-allow-origin": "*",
           "alt-svc": "h3=\":443\"; ma=86400",
           "cache-control": "public, max-age=0, must-revalidate",
-          "cf-ray": "a720925cda42fb00-LAX",
+          "cf-ray": "a7232dbbfa63b81f-LAX",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:50 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:26 GMT",
           "link": "</assets/Logos/LogoRed.png>; rel=\"preload\"; as=image, </assets/MainBanner.gif>; rel=\"preload\"; as=image, </assets/Logos/LogoWhite.png>; rel=\"preload\"; as=image, </assets/Images/Networking3.jpg>; rel=\"preload\"; as=image, </assets/Images/Networking4.jpg>; rel=\"preload\"; as=image, </assets/Team/Irimiciuc_Cosmin.jpg>; rel=\"preload\"; as=image, </assets/Team/Ioana_Beldean.jpg>; rel=\"preload\"; as=image, </assets/Team/Muresan_Flavia.jpg>; rel=\"preload\"; as=image, </assets/Team/Grama_Silviu.jpg>; rel=\"preload\"; as=image, </assets/Team/Steavu_Irina.jpg>; rel=\"preload\"; as=image, </assets/Team/Teodoritu_Georgiana.jpg>; rel=\"preload\"; as=image, </assets/DocumentBanner.jpg>; rel=\"preload\"; as=image, </assets/Logos/UTCNWhite.png>; rel=\"preload\"; as=image, </assets/Logos/OSUTWhite.png>; rel=\"preload\"; as=image, </assets/LogoText.png>; rel=\"preload\"; as=image",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
           "referrer-policy": "strict-origin-when-cross-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AO5Q%2FYP40ZMQnS4OIoyCPUXSwZIBmDT4dWrL4hyAOnNmMhhhFT3yv42tqsuYJmV%2BbkG6pearzIzdStrBZ0Hnxp4b2kNrVwLSn1FRpIdgk%2FFpEYwioNDYqtMXqDXW3H1k88A4cDg%3D%3D\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AwXnjFluNzzPj43F%2F%2F32y1%2B%2FLL90tAdfuni%2FlDd30OLvNKYnNV93rRcWu77ePS56zyleE0gkVpg%2BUgsxOJYJVYr7g3fNyV5d%2FCUSxlpGA9J8w7qcgc4QIz3coT9TFJxvjcrA6Tg%3D%3D\"}]}",
           "server": "cloudflare",
           "server-timing": "earlyhints",
           "x-content-type-options": "nosniff"
@@ -342162,83 +342162,10 @@
       "title": "PoliHack"
     },
     {
-      "url": "https://hackathon.com/city/romania/bucharest",
-      "crawl": {
-        "loadedUrl": "https://www.hackathon.com/city/romania/bucharest",
-        "loadedTime": "2026-12-30T11:05:53.204Z",
-        "referrerUrl": "https://hackathon.com/city/romania/bucharest",
-        "httpStatusCode": 200,
-        "depth": 0,
-        "contentLengthBytes": 283264,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://www.hackathon.com/city/romania/bucharest",
-        "title": "Find & Organize Hackathons in Bucharest, Romania",
-        "description": "List of upcoming hackathons in Bucharest, Romania",
-        "author": null,
-        "keywords": "hackathon,event,country,Bucharest,Romania",
-        "languageCode": "en",
-        "openGraph": [
-          {
-            "property": "og:title",
-            "content": "Find & Organize Hackathons in Bucharest, Romania"
-          },
-          {
-            "property": "og:url",
-            "content": "https://hackathon.com/city"
-          },
-          {
-            "property": "og:image",
-            "content": "/assets/logo-hackathon-VUXCF66E.png"
-          },
-          {
-            "property": "og:description",
-            "content": "List of upcoming hackathons in Bucharest, Romania"
-          }
-        ],
-        "jsonLd": null,
-        "headers": {
-          "access-control-allow-origin": "https://hackathon.com",
-          "content-encoding": "gzip",
-          "content-security-policy": "base-uri 'self';connect-src 'self' https://stats.g.doubleclick.net https://analytics.google.com https://*.analytics.google.com https://maps.googleapis.com https://places.googleapis.com https://*.googletagmanager.com https://*.google-analytics.com;default-src 'self';font-src 'self' data: https://cdnjs.cloudflare.com https://*.gstatic.com;frame-ancestors 'self';frame-src 'self' https://*.cloudinary.com https://*.googletagmanager.com https://td.doubleclick.net/;img-src 'self' blob: data: https://*.amazonaws.com https://res.cloudinary.com https://cdn.evbuc.com https://img.evbuc.com https://evbdn.eventbrite.com https://www.facebook.com https://*.google.fr https://*.google.com https://*.googleapis.com https://maps.gstatic.com https://*.tinypic.com;media-src 'self' blob:;object-src 'none';script-src 'self' 'unsafe-inline' https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js https://cdnjs.cloudflare.com https://*.cloudinary.com https://connect.facebook.net https://maps.googleapis.com https://*.googletagmanager.com https://*.google-analytics.com https://cdn.jsdelivr.net https://hackathon.us2.list-manage.com;script-src-attr 'self' 'unsafe-inline';style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com https://*.googletagmanager.com https://cdn.jsdelivr.net;worker-src 'self' blob:;form-action 'self';upgrade-insecure-requests",
-          "content-type": "text/html; charset=utf-8",
-          "cross-origin-opener-policy": "same-origin",
-          "cross-origin-resource-policy": "same-origin",
-          "date": "Wed, 30 Dec 2026 11:05:52 GMT",
-          "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "origin-agent-cluster": "?1",
-          "referrer-policy": "no-referrer",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=BPm%2FyPpw98WahugfgOMS5WP%2BDVTzJsRekmaVdFZaV4c%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1798628752\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=BPm%2FyPpw98WahugfgOMS5WP%2BDVTzJsRekmaVdFZaV4c%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1798628752\"",
-          "server": "Heroku",
-          "strict-transport-security": "max-age=63072000; preload",
-          "vary": "Origin, Accept-Encoding",
-          "via": "2.0 heroku-router",
-          "x-content-type-options": "nosniff",
-          "x-dns-prefetch-control": "off",
-          "x-download-options": "noopen",
-          "x-frame-options": "SAMEORIGIN",
-          "x-permitted-cross-domain-policies": "none",
-          "x-xss-protection": "0"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Upcoming\n2026\n2025\n2024\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\nUpcoming hackathons in Bucharest, Romania \n2015\n2016\n2017\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026\nUpcoming\nThere is no upcoming hackathons found in \"Bucharest, Romania\"",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "Find & Organize Hackathons in Bucharest, Romania\n\n[](https://www.hackathon.com/)\n\nUpcoming202620252024202320222021202020192018201720162015\n\n# Upcoming hackathons in Bucharest, Romania\n\n*   [2015](https://www.hackathon.com/city/romania/bucharest/2015)\n*   [2016](https://www.hackathon.com/city/romania/bucharest/2016)\n*   [2017](https://www.hackathon.com/city/romania/bucharest/2017)\n*   [2018](https://www.hackathon.com/city/romania/bucharest/2018)\n*   [2019](https://www.hackathon.com/city/romania/bucharest/2019)\n*   [2020](https://www.hackathon.com/city/romania/bucharest/2020)\n*   [2021](https://www.hackathon.com/city/romania/bucharest/2021)\n*   [2022](https://www.hackathon.com/city/romania/bucharest/2022)\n*   [2023](https://www.hackathon.com/city/romania/bucharest/2023)\n*   [2024](https://www.hackathon.com/city/romania/bucharest/2024)\n*   [2025](https://www.hackathon.com/city/romania/bucharest/2025)\n*   [2026](https://www.hackathon.com/city/romania/bucharest/2026)\n*   [Upcoming](https://www.hackathon.com/city/romania/bucharest)\n\nThere is no upcoming hackathons found in \"**Bucharest, Romania**\"",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Find & Organize Hackathons in Bucharest, Romania"
-    },
-    {
       "url": "https://lablab.ai/event",
       "crawl": {
         "loadedUrl": "https://starfieldlabs.ai/ai-hackathons?utm_source=lablab&utm_medium=redirect",
-        "loadedTime": "2026-12-30T11:05:53.792Z",
+        "loadedTime": "2026-12-30T18:41:29.070Z",
         "referrerUrl": "https://lablab.ai/event",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342451,21 +342378,21 @@
           "alt-svc": "h3=\":443\"; ma=86400",
           "cache-control": "public, max-age=0, s-maxage=86400, stale-if-error=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a7209266adfad8d9-YYZ",
+          "cf-ray": "a7232dc36ae403d6-DFW",
           "content-encoding": "br",
           "content-security-policy": "default-src 'self'; script-src 'self' 'sha256-sg5SZFzxiLxdVUxscHlSjzQa+xmJYjjIM/Z3US2pqZs=' 'sha256-ZvXPFrguYsaEELj+Ni7jqzcWymrnyoDVlzGibKhSeO0=' 'sha256-7mu4H06fwDCjmnxxr/xNHyuQC6pLTHr4M2E4jXw5WZs=' 'sha256-Sty3H+2WwJBO12JwKw3iZmccRcVT5mnFWo1M0K6WLVo=' 'sha256-QAlSewaQLi/NPCznjAZSyvQ72heD0VdxmNDDkZeCxgc=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-FwFL/Vp0ngg975IeisNRkp4wtyTeSrTZR4C/cCg87rU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://images.starfieldlabs.ai https://storage.googleapis.com/starfield-labs-prod-events-host/variants/ https://storage.googleapis.com/starfield-labs-prod-content-covers/checked/ https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/; media-src 'self' https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/ https://images.starfieldlabs.ai/site/; font-src 'self'; connect-src 'self' https://storage.googleapis.com/starfield-labs-prod-identity/incoming/ https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://storage.googleapis.com/starfield-labs-prod-team-files/incoming/ https://storage.googleapis.com/starfield-labs-prod-judging/incoming/ https://storage.googleapis.com/starfield-labs-prod-events-host/incoming/ https://storage.googleapis.com/starfield-labs-prod-content-covers/incoming/; worker-src starfieldlabs.ai/sw.js starfieldlabs.ai/_next/static/; frame-src https://www.youtube-nocookie.com; frame-ancestors 'none'; form-action 'self'; base-uri 'none'",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:52 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:27 GMT",
           "link": "</_next/static/media/archivo_latin_wdth_normal-s.p.1h4hl0m83hjjz.woff2?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </icons/lablab-logo.png>; rel=preload; as=\"image\", </_next/static/chunks/15xbep7s414k3.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\", </_next/static/chunks/10eib1h0kuqrq.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\", </_next/static/chunks/2hj-f513ghutr.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\", </_next/static/chunks/1ijcf3w62oq7f.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\", </_next/static/chunks/30t5kdv8bkvy5.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\", </_next/static/chunks/069dfjmvgx9u5.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
           "permissions-policy": "accelerometer=(), browsing-topics=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), hid=(), magnetometer=(), microphone=(), midi=(), payment=(), serial=(), usb=()",
           "referrer-policy": "strict-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=2RQrsTDVhsK5RtiFVc8Nw3hI1g8dBR8WoMtefzEwVFMbfRV%2FkNBbynSMT547xelchwQPmtAjYl8Sap7u4EWLN7Ulzyi5tZK4ws1jXwW0Ywn27mqC%2FaEqUl%2BRfbMWskOVU%2FQ%3D\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ySDu73oVQUMgh1pWDI2MwvXVOh961W1Jq2T%2FCuxPBtJI0%2B1Ye5oSgFmk8UDzBXoO3Pk7bDwx1rGtsUYi83w2LJ%2F6R8R%2FfnpunEEe81kH9lEVV%2Finb%2BS31m08CwLPwYhsFo0%3D\"}]}",
           "server": "cloudflare",
           "strict-transport-security": "max-age=31536000; includeSubDomains",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
           "via": "1.1 google",
-          "x-cloud-trace-context": "fe3a81b0288d017827a90225a509e4e9",
+          "x-cloud-trace-context": "55c98a8d3e699ee9014b37a45f291580",
           "x-content-type-options": "nosniff",
           "x-robots-tag": "index, follow"
         }
@@ -342482,10 +342409,83 @@
       "title": "AI hackathons | Starfield Labs"
     },
     {
+      "url": "https://hackathon.com/city/romania/bucharest",
+      "crawl": {
+        "loadedUrl": "https://www.hackathon.com/city/romania/bucharest",
+        "loadedTime": "2026-12-30T18:41:30.315Z",
+        "referrerUrl": "https://hackathon.com/city/romania/bucharest",
+        "httpStatusCode": 200,
+        "depth": 0,
+        "contentLengthBytes": 283264,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://www.hackathon.com/city/romania/bucharest",
+        "title": "Find & Organize Hackathons in Bucharest, Romania",
+        "description": "List of upcoming hackathons in Bucharest, Romania",
+        "author": null,
+        "keywords": "hackathon,event,country,Bucharest,Romania",
+        "languageCode": "en",
+        "openGraph": [
+          {
+            "property": "og:title",
+            "content": "Find & Organize Hackathons in Bucharest, Romania"
+          },
+          {
+            "property": "og:url",
+            "content": "https://hackathon.com/city"
+          },
+          {
+            "property": "og:image",
+            "content": "/assets/logo-hackathon-VUXCF66E.png"
+          },
+          {
+            "property": "og:description",
+            "content": "List of upcoming hackathons in Bucharest, Romania"
+          }
+        ],
+        "jsonLd": null,
+        "headers": {
+          "access-control-allow-origin": "https://hackathon.com",
+          "content-encoding": "gzip",
+          "content-security-policy": "base-uri 'self';connect-src 'self' https://stats.g.doubleclick.net https://analytics.google.com https://*.analytics.google.com https://maps.googleapis.com https://places.googleapis.com https://*.googletagmanager.com https://*.google-analytics.com;default-src 'self';font-src 'self' data: https://cdnjs.cloudflare.com https://*.gstatic.com;frame-ancestors 'self';frame-src 'self' https://*.cloudinary.com https://*.googletagmanager.com https://td.doubleclick.net/;img-src 'self' blob: data: https://*.amazonaws.com https://res.cloudinary.com https://cdn.evbuc.com https://img.evbuc.com https://evbdn.eventbrite.com https://www.facebook.com https://*.google.fr https://*.google.com https://*.googleapis.com https://maps.gstatic.com https://*.tinypic.com;media-src 'self' blob:;object-src 'none';script-src 'self' 'unsafe-inline' https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js https://cdnjs.cloudflare.com https://*.cloudinary.com https://connect.facebook.net https://maps.googleapis.com https://*.googletagmanager.com https://*.google-analytics.com https://cdn.jsdelivr.net https://hackathon.us2.list-manage.com;script-src-attr 'self' 'unsafe-inline';style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com https://*.googletagmanager.com https://cdn.jsdelivr.net;worker-src 'self' blob:;form-action 'self';upgrade-insecure-requests",
+          "content-type": "text/html; charset=utf-8",
+          "cross-origin-opener-policy": "same-origin",
+          "cross-origin-resource-policy": "same-origin",
+          "date": "Wed, 30 Dec 2026 18:41:28 GMT",
+          "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+          "origin-agent-cluster": "?1",
+          "referrer-policy": "no-referrer",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=7meB8WUfPDHepvnQpChBfTz4XVls4Nx6KTDHssSw8ts%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1798656088\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=7meB8WUfPDHepvnQpChBfTz4XVls4Nx6KTDHssSw8ts%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1798656088\"",
+          "server": "Heroku",
+          "strict-transport-security": "max-age=63072000; preload",
+          "vary": "Origin, Accept-Encoding",
+          "via": "2.0 heroku-router",
+          "x-content-type-options": "nosniff",
+          "x-dns-prefetch-control": "off",
+          "x-download-options": "noopen",
+          "x-frame-options": "SAMEORIGIN",
+          "x-permitted-cross-domain-policies": "none",
+          "x-xss-protection": "0"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Upcoming\n2026\n2025\n2024\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\nUpcoming hackathons in Bucharest, Romania \n2015\n2016\n2017\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026\nUpcoming\nThere is no upcoming hackathons found in \"Bucharest, Romania\"",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "Find & Organize Hackathons in Bucharest, Romania\n\n[](https://www.hackathon.com/)\n\nUpcoming202620252024202320222021202020192018201720162015\n\n# Upcoming hackathons in Bucharest, Romania\n\n*   [2015](https://www.hackathon.com/city/romania/bucharest/2015)\n*   [2016](https://www.hackathon.com/city/romania/bucharest/2016)\n*   [2017](https://www.hackathon.com/city/romania/bucharest/2017)\n*   [2018](https://www.hackathon.com/city/romania/bucharest/2018)\n*   [2019](https://www.hackathon.com/city/romania/bucharest/2019)\n*   [2020](https://www.hackathon.com/city/romania/bucharest/2020)\n*   [2021](https://www.hackathon.com/city/romania/bucharest/2021)\n*   [2022](https://www.hackathon.com/city/romania/bucharest/2022)\n*   [2023](https://www.hackathon.com/city/romania/bucharest/2023)\n*   [2024](https://www.hackathon.com/city/romania/bucharest/2024)\n*   [2025](https://www.hackathon.com/city/romania/bucharest/2025)\n*   [2026](https://www.hackathon.com/city/romania/bucharest/2026)\n*   [Upcoming](https://www.hackathon.com/city/romania/bucharest)\n\nThere is no upcoming hackathons found in \"**Bucharest, Romania**\"",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "Find & Organize Hackathons in Bucharest, Romania"
+    },
+    {
       "url": "https://asmi.ro/Departamente",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Departamente",
-        "loadedTime": "2026-12-30T11:05:54.428Z",
+        "loadedTime": "2026-12-30T18:41:30.980Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342503,14 +342503,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a720926edb145179-ORD",
+          "cf-ray": "a7232dd2a87b8189-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:54 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:30 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=YGcFz83ZWqppc53lkI42%2BguIPSkvLP4pdj6CK4WqV1%2BPg7341OsP9jpGfEDTJm18s5RKhQNdmdesj9%2BTWzmJLnA9Yhwbd6Y8QdVnOTA9Hic5ICrQGcA3FEeu\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=QUCcG%2FNmGSYTuHvwk7JNEVAIDaJzFSsLuIIxtqSQBygf2N5Pt8SjEkpv6nu%2BuU3vIo9ZGhoM0du9nd6NlEtiEWil5999mk0THRCnMgU2FHMauaB8r%2BPYT%2FVg\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=416",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=29,cfOrigin;dur=576",
           "vary": "accept-encoding"
         }
       },
@@ -342529,7 +342529,7 @@
       "url": "https://asmi.ro/Studenti",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Studenti",
-        "loadedTime": "2026-12-30T11:05:55.599Z",
+        "loadedTime": "2026-12-30T18:41:32.480Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342547,14 +342547,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a72092763f56d942-LAX",
+          "cf-ray": "a7232ddd4d730d73-ATL",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:55 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:32 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=9o9keSl7f4q3kyPiwzvzltt5n4R%2BKNJFXp23rr0%2BFmN2DEehYXSjSw7%2BW3KhfM%2FtdZAwLQyVQM4wwLh0e4EFMfQOM5V9SwQgXHyYZCO3L0KPGYmfGRFSBi19\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2BKMnJcC3In3VwhYMp%2BKTp%2Fy4aqvKcZlJhTxpNLFRgJDjYLjR%2Fq2ONHdkXpzB9N6KQDlviuA5U8yW8HewgxfJ6hkkzQf3dk0vPbQSdThWuHxgLfkM2nnhnLGe\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=13,cfOrigin;dur=565",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=17,cfOrigin;dur=411",
           "vary": "accept-encoding"
         }
       },
@@ -342570,54 +342570,10 @@
       "title": "Studenti - ASMI"
     },
     {
-      "url": "https://asmi.ro/Practica",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Practica",
-        "loadedTime": "2026-12-30T11:05:57.413Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 200,
-        "depth": 1,
-        "contentLengthBytes": 159836,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Practica",
-        "title": "Practica - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a720927d5d8cc4e6-LAX",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:57 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Gkk8YpFEJhxWB2OveGE3r%2BS0FS2H7saItaaCjfM5NM%2FN8y%2BWWSSkUEw4LDfo7Mtchzsz5aqf6omnkHmfKXuMj93Qseqy%2FuM16N7wwq4fsptoVYhBZQouMi0%2B\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=15,cfOrigin;dur=950",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Practica - ASMI\nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x)",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Practica - ASMI\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Practica - ASMI"
-    },
-    {
       "url": "https://asmi.ro/Elevi",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Elevi",
-        "loadedTime": "2026-12-30T11:05:59.475Z",
+        "loadedTime": "2026-12-30T18:41:34.098Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342635,14 +342591,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a720928ddde2fc36-ORD",
+          "cf-ray": "a7232de8aabf74d7-DFW",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:59 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:34 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=aivIuPBAJ1RO0VxBIEbGexq6kdpx1KuYoziypX3wBR1d7uiJNqCyorCW6GXd85CYdnOW%2FFH%2F35LQRbAp%2B9zecUnqKVf3ZrdO2QOAXNgbbOmiNb7bgW88Opyr\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=2Uei7cexyUGO%2FOmlqTOxl8jrSSl%2FcBh%2FrcFrSReKGfp1LMTlf2cGZdO33Ds9wCUtjW6bvtEBntCPh3DMHFDFK%2Bu4Fmaox24QCX3lyFMoGV2zBDLv3N4sPuR4\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=9,cfOrigin;dur=374",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=507",
           "vary": "accept-encoding"
         }
       },
@@ -342658,10 +342614,54 @@
       "title": "Elevi - ASMI"
     },
     {
+      "url": "https://asmi.ro/Practica",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/Practica",
+        "loadedTime": "2026-12-30T18:41:35.146Z",
+        "referrerUrl": "https://asmi.ro/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentLengthBytes": 159848,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/Practica",
+        "title": "Practica - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a7232de7eaefd8a6-LAX",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 30 Dec 2026 18:41:34 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=pjc3MaLYVnXJtsoPqKx2J70QmyFnzQvO1COCbXBAW2EU8U51SGSs0E%2Fa2kZLRt17pTT2WxhA2GzmeQ2ms4ZdyszryXB5ts4jiHIu3Pa%2FnidsvUn9ZtPnQK%2F%2B\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=27,cfOrigin;dur=802",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Practica - ASMI\nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x)",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# Practica - ASMI\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "Practica - ASMI"
+    },
+    {
       "url": "https://asmi.ro/Proiecte",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Proiecte",
-        "loadedTime": "2026-12-30T11:06:00.118Z",
+        "loadedTime": "2026-12-30T18:41:35.727Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342679,14 +342679,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a7209295a92a3f2a-ORD",
+          "cf-ray": "a7232df188771ebe-YYZ",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:06:00 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:35 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=MpKwthCb40ZYmj02jd4v1CKCHtn1nkZSQx1%2BGXbT%2Fztq2H38n1OnQ4dl2Al90Fu7ZFwLaV%2BvUWKa4UTb6MYFhgocuji7a%2FBXNcMCDlcytevAbBMeWlz7nV4J\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=QblDN6tZd0hY8WJUChhQ%2B1Om3lGU%2Bzr%2BySWgl1rAkKa7dgqwd3aXEuVHnVwaU2q98BragXZaDw3uHzve5%2FT6FKjmtJKXnPrfRFmg8Raq3I9Gzj4yhmEuNPEa\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=11,cfOrigin;dur=127",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=19,cfOrigin;dur=392",
           "vary": "accept-encoding"
         }
       },
@@ -342705,7 +342705,7 @@
       "url": "https://asmi.ro/CalendarASMI",
       "crawl": {
         "loadedUrl": "https://asmi.ro/CalendarASMI",
-        "loadedTime": "2026-12-30T11:06:00.947Z",
+        "loadedTime": "2026-12-30T18:41:36.345Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342723,14 +342723,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a7209299abd029ab-LAX",
+          "cf-ray": "a7232df7e96e5b4c-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:06:00 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:36 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=EEIxM%2BY11kr7pJGNcOVsMJifaI6mHh7fml4J0ubtfCw93JIlg%2BLD0O%2Boga5WGqBPhiutSGEL63GZgVIa8PIPHus4RvCmaLWKys65L3ck7WhCydHnk1ZljDz4\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NjW7eYdbQP%2FOU8eFpGCRq0hELVVrMiCBuw%2FV3I9mR3dr6IGLDO5zB6MCMcgGdHVG6Q9mQLr%2BsqlrEKlZRN7%2BAkAZvUJSUDvsoy9NA2UlSNPxlACiSS2hm61e\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=18,cfOrigin;dur=236",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=21,cfOrigin;dur=191",
           "vary": "accept-encoding"
         }
       },
@@ -342749,7 +342749,7 @@
       "url": "https://asmi.ro/Galerie",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Galerie",
-        "loadedTime": "2026-12-30T11:06:01.611Z",
+        "loadedTime": "2026-12-30T18:41:36.730Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342767,14 +342767,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a720929c4850654e-DFW",
+          "cf-ray": "a7232df8ee1f483f-ATL",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:06:01 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:36 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=uZ9NNlI%2B5hTECZUqp6K%2BxtQaHEQJz%2FvpPYZY%2FN45WNqCuoX4ITkt6roMRCNln8onuSCP41ryxfQbhFue%2BTjKOh5mSSrCygmb2BAa4r5q994VToB8Y%2BCn70jw\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=snpZt%2BIaCoWY7BYkuLAHDauzjHIraPkH%2B8V3saLFmF%2BxOgy8H8qKKgXh1RyxQzmBJ5KZn2yhGFsnmISU2LfyTCTMpzdwIup%2FbrEKDGU%2BDGebi%2BrPplXNIsPp\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=9,cfOrigin;dur=516",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=30,cfOrigin;dur=386",
           "vary": "accept-encoding"
         }
       },
@@ -342793,7 +342793,7 @@
       "url": "https://asmi.ro/ButonulRosu",
       "crawl": {
         "loadedUrl": "https://asmi.ro/ButonulRosu",
-        "loadedTime": "2026-12-30T11:06:02.474Z",
+        "loadedTime": "2026-12-30T18:41:38.513Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342811,14 +342811,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a72092a00b9f1134-ORD",
+          "cf-ray": "a7232dfedc7cce98-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:06:02 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:38 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6yqTZatSJE4uKmGu9EJ1foMVxtMtzmVfeiidZTLsr21yP4dRbCcNvDwj%2FpFgH2DoiwRvrolfBCBKtpTlXMeR%2BfhYRcktGeHqV1845G1TatEEylPpvvEQqHzx\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=a%2BfHtW2L9%2B%2B5PGtjCZgwwfda%2B2GSOUzE%2B9JzviW2T19bI5S%2B0%2B8MgUQFckxj%2B2LME9detrK98DyiHigQwe1B9yu5Gqor0iwlgrM9rtSy7tF0a2hcK1sfUmEj\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=31,cfOrigin;dur=397",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=35,cfOrigin;dur=1343",
           "vary": "accept-encoding"
         }
       },
@@ -342837,7 +342837,7 @@
       "url": "https://asmi.ro/scss",
       "crawl": {
         "loadedUrl": "https://asmi.ro/scss",
-        "loadedTime": "2026-12-30T11:06:03.366Z",
+        "loadedTime": "2026-12-30T18:41:40.288Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342855,14 +342855,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a72092a8cdbaa708-LAX",
+          "cf-ray": "a7232e0e6d313786-YYZ",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:06:03 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:39 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=fRUnCB4mhnqUuF7q%2Bp0unP7W3jjztsRpRzGkf3RJFI1m0afFmjA20eEfdaeRMoeOeE5k4QAginnX2OWEUlvrwLauJW2P46T2pzHaXHnaERJFpj56o4I3c%2Buk\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=CxVqwcLk7d%2FcyvJcv27dfsuBFM86XNhzCt5hed%2BkmkRKutxx90vfR9CtUe83B83k0V%2Bnq8s1%2FSa4RO%2ByMAhx6WhSsZ8zKvt8Y3v3%2BUzF1AuixBSzwCeUvtwg\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=13,cfOrigin;dur=239",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=21,cfOrigin;dur=124",
           "vary": "accept-encoding"
         }
       },
@@ -342881,11 +342881,11 @@
       "url": "https://asmi.ro/bugs",
       "crawl": {
         "loadedUrl": "https://docs.google.com/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/viewform",
-        "loadedTime": "2026-12-30T11:06:03.712Z",
+        "loadedTime": "2026-12-30T18:41:40.778Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
-        "contentLengthBytes": 102314,
+        "contentLengthBytes": 102388,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
@@ -342938,24 +342938,24 @@
           "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
           "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
           "content-encoding": "gzip",
-          "content-security-policy": "require-trusted-types-for 'script';report-uri https://csp.withgoogle.com/csp/docs-tt, base-uri 'self';object-src 'none';report-uri https://csp.withgoogle.com/csp/forms/prod;script-src 'nonce-jVJbhZooWZeb7uMiMC9N3g' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
+          "content-security-policy": "require-trusted-types-for 'script';report-uri https://csp.withgoogle.com/csp/docs-tt, base-uri 'self';object-src 'none';report-uri https://csp.withgoogle.com/csp/forms/prod;script-src 'nonce-CI3Fe1-eVaKJlC7dDkfmAw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
           "content-security-policy-report-only": "report-uri https://csp.withgoogle.com/csp/forms/prod;frame-ancestors 'none'",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:06:03 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:39 GMT",
           "document-policy": "include-js-call-stacks-in-crash-reports",
           "expires": "Mon, 01 Jan 1990 00:00:00 GMT",
           "p3p": "CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"",
           "pragma": "no-cache",
           "referrer-policy": "strict-origin-when-cross-origin",
-          "reporting-endpoints": "default=\"/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/web-reports?bl=apps-forms.freebird_20261215.07_p3&app=27&clss=1&os=9&context=eJwVzHlcDngeB_Cnp-f5fShJh1Q6n0SHdN9PrpIsMnI8nbqe7lRPJUeMdhjnaJLRMGOFSePemMLMiLXDzBiZbbBmTc2QJSM6lQ6q_ewf79fn83p9D53HNn0SlaRyjEpyVlcl-WKCSmJlqJLcNFFJNtirJM4uKkn5DJUk10sl-TVRJXlOY9UqiRmlNqokRdTWq5IMUVGfSrKNfomJlLTQG8eX0hE6-123tI46W3qk_XTcvU96lrQ_6JPqUndWv3SQNu8akG6nkVuDUvHToDSqcVCaSLsNh6T7yOrokHQqyaNHpHqkIxmVGtJTi1HpK4pcPypNoNgqLW01Od2UanuQxXZt7SlU-kxbu4J--1Qpe0JjzyplBnTAL0h2hAo-DZIV08qM2bJV5GY5R-ZHO8LmyMpoz1_myPaT88a5Mk_aMzNYtp9O5gXLztOSomCZipxqgmUe9KIuWNZNZzLmyWqpsX6e7D_0Z-s8WRe5eYfK_Mh2XajMnQYyw2SSrDCZrtECmRFVmS6QLVlWKVdR4aVK-UYy7qmUT6GvO7-QX6dN4dXyD-lq-5fyn-lr6xPy69S3-LR8mLIfnpEX0l-Sz8kjqGTWK_kOyvnmlbyIrv3zlfwHehHZLu-mZUO6IpJ26OuJMqr7Sk_UU16dnlhHDy7piT9o2gs94UpjTMYLU7p-WF_cIlsnA-FIoyGGAvMMxZJaQ6Gi8quG4hgF-hqJLlqWZCRiKPR3YxFOkesnigQqOzVRHKCsYyaigHY3m4h91GY5SfTQsdFJ4hRNtDUVlrT8nKmIJdmPpmIc-X1hJmZT5y5z0U8hZZPFIrq_wEI8pKM3LMRJKntgKQ5Q529WopdONFuJs_TfGGsh22wtxlKfto0You8v24ifaVuLrSil5dMVIpaC5ytEGMVvU4g0itmpEMnUfUch3lDhzwqxnhrp3yT7l0JoNyrEGMomDQWNKMQ8MgiyE2b0YL2daKLNG-zEVtpUbCc-oOiNdiKe7p6aIp5Qwe0pYgsd-dhe1FBts724QulTpoo8Mpc5CAU9lDuIFhLjHcR4CjZwEGGURXmk_tVBZNPU5w5iBjVIAsU7m0ARfCZQLCTN-UBRRE4XAoUrbaIPaOdXgaKUHr-vFK0UVhEk3qOIG7OEiuJvzBZpVN82R9wk44JgYUGztwSLMAoyCRHzaI3LPHGpJFRcox1VoaKMdhbOF3vJ58x8MZM8y54IPzq9r1Wcp_UdreJ9WrjwuVhGTy89Fy_ojPpPUUuDVX8KreN_iseRL8QzWhv9QmykJ4Ntoo1OGbwUF2iT-0uxhTrSXwqf1HYxk5ZadoiV9DdlhzhOq1d2iHwqy-wUBrWdwowGbLqExLZLjKZ0CaR2iWXnu8VTZY94Rb7neoSS3i59LbQjXovhml4hP98r_Gf0iVk0nxbTCoohDa2lzfTh_3X0id1UPtQnPiWnh2-EK32i7BcHye2nfuFH6Q39Io8SHrFTQWu_KKbgtwNiIWVgUGgoeNygWEgO-e-EG1268E5co-JDw6KEFF8OCyfSqRsWhnTn7rC4S8cmj4hT9OOtEdFI8wdGxBIyDJHAnDK2SpBDR3slOEmugxL4Ut0xLdRT0rAWdgZIUUoOG7ThRtWHZDhHP4aNwR1KyxyL1dQ2NBadpBmrg_VU4a-Dw7SxWAd_peI9OthC6uc6yKIdn-iilBpu6-IXmuo5DtNp6iiTDKaNhxn1Oo7HOzrwfDyOUOUDfVRRZ4c--mnQZgJGyf_OBPS6GuCimwGu0l53AxygDREGKKHgJAOEUftPBugl_wNGmEkdZ4zRS-0ZEzFM-dYm2EDtJ03QRwMekyDxnITlC0wRS4nnTJFKKSFmWE1O68zgQQ4p5nCh_kvmGKUHT8zxB6nfmCOTwrInYzGFW1lgJYVOskSjhSW-tbPEP2gk1RLaaZbY62aFCopvsYKaPGusMeG8NT5ossYuWiqzQSRpFDYoop3tNiilrf62-Ii2DjHpsK4C1bTXUIEKOjlDgRp6s12Bt9Q0YocWKkubgv106d4UXKFaqT2uUPtde_RRzgN7FNCGr6ZiM92_MxXN9JlmGipp-51p-JhO3JuGGkpyc0A6rXJ3QDJVbHXE5_RwryP-oE-qHHGItlxxxG6K-9URSbS81xFRpDfkCEPaHeWEMvoyxwl_p_9qnLCo2glL6fJTJ9RT-TsnfEZ_9XFG2xxndNJ3Vc64RQnu07HPxwUHqT_UBdVTZuAipR-agdXU7-GKd_RG7Ya3ZP7EDQqa_NYNdtRv4o4RuufhjibKrXBHEfXXu2OU1C_ckUWnX7vju353_EitJh54SU2eHnhMXV4eGKBVLR5IoTg_T6jp-hpPHHzfE4dJedsLIdTy1AsDb70geeeFFXreiKHx-t4wJhcvb3hQRLY3oqltnze6aOFp7lHwb94Io2_sfHCdDtn74BjVaHxgedwHdtR20wedNEfLF6G0TscXm8jByReupBPuC30qjPBFMZme9IUV5Zz3RQGpL_oikyZf9oUNvX7ti0GqHPFFFdnZ-2GCux8mkk6gHwwoZ54fCilzlR_yaMlqP6joyxN-GPPMDyHdfqh87YfnEn-005kgf9RSeYY_jpPnZn8EkKbDH1e7_PEdPYgOQCsdiQ1ANY1PDIAxLa0KgIo0dwPQ0B2ACwsCcZnmZwZiEd04GYjbVHcxEPXk1RSIEPKVKOExUYkAumGrxC3akaxEGY0WKCErVMLmvhL2ZPy7EmYU06pEMnnKgxBI9ycHoZnOuQbhIqUHBUGyIghymtWhQggpe1WYS22pkeihNcWRaDgdifs0eiESRl9FIqAhEpt_icR2GtcbCeeJUShXRMHFNwoedJbGrY2CAWUfj4KGtL6Jgg5Z3IqCgoY6oiDrjELee9EoIef4aLhR2fvRqKBND6OxhQyNY2BKSUExSKN8WkcbB2MQPzkWJ9SxuEyqtFik0a6NsfiMpv8rFp50wTQOAzRMM53jEEIx0-OQSGYxcbCl7zVxaKDUe3FIexWHbBqasApSg1XourIKfRRuE49l9HZuPHSD43F_TTyaqX9tPLAuHnPL4zGftj6ORynVdcajnoodElBCr4IS0ENG5QmYTMu_SEAsfd6RgKN0sScBV-h7n0Q00MG8RByml78nopsePUnEU9q2PwkfkWNbEtxpzqxkhNKaBckoJt3wZBiR73vJmEXPliajnT6OSManFPQsGXNJqzsZoJrBZFykg4lqHKWm3Wo8JotjatjR8ftqnKJzr9SopcWv1VhGTiIFAZSzOAUFpEpJQSz1p6bgHbXcTMFz-qElBQ1Uq5-Kf1CtdSqu0su4VLylOk0qrpH1vlQkN6Uil-TVaRhHK03TEUunnNPxd1o6Ox0radGxdETQwZp0HKb519KxmEL_wzk9kmXgGX1tnYFrFOaagXD6974MNJHVwQzYU8nhDGwjG-9MOJFrRia8yaw8E1a0gMJpBUXTasqnuppM1NONxkzIbbOgQ_qZWTCmNcNZaNbJxhP62CUbYaezEU7_DFiNH2h3dA7K6OukHFwjrYEcgJQjOVhEW0dzsIuW6-Uiliom5eIwlVrm4hMqts1FCcm9cqFLvYtyIVuci-rluaihgIRczCbVBd5T3M1cpFDdT7n4lg428x-pdfOQSSuW5SGOKgvz8MtHeXhAy0vzEE2H7DQ4SucWarAjUoM9dHmdBvWUs0GDIjqzTwOt6xqAov7QIMYoH4m0f1c-PqeQj_KxgEzL8mFDJfvz8SG9URRAaleAOucCfEMmRwqgoEdVBXhK0m8LAAoML8SOO4XYQy3aRWilxShCBIX1FGHsqbXQp4d31uIRGY4b8_ntew_FhMaB5mot8zErM1LWhubmr1YoEvPyClxSWQtmpOanpCRl5KvjPdw8fNw93L1nuPnG53n-D7fdrqQ&build-label=apps-forms.freebird_20261215.07_p3&imp-sid=CODwlaT--pgDFeWZSwcdHSMwyQ&is-cached-offline=false&wcrumsspbp=true\"",
+          "reporting-endpoints": "default=\"/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/web-reports?bl=apps-forms.freebird_20261215.07_p3&app=27&clss=1&os=9&context=eJwVzHtcDfb_B_DT6ZzPi5KUpItuJ9FF6X49uZXUkMnldNXtdL-eSiGm75jrtNS0tfkJi7n_YoVtmq-NDcu-mNnXspGRSVdKiur3-v3xfLxej8fr_Xjr9Fj3S1SS2jEqyUldleSLCSqJpaFKcsVYJVlnp5I4OasklS4qSZ6nSvJ7okrylMaqVRJTSr2pkhRTe59KMkTF_SrJFsoJi5RsoFsxkZJWeuXwXDpCJ3_olTZSd-sL6QAdcuuXniTt9_ulutSbNSAdpI07Xku30si1Qam4PiiNujkoTaSdhkPSKrI8MCSdRvLoEake6UhGpYb0eMqotIMi145KEyi2TktbTY5XpNruNGWrtvZUKn-irV1Nf3yilD2isSeVMgP61DdQtp8KPwmUldLKjDmyVTTNYq7MhbaFzpVV0K535sr2kNP6eTIP2jUrSLaHjuYHyU7TkuIgmYoc64Nk7vSsMUjWSycy5ssa6GbTfNl_6Z-2-bIecvUKkfmSzZoQmRtJs0JlOqQ7MUw2kepMwmRLltXKVVR0rla-noxe1Mqn0tfdX8gv0Ybww_IP6LvOL-W_0NdWR-SXqH_xcfkwZd87IS-id5JPySOobHaHfBvlftMhL6aL33fIf6JnkZ3yXooa0hWraJu-nqigxq_0RBPlN-qJNXT3nJ74iyye6Qk7GmM8XpjQpX364hrZOBoIBxoNNhSYbyiWNBgKFVV-ZygOUoDPRNFDy5ImihgK-dNIhFPk2kkigbIOGotC2nnfWFRRu8Vk8YIOjk4Wx2iSjYmwoOWnTEQsya6aiHHk-4WpmEPdO8zEAAVXmItFdCdsirhHBy5PEUdpy10LUU7df1iKPjpy31KcpL9jrIRso5UYS_3a1mKIfjxvLX6hLa02opyWz1CIWApaoBChFL9FIdIoZrtCJFPvDYV4RUW_KMRaukm_kew_CqF9UyHGUDZpKHBEIeaTQaCtMKW7a21FC21cZys204ZSW_E-Ra-3FfF0-9hU8YgKf54qNtH-j-xEPTXctxMXKH3qNJFPZjJ7oaB7cnvRSmK8vRhPQQb2IpSyKJ_Uv9uLbJr21F64ULMkQLy1DhBBJwLEQtKcDhDF5HgmQMykDfQ-bf8qQJTTw_eUoo1CqwPFuxRxebZQUfzlOSKNmtrniitkVBgkptCcTUEilAKNg8V8Wu08X5wrCxEXaVtdiKig7UULxG7yPrFAzCKPikfCl45XtYnTtLarTbxHCxc-Fcvo8bmn4hmdUP8jGmiw7h-hdegf8TDymXhCJdHPxHp6NNgu2umYwXNxhja4PRebqCv9ufBO7RSzaKlFl1hJ_6PsEocoZ2WXKKCKzG5h0NAtTOm1dY-Q2PSI0ZQegdQesex0r3isfCE6yOfUC6GkN0tfCu2Il2K4vk_IT_cJP5d-MZsW0GJaQTGkoRLaSB_8v65-sZMqh_rFJ-R475WYSR8rB0QNuV4fEL6U3jwg8inhATsVtg2IUgp681ospAwMCg0FjRsUC8m-4K1wpXNn3oqLVLp3WJSR4sth4Ug6jcPCkG7cHha36aD5iDhGV6-NiJu04PWIWEKGwRKYUcZmCXLpQJ8ER2nmoAQ-1HhQC02UNKyF7f5SlJP9Om240uG9Mpyiq6FjcIPSMscih9qHxqKbNGN1sJaq_XSwj9aX6uBfVLpLB5tI_VQHWbTtY12UU_PPurhF0zzGYQZNG2WSwfTxMKU-h_F4S58-HY_9VHtXH3XU3aWPARq0noBR8rsxAX0zDXDW1QDf0W43A3xK6yIMUEZBSQYIpbbrBuggv08nYhZ1nTBCH3VmTMIwFVgZYx11HjVGP712nwyJx2QsDzNBLCWeMkEqpQSbIocc15jCnexTzOBMA-fMMEp3H5nhL8p6ZQYNhWabYzGFW07BSgqZbIGbUyzwra0F_k0jqRbQTrPAbldLVFN8qyXU5FFvhQmnrfB-ixV20FKZNSKpRGGNDbS90xrltNnPBh_S5iEm7dNV4DDtNlSgmo66KFBPr7Yq8IZaRmzRShVpU7GHzv06FReoQWqHC9R52w79lHvXDoW07qtp2Eh3bkzDffpMMx21tPXGdHxER36djnpKcrVHOq1ys0cyVW92wOd0b7cD_qKP6xywlzZdcMBOivvdAUkU3eeAeNIbcoAh7YxyRAV9meuI_6W_NY5YdNgRS-n8Y0c0UeVbR3xG__J2QvtcJ3TTD3VOuEYJbjNQ5e2MGhoIccbhqS44S-l7XZBDA-4z8ZZeqV3xhsweuUJB5m9cYUsDxm4YoV_d3dBCedVuKKaBJjeMkvqZG7Lo-Es3_DDghqvUZuyO59Ti4Y6H1OPpjte0qtUdKRTn6wE1XVrtgZr3PLCPlr70gPJnTwRT62NPvH7jCclbT6zQ80IMjdf3ghE5e3rBnSKyvRBN7VVe6KGFx3lHQX94IZS-sfXGJdpr542DVK_xhsUhb9hS-xVvdNNcLR-E0BodH2wgG0cfTCedcB_oU1GED0rJ5KgPLCn3tA8Kyfy8D6zp5UsfDFLtiA_qyNbOFxPcfDGJdAJ8YUC5831RRJmrfJFPS3J8oaIvj_hizBNfBPf6ovalL55K_NBJJwL90ECVGX44RB4b_eBPmi4_3I32Rxvtj_XHYRqf6A8jWlrnDxVpbvujudcfZ8ICcJ4WZAZgEV0-GoCfqfFsAJrIsyUAweQjUcJ9khL-dNlGiWu0LVmJChotVEJWpIT1HSXsyOhPJUwppk2JZPKQByKA7pgH4j6dmhmIs5QeGAjJikDIaXaXCsGk7FNhHrWnRuIFrS6NRPPxSNyh0TORmPhVJPybI7HxViS20ri-SDhNikKlIgrOPlFwp5M0riQKBpR9KAoa0vomCjo05VoUFDTUFQVZdxTy341GGTnFR8OVbmVE43eqeC8a1bThXjQ2ka5RDAwoNjAGiVRAa2j9YAzizWNxRB2L86RKi0Ua7Vgfi89oxn9i4UFnTOLwmoZpllMcgilmRhwSyTQmDjb0oyYOzZT6axzSOuKQTUMTVkFqsAo9F1ahn8Kt47GM3syLh25QPO6sjsd9GiiJB9bEY15lPBbQ5ofxKKfG7ng0Ual9AsqoIzABL2hiZQLMafkXCYilz7sScIDOvkjABfrROxHNVJOfiH30_M9E9NKDR4l4TFv2JOFDcmhPghvNnZ2MEFodloxS0gpPxlhyfjcZXvRkaTI66YOIZOyiwCfJmEdavckA1Q8m4yzVJKpxgFp2qvGQjA6qYU6H7qhxjE51qNFAi1-qsYwcRQr8KXdxCgpJlZKCWBpITcFbSr-cgtYrKXhKP7WmoJka9FPxb2qwSsV39DwuFW-oUZOKi2RVlYrkllTkkfxwGsbREpN0rKA6p3QcpaVz0rGSFh1MRwTV1KdjHy24mI7FFPJf7vRAloEn9LVVBi5S6MwMhNNvVRloIcuaDNhR2b4MbCEjr0xY0MyMTHiRaWUmLCmMwmkFRVMOFdDF-kz8RJdvZkJukwUd0s_MghGtHs7CfZ1sPKKPnLMRejwb4fS9fw5-op3Ruaigr5NycZGUI7lYRJtHc7GD3tHLQwRVT87DPiq3yMPHVGqThzKSe-ZBl_oW5UG2OA-Hl-ehnvwT8jCHVGfyEEtxV_KQQo3X8_At1dznP1Lr5iOTVizLRxzVFuXj1of5uEvLy_MRTXttNThApxZqsC1Sg110fo0GTZS7ToNiOlGlgdYlDUBRf2kQM7EAibRnRwE-p-APCxBGJhUFsKayPQX4gF4pCiG1LUSjUyG-IeP9hVDQg7pCPCbpt4UABYQXYduNIuyiVu1itNFiFCOCvn-nGNdJ50kx9Cn0RTFGK0sgqyrB2GMl0Kd7N0rwgAx1x_y9_7d7YsLV4ZoCszErM1JKQvIKchSKxPz8QudU1kKX1IKUlKSMAnW8u6u7t5u7m5eLq098vsf_ARp0sho&build-label=apps-forms.freebird_20261215.07_p3&imp-sid=CM25-I7k-5gDFQycRAcdi4EmEQ&is-cached-offline=false&wcrumsspbp=true\"",
           "server": "GSE",
           "x-content-type-options": "nosniff",
           "x-robots-tag": "noindex, nofollow, nosnippet",
           "x-xss-protection": "1; mode=block",
           "set-cookie": [
-            "S=spreadsheet_forms=xuSkQQ7ZYhxjOpvrcH1MxOwlYorhmYK8M0GpRE1siME; Domain=.docs.google.com; Expires=Wed, 30-Dec-2026 12:06:03 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
-            "COMPASS=spreadsheet_forms=CjIACWuJVyyMhmxVnX3rROZRpPi9FGien5_iB7gHPXbPC1i7QTAyoZfJipAUi_fbOgnb1BCr59PZBho0AAlriVf47sVvRxtiBMt8PP-PHHyMCuj6M1--a8oy8uK-HRrRZdxJboyKSZlpaVminHwyuA==; Domain=.docs.google.com; Expires=Wed, 30-Dec-2026 12:06:03 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
-            "NID=CukBCAESmwEBktb8T8u27eylnjrsF1BcCqq75nueVLtFn5taKq46vjlfhX-B1PgIvlTIiWZ-cRCvYZyaON15_cUxNV03qUDnqqw8xu0y9A9s2Nm0fGx04WJqLGKqr8yaQBMTw7y8UxeRN4PkZqWVabZ6Z5m30Hesvi1xVbTBM8r9K57S8AL6wsmHCOqvnWMEcmPdOQjFPAtNpfp5HusvXoN9MSgBMkUBRtaOHx2VhdVVwa8L-6j68VckMhZs9bAPm4fBiqUcUJC5ry5mSKq7KB9hisC1ftPm6u78COSy1AoinI9NNcS7fAYrxgY; expires=Thu, 01-Jul-2027 11:06:03 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none"
+            "S=spreadsheet_forms=Jt54uyAIBQk25SHxv7SU0m_IWDPLQ_373Ukay-2CrSo; Domain=.docs.google.com; Expires=Wed, 30-Dec-2026 19:41:39 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
+            "COMPASS=spreadsheet_forms=CjIACWuJVyVMiBL26uyRNJbkpOu7Iq7unD0XzKRBaW8POI0FC9xSCeMZHW4E57VIit9g7BDzvNXZBho0AAlriVf5TJ7liRGqRqMLZemamREWGj1Za_41uoKHk92-RFR0v8A1C_3Qvsgznq0uLaIh6A==; Domain=.docs.google.com; Expires=Wed, 30-Dec-2026 19:41:39 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
+            "NID=CuYBCAESmAEBktb8T9L3gWSwGajbYvyosQPwWCHpGbcOiS9MqDMow91a4WsKO8NrOAAUnNz9IgwdlFzHk-N-NdHs-43oF7_JBzMl7FEyyGOUSU9UQOyk7UY3uj5GILxY7CMaiBtnfRw3ppl5wMQlShtEbdehbWITYQR6i3LbCeE3jH-EIKn6UAT0McPP_MJIV6Su9fD-q6q6dbuRwFmVVSgBMkUBRtaOH3J0i-RKctV_Q0n_yCHhQo1CuxGOoIV_06JzGGydMr6X8ff4fBgM114uHjjHcGwNdIPHZ69JFyOcAGrjD4qKywQ; expires=Thu, 01-Jul-2027 18:41:38 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none"
           ]
         }
       },
@@ -342974,11 +342974,11 @@
       "url": "https://asmi.ro/cdn-cgi/l/email-protection",
       "crawl": {
         "loadedUrl": "https://asmi.ro/cdn-cgi/l/email-protection",
-        "loadedTime": "2026-12-30T11:06:04.477Z",
+        "loadedTime": "2026-12-30T18:41:40.933Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 404,
         "depth": 1,
-        "contentLengthBytes": 4702,
+        "contentLengthBytes": 4705,
         "contentType": "text/html"
       },
       "metadata": {
@@ -342991,14 +342991,14 @@
         "jsonLd": null,
         "headers": {
           "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-          "cf-ray": "a72092b00ea4c365-ORD",
+          "cf-ray": "a7232e163c4b1ad1-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html",
-          "date": "Wed, 30 Dec 2026 11:06:04 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:40 GMT",
           "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
           "referrer-policy": "same-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wcupj66EIJL%2BKAnWwTc6Vre1TLmF57JohaeGT7bZQ9xGXjFBfa0Ag6akHgnxU81dtHyVQbPMDtFyyzAZUX2nXKGftDA5PVE8LbuHMgF2mgMf8HR4DJ253byk\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=EDvg5I3FNShwpymWqcRa36OQxNCE3qaebGJoTs9SbtX8bn83DVCT28nHL8loHvlMxDhT4Izcra%2BbXfW%2BnQPCnCtbRY1sFgS%2F2r4q3oVprG%2BPpEIUly6CnOpx\"}]}",
           "server": "cloudflare",
           "x-frame-options": "DENY, SAMEORIGIN"
         }
@@ -343015,54 +343015,10 @@
       "title": "Email Protection | Cloudflare"
     },
     {
-      "url": "https://asmi.ro/Articole",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Articole",
-        "loadedTime": "2026-12-30T11:06:10.138Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 200,
-        "depth": 1,
-        "contentLengthBytes": 4438228,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Articole",
-        "title": "Articole - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a72092742e17143e-DFW",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:56 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Cc%2FIkZyPYEYc5dEUZfFQXM02e3vb19U3GjHD2rF%2B7AII0bhEJ81Wk6iCaZlpOLf9ykOGBcwFH8X5CwQdzGB8XS17O8U5T5bxhZZDI06z8pL644%2FPsxatWeuL\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=11,cfOrigin;dur=1425",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Articole - ASMI\nAcum sunt publicate 51 articole \nAfi\u0219eaz\u0103 c\u00e2te articole \nDecont transport \u00een comun 2026-2027\nInforma\u021bii despre decontul la transportul \u00een comun 2026-2027.\n03 December 2026 \nCite\u0219te mai mult \n\u00censcrierea la Nivelul II al modulului psihopedagogic\nInforma\u021bii despre \u00eenscrierea la Nivelul II al modulului psihopedagogic\n19 November 2026 \nCite\u0219te mai mult \nPractica \u00een anul universitar 2026-2027\nInforma\u021bii despre practic\u0103 \u00een anul universitar 2026-2027.\n04 November 2026 \nCite\u0219te mai mult \nBurse studen\u021be\u0219ti 2026-2027\nInforma\u021bii despre burse studen\u021be\u0219ti \u00een anul universitar 2026-2027\n03 November 2026 \nCite\u0219te mai mult \n\u00censcrierea \u00een an \u0219i plata taxelor de \u0219colarizare - 2026\nInforma\u021bii despre plata taxei de \u0219colarizare \u0219i fi\u0219a de \u00eenscriere \u00een an, 2026 - 2027.\n23 October 2026 \nCite\u0219te mai mult \nBurse PPC 2026\nPPC Rom\u00e2nia va oferi 4 burse studen\u021bilor din an terminal de la FMI.\n20 October 2026 \nCite\u0219te mai mult \nROSPIN Satellite Data Processing Masterclass - de la date satelitare la propriul proiect\nROSPIN Satellite Data Processing Masterclass revine cu edi\u021bia a III-a\n11 October 2026 \nCite\u0219te mai mult \n\u00censcrierea la disciplinele facultative, anul universitar 2026-2027\nInforma\u021bii despre \u00eenscrierea la disciplinele facultative \u00een anul universitar 2026-2027, semestrul I.\n09 October 2026 \nCite\u0219te mai mult \n\u00censcrieri la modulul psihopedagogic \u00een anul universitar 2026-2027\nInforma\u021bii despre \u00eenscrierea la modulul psihopedagogic \u00een anul universitar 2026-2027.\n09 October 2026 \nCite\u0219te mai mult \nAfi\u0219eaz\u0103 c\u00e2te articole",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Articole - ASMI\n\nAcum sunt publicate 51 articole\n\nAfi\u0219eaz\u0103 c\u00e2te articole\n\n[\n\n##### Decont transport \u00een comun 2026-2027\n\nInforma\u021bii despre decontul la transportul \u00een comun 2026-2027.\n\n03 December 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/decont-transport-2026)\n\n[\n\n##### \u00censcrierea la Nivelul II al modulului psihopedagogic\n\nInforma\u021bii despre \u00eenscrierea la Nivelul II al modulului psihopedagogic\n\n19 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/psihopedagogic-nivel-ii)\n\n[\n\n##### Practica \u00een anul universitar 2026-2027\n\nInforma\u021bii despre practic\u0103 \u00een anul universitar 2026-2027.\n\n04 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/practica-2026)\n\n[\n\n##### Burse studen\u021be\u0219ti 2026-2027\n\nInforma\u021bii despre burse studen\u021be\u0219ti \u00een anul universitar 2026-2027\n\n03 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/burse-2026)\n\n[\n\n##### \u00censcrierea \u00een an \u0219i plata taxelor de \u0219colarizare - 2026\n\nInforma\u021bii despre plata taxei de \u0219colarizare \u0219i fi\u0219a de \u00eenscriere \u00een an, 2026 - 2027.\n\n23 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/inscriere-si-taxe-2026)\n\n[\n\n##### Burse PPC 2026\n\nPPC Rom\u00e2nia va oferi 4 burse studen\u021bilor din an terminal de la FMI.\n\n20 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/burse-ppc-2026)\n\n[\n\n##### ROSPIN Satellite Data Processing Masterclass - de la date satelitare la propriul proiect\n\nROSPIN Satellite Data Processing Masterclass revine cu edi\u021bia a III-a\n\n11 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/inscrieri-rospin-2026)\n\n[\n\n##### \u00censcrierea la disciplinele facultative, anul universitar 2026-2027\n\nInforma\u021bii despre \u00eenscrierea la disciplinele facultative \u00een anul universitar 2026-2027, semestrul I.\n\n09 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/facultative-2026)\n\n[\n\n##### \u00censcrieri la modulul psihopedagogic \u00een anul universitar 2026-2027\n\nInforma\u021bii despre \u00eenscrierea la modulul psihopedagogic \u00een anul universitar 2026-2027.\n\n09 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/modul-psihopedagogic-2026)\n\nAfi\u0219eaz\u0103 c\u00e2te articole",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Articole - ASMI"
-    },
-    {
       "url": "https://asmi.ro/Articole/google-hackaton",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Articole/google-hackaton",
-        "loadedTime": "2026-12-30T11:06:17.577Z",
+        "loadedTime": "2026-12-30T18:41:53.419Z",
         "referrerUrl": "https://asmi.ro/Articole/google-hackaton",
         "httpStatusCode": 200,
         "depth": 0,
@@ -343080,14 +343036,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a72092231b04cc3a-ORD",
+          "cf-ray": "a7232d731cd3689d-CMH",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Wed, 30 Dec 2026 11:05:42 GMT",
+          "date": "Wed, 30 Dec 2026 18:41:15 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=4U9T5aK3Ln2mPPs9geCHKh59RYKemYqcLR7OLOERgdJzf1rNfQ24QUjCrdLY0S6xw0CAl8wXney0F%2BIl%2Fei7sFiHt%2Bi5UixUeLe5rLba1wy6SXFNzBTlmYSI\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=M0ZlgJ5RA1s4Jb90gVGtZ5KG82UUIniinecZv1mpDtrVZCJ%2BDDScV%2BzktOvw818N6aJkJOgJ0jV9FxYXdHArOwmLRLisDTulSkPhosNkkl%2BBWYyXXq0v59zN\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=25,cfOrigin;dur=775",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=18,cfOrigin;dur=1026",
           "vary": "accept-encoding"
         }
       },
