@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:27:55.007059+00:00",
+  "updated_at": "2026-12-31T19:00:03.117965+00:00",
   "items": [
     {
       "title": "",
@@ -341703,7 +341703,7 @@
       "url": "https://asmi.ro/",
       "crawl": {
         "loadedUrl": "https://asmi.ro/",
-        "loadedTime": "2026-12-31T11:27:27.457Z",
+        "loadedTime": "2026-12-31T18:59:04.374Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341721,14 +341721,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728ef60cae11141-ORD",
+          "cf-ray": "a72b84ecec9cd806-CMH",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:27 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:04 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=00M4FmktnzKLu2vWgdZ%2Bb%2BsrHxjM8PVHEBr4ImsD6tUj3qTeOAOMKghy1B8qACSBiO5YDwgl8sklGgjROwPXQJrxW4m3LKMqBFIjikV%2FUok7CO4Nz1Za5dQ6\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wlWPfWc%2FucleOsIDumf53jV3cduTZBUVBIzWtjX8of6uTIjtPkFYtOuFdGT2d81soqdzqFUAYPEJMZeVmo43dH6LGJTmXwOY3N06lPGYeHF3FCC6qwJSCLiO\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=31,cfOrigin;dur=409",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=15,cfOrigin;dur=424",
           "vary": "accept-encoding"
         }
       },
@@ -341747,7 +341747,7 @@
       "url": "https://lsebucuresti.org/",
       "crawl": {
         "loadedUrl": "https://lsebucuresti.org/",
-        "loadedTime": "2026-12-31T11:27:29.180Z",
+        "loadedTime": "2026-12-31T18:59:06.140Z",
         "referrerUrl": "https://lsebucuresti.org/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341777,6 +341777,7 @@
         ],
         "jsonLd": null,
         "headers": {
+          "age": "27097",
           "content-encoding": "gzip",
           "content-type": "text/html",
           "date": "Thu, 31 Dec 2026 11:27:30 GMT",
@@ -341784,11 +341785,11 @@
           "last-modified": "Fri, 20 Oct 2023 10:42:00 GMT",
           "server": "AmazonS3",
           "vary": "Accept-Encoding",
-          "via": "1.1 1cdb7e62dbe23ca814debe590e8e6e08.cloudfront.net (CloudFront)",
-          "x-amz-cf-id": "iaJVq4cMa44ZzwaR6bJ6nT9mIc9n3FEADw2JNGFUtPg2QJ-4K_4Isw==",
+          "via": "1.1 ff70d2ed51497e957e0d0413c2211f6a.cloudfront.net (CloudFront)",
+          "x-amz-cf-id": "W07D0JSeBybrhCvX5fjJQHRnon6JKE7_pHpEKjTelGHt3mfHF1beqQ==",
           "x-amz-cf-pop": "ORD56-P2",
           "x-amz-meta-userid": "93a2303a-c29d-4068-9b8a-80ccacebe515",
-          "x-cache": "Miss from cloudfront",
+          "x-cache": "Hit from cloudfront",
           "x-powered-by": "genezio"
         }
       },
@@ -341807,7 +341808,7 @@
       "url": "https://eestec.ro/",
       "crawl": {
         "loadedUrl": "https://eestec.ro/",
-        "loadedTime": "2026-12-31T11:27:30.086Z",
+        "loadedTime": "2026-12-31T18:59:06.772Z",
         "referrerUrl": "https://eestec.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341829,15 +341830,15 @@
           "content-encoding": "br",
           "content-length": "1550",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:30 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:06 GMT",
           "etag": "\"dd3ee4e40f05f89f2600e4499aa307a0a1ba086ffa6d905d96aaba946582c569-br\"",
           "last-modified": "Sun, 01 Nov 2026 10:02:23 GMT",
           "strict-transport-security": "max-age=31556926",
           "vary": "x-fh-requested-host, accept-encoding",
-          "x-cache": "MISS",
+          "x-cache": "HIT",
           "x-cache-hits": "0",
-          "x-served-by": "cache-dfw-kdal2120042-DFW",
-          "x-timer": "S1798716450.939970,VS0,VE121"
+          "x-served-by": "cache-bur-kbur8200158-BUR",
+          "x-timer": "S1798743547.674962,VS0,VE1"
         }
       },
       "screenshotUrl": null,
@@ -341852,10 +341853,54 @@
       "title": "EESTEC Bucure\u0219ti"
     },
     {
+      "url": "https://asmi.ro/Articole/google-hackaton",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/Articole/google-hackaton",
+        "loadedTime": "2026-12-31T18:59:07.040Z",
+        "referrerUrl": "https://asmi.ro/Articole/google-hackaton",
+        "httpStatusCode": 200,
+        "depth": 0,
+        "contentLengthBytes": 1005034,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/Articole/google-hackaton",
+        "title": "24 Hours of Google - Hackathon - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a72b84ed4bf60d0e-LAX",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Thu, 31 Dec 2026 18:59:05 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=iuRZIBon2wW54%2BTb6DR4U2evsRpagCrLOYAIS0XYD4oMHVrUif8dURM2GBPW8jxzG8%2B7dgXYgon2fojXYdpMvXt9HZQsIXWmZiNcs%2FnLPfAmUCca5X7SgemK\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=27,cfOrigin;dur=1345",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "24 Hours of Google - Hackathon\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person 24 Hours of Google Hackathon!\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\nThe Challenge (should you choose to accept it!): Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\nHealth\nSafety\nAccessibility\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\ud83d\udcc5 Date: 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\ud83d\udccd Venue: Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\nWanna Join?\nWho: Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\nHow: Teams of 3 - register via the \"Register\" button by 23:59 Sunday, April 19th 2026 EEST. Don\u2019t forget to include CVs for all team members!\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\nReady to hack? Register now!",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# 24 Hours of Google - Hackathon\n\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person\u00a0**24 Hours of Google**\u00a0**Hackathon**!\n\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\n\n**The Challenge (should you choose to accept it!):** Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\n\n*   Health\n*   Safety\n*   Accessibility\n\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\n\ud83d\udcc5\u00a0**Date:** 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\n\ud83d\udccd\u00a0**Venue:** Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\n\n**Wanna Join?**\n\n*   **Who:** Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\n*   **How:** Teams of 3 - register via the \"[Register](https://rsvp.withgoogle.com/events/24-hours-of-google-hackathon-2026)\" button by\u00a0**23:59 Sunday, April 19th 2026 EEST**. Don\u2019t forget to include CVs for all team members!\n\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\n\nReady to hack? Register now!",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "24 Hours of Google - Hackathon - ASMI"
+    },
+    {
       "url": "https://www.innovationlabs.ro/",
       "crawl": {
         "loadedUrl": "https://www.innovationlabs.ro/",
-        "loadedTime": "2026-12-31T11:27:31.361Z",
+        "loadedTime": "2026-12-31T18:59:08.018Z",
         "referrerUrl": "https://www.innovationlabs.ro/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341874,7 +341919,7 @@
           "connection": "keep-alive",
           "content-encoding": "gzip",
           "content-type": "text/html",
-          "date": "Thu, 31 Dec 2026 11:24:19 GMT",
+          "date": "Thu, 31 Dec 2026 18:55:55 GMT",
           "etag": "W/\"6a7aed06-c9a\"",
           "last-modified": "Tue, 11 Aug 2026 09:36:06 GMT",
           "server": "nginx/1.14.0 (Ubuntu)",
@@ -341896,7 +341941,7 @@
       "url": "https://thebucharesthackathon.com/",
       "crawl": {
         "loadedUrl": "https://thebucharesthackathon.com/",
-        "loadedTime": "2026-12-31T11:27:32.061Z",
+        "loadedTime": "2026-12-31T18:59:08.785Z",
         "referrerUrl": "https://thebucharesthackathon.com/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -341961,21 +342006,21 @@
           "content-encoding": "gzip",
           "content-length": "10644",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:31 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:08 GMT",
           "etag": "W/\"698c6c45-1192a\"",
-          "expires": "Thu, 31 Dec 2026 11:37:31 GMT",
+          "expires": "Thu, 31 Dec 2026 19:09:08 GMT",
           "last-modified": "Wed, 11 Feb 2026 11:47:17 GMT",
           "server": "GitHub.com",
           "vary": "Accept-Encoding",
           "via": "1.1 varnish",
           "x-cache": "MISS",
           "x-cache-hits": "0",
-          "x-fastly-request-id": "1afb15fdbe1ae064658f919685073a95bca1a7e6",
+          "x-fastly-request-id": "8a9f2dbcb24ca3db99c5700b8e023bd0502e9b39",
           "x-github-edge-region": "iad",
-          "x-github-request-id": "96F4:B2ADE:F6BE23:134B2B2:6B363C23",
+          "x-github-request-id": "4788:5B07B:2A06F4F:2F344A1:6B36A5FC",
           "x-proxy-cache": "MISS",
-          "x-served-by": "cache-chi-kmdw8640070-CHI",
-          "x-timer": "S1798716452.842943,VS0,VE125"
+          "x-served-by": "cache-chi-klot8100109-CHI",
+          "x-timer": "S1798743548.422269,VS0,VE53"
         }
       },
       "screenshotUrl": null,
@@ -341993,11 +342038,11 @@
       "url": "https://www.spaceappschallenge.org/2026/",
       "crawl": {
         "loadedUrl": "https://www.spaceappschallenge.org/2026/",
-        "loadedTime": "2026-12-31T11:27:34.234Z",
+        "loadedTime": "2026-12-31T18:59:09.480Z",
         "referrerUrl": "https://www.spaceappschallenge.org/2026/",
         "httpStatusCode": 200,
         "depth": 0,
-        "contentLengthBytes": 84914,
+        "contentLengthBytes": 85197,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
@@ -342025,14 +342070,14 @@
         "headers": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728ef8abac4f60e-ORD",
+          "cf-ray": "a72b850a1b61b165-ORD",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:33 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:08 GMT",
           "link": "</_next/static/media/173b4e1ecbfe6c3b-s.p.bb4389f3.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6d205b44cc8ff5cb-s.p.4b6ba8b5.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/89c2c771ed51f5b8-s.p.62c6b13f.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/b8b552e8609c5636-s.p.25aba60b.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c76157874a2922f6-s.p.ffb25873.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/cc75fa3e14c3cd04-s.p.0164516d.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d03dd34c0ad8ced2-s.p.dc34d193.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ffa7ca14c228762d-s.p.3f59869a.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/chunks/84cc554577b25c37.css>; rel=preload; as=\"style\", </_next/static/chunks/4ea52d28df79d0b4.css>; rel=preload; as=\"style\", </_next/static/chunks/9dbc7db39af07986.css>; rel=preload; as=\"style\", </_next/static/chunks/afdaf9f515e96376.css>; rel=preload; as=\"style\", </_next/static/chunks/97d06f03a26fc9a4.css>; rel=preload; as=\"style\", </_next/static/chunks/16a33c90f4d5229d.css>; rel=preload; as=\"style\", </_next/static/chunks/3eed70fef4efa9e8.css>; rel=preload; as=\"style\", </_next/static/chunks/9959a25a0dbb9dba.css>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=pfhvG36afWREUUwK4N0FEMiztNyJ6m7C26KERXHjiNg%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1798716453\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=pfhvG36afWREUUwK4N0FEMiztNyJ6m7C26KERXHjiNg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1798716453\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=ahUVjFskCPgQendsjjvRTXe3gt7SjASPHlL3zG3gNEE%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1798743548\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=ahUVjFskCPgQendsjjvRTXe3gt7SjASPHlL3zG3gNEE%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1798743548\"",
           "server": "cloudflare",
           "strict-transport-security": "max-age=2592000",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
@@ -342055,7 +342100,7 @@
       "url": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
       "crawl": {
         "loadedUrl": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
-        "loadedTime": "2026-12-31T11:27:35.502Z",
+        "loadedTime": "2026-12-31T18:59:10.718Z",
         "referrerUrl": "https://www.spaceappschallenge.org/2026/locations/bucharest/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342087,14 +342132,14 @@
         "headers": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728ef92a9a0eff2-DFW",
+          "cf-ray": "a72b8512f8302abd-LAX",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:35 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:10 GMT",
           "link": "</_next/static/media/173b4e1ecbfe6c3b-s.p.bb4389f3.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6d205b44cc8ff5cb-s.p.4b6ba8b5.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/89c2c771ed51f5b8-s.p.62c6b13f.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/b8b552e8609c5636-s.p.25aba60b.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c76157874a2922f6-s.p.ffb25873.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/cc75fa3e14c3cd04-s.p.0164516d.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d03dd34c0ad8ced2-s.p.dc34d193.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ffa7ca14c228762d-s.p.3f59869a.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/chunks/84cc554577b25c37.css>; rel=preload; as=\"style\", </_next/static/chunks/4ea52d28df79d0b4.css>; rel=preload; as=\"style\", </_next/static/chunks/9dbc7db39af07986.css>; rel=preload; as=\"style\", </_next/static/chunks/afdaf9f515e96376.css>; rel=preload; as=\"style\", </_next/static/chunks/97d06f03a26fc9a4.css>; rel=preload; as=\"style\", </_next/static/chunks/16a33c90f4d5229d.css>; rel=preload; as=\"style\", </_next/static/chunks/3eed70fef4efa9e8.css>; rel=preload; as=\"style\", </_next/static/chunks/9959a25a0dbb9dba.css>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=ySNm%2BNE162e0qdz%2B72B4gsAg%2BTBwPEh6RuuEfLaR0R4%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1798716454\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=ySNm%2BNE162e0qdz%2B72B4gsAg%2BTBwPEh6RuuEfLaR0R4%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1798716454\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=FCKdvB5xl1PWah8%2BIflX9oxddaCgL2Z5J4x7dfWLOfU%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1798743550\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=FCKdvB5xl1PWah8%2BIflX9oxddaCgL2Z5J4x7dfWLOfU%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1798743550\"",
           "server": "cloudflare",
           "strict-transport-security": "max-age=2592000",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
@@ -342117,7 +342162,7 @@
       "url": "https://polihack.osut.org/",
       "crawl": {
         "loadedUrl": "https://polihack.osut.org/",
-        "loadedTime": "2026-12-31T11:27:37.045Z",
+        "loadedTime": "2026-12-31T18:59:10.723Z",
         "referrerUrl": "https://polihack.osut.org/",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342136,14 +342181,13 @@
           "access-control-allow-origin": "*",
           "alt-svc": "h3=\":443\"; ma=86400",
           "cache-control": "public, max-age=0, must-revalidate",
-          "cf-ray": "a728ef9c6f93efe5-ORD",
+          "cf-ray": "a72b851638fcb800-LAX",
           "content-encoding": "br",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:36 GMT",
-          "link": "</assets/Logos/LogoRed.png>; rel=\"preload\"; as=image, </assets/MainBanner.gif>; rel=\"preload\"; as=image, </assets/Logos/LogoWhite.png>; rel=\"preload\"; as=image, </assets/Images/Networking3.jpg>; rel=\"preload\"; as=image, </assets/Images/Networking4.jpg>; rel=\"preload\"; as=image, </assets/Team/Irimiciuc_Cosmin.jpg>; rel=\"preload\"; as=image, </assets/Team/Ioana_Beldean.jpg>; rel=\"preload\"; as=image, </assets/Team/Muresan_Flavia.jpg>; rel=\"preload\"; as=image, </assets/Team/Grama_Silviu.jpg>; rel=\"preload\"; as=image, </assets/Team/Steavu_Irina.jpg>; rel=\"preload\"; as=image, </assets/Team/Teodoritu_Georgiana.jpg>; rel=\"preload\"; as=image, </assets/DocumentBanner.jpg>; rel=\"preload\"; as=image, </assets/Logos/UTCNWhite.png>; rel=\"preload\"; as=image, </assets/Logos/OSUTWhite.png>; rel=\"preload\"; as=image, </assets/LogoText.png>; rel=\"preload\"; as=image",
+          "date": "Thu, 31 Dec 2026 18:59:10 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
           "referrer-policy": "strict-origin-when-cross-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AwIIWSSNeZAy5IH2%2BITzOK2lalA4ZaKz0D%2FdKNCFsPltwgoTnRdmV4UKQUqbDukqgghe2FS31XcCS3aR%2FstNaSRKw0%2BsVMzbfOCOSrfPMY4Jf0q4j2PB1mMHpaEVpia39ZWkDeg%3D%3D\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3At45%2B3efkAkXMWsClA4A%2FvMfGQqgG6po7CLquDMR9X0Y5vqlD27QzHoUOEYEbFV1xTnYAp0YQfTNeCI48lVO7K8kdluKp%2BpiZzyd9hEqUeJBAaBrJIayErxHa5TOS9dR2ID4l%2Bg%3D%3D\"}]}",
           "server": "cloudflare",
           "x-content-type-options": "nosniff"
         }
@@ -342163,7 +342207,7 @@
       "url": "https://lablab.ai/event",
       "crawl": {
         "loadedUrl": "https://starfieldlabs.ai/ai-hackathons?utm_source=lablab&utm_medium=redirect",
-        "loadedTime": "2026-12-31T11:27:37.770Z",
+        "loadedTime": "2026-12-31T18:59:13.135Z",
         "referrerUrl": "https://lablab.ai/event",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342376,21 +342420,21 @@
           "alt-svc": "h3=\":443\"; ma=86400",
           "cache-control": "public, max-age=0, s-maxage=86400, stale-if-error=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728efa07f7d3787-LAX",
+          "cf-ray": "a72b8520e845b083-ORD",
           "content-encoding": "br",
           "content-security-policy": "default-src 'self'; script-src 'self' 'sha256-sg5SZFzxiLxdVUxscHlSjzQa+xmJYjjIM/Z3US2pqZs=' 'sha256-ZvXPFrguYsaEELj+Ni7jqzcWymrnyoDVlzGibKhSeO0=' 'sha256-7mu4H06fwDCjmnxxr/xNHyuQC6pLTHr4M2E4jXw5WZs=' 'sha256-Sty3H+2WwJBO12JwKw3iZmccRcVT5mnFWo1M0K6WLVo=' 'sha256-QAlSewaQLi/NPCznjAZSyvQ72heD0VdxmNDDkZeCxgc=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-FwFL/Vp0ngg975IeisNRkp4wtyTeSrTZR4C/cCg87rU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://images.starfieldlabs.ai https://storage.googleapis.com/starfield-labs-prod-events-host/variants/ https://storage.googleapis.com/starfield-labs-prod-content-covers/checked/ https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/; media-src 'self' https://storage.googleapis.com/starfield-labs-prod-judging/checked/ https://storage.googleapis.com/starfield-labs-prod-judging-video/ https://images.starfieldlabs.ai/site/; font-src 'self'; connect-src 'self' https://storage.googleapis.com/starfield-labs-prod-identity/incoming/ https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://storage.googleapis.com/starfield-labs-prod-team-files/incoming/ https://storage.googleapis.com/starfield-labs-prod-judging/incoming/ https://storage.googleapis.com/starfield-labs-prod-events-host/incoming/ https://storage.googleapis.com/starfield-labs-prod-content-covers/incoming/; worker-src starfieldlabs.ai/sw.js starfieldlabs.ai/_next/static/; frame-src https://www.youtube-nocookie.com; frame-ancestors 'none'; form-action 'self'; base-uri 'none'",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:37 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:12 GMT",
           "link": "</_next/static/media/archivo_latin_wdth_normal-s.p.1h4hl0m83hjjz.woff2?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </icons/lablab-logo.png>; rel=preload; as=\"image\", </_next/static/chunks/15xbep7s414k3.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\", </_next/static/chunks/10eib1h0kuqrq.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\", </_next/static/chunks/2hj-f513ghutr.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\", </_next/static/chunks/1ijcf3w62oq7f.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\", </_next/static/chunks/30t5kdv8bkvy5.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\", </_next/static/chunks/069dfjmvgx9u5.css?dpl=5d22d4b97cd8959d99a5e00722319243a0661421>; rel=preload; as=\"style\"",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
           "permissions-policy": "accelerometer=(), browsing-topics=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), hid=(), magnetometer=(), microphone=(), midi=(), payment=(), serial=(), usb=()",
           "referrer-policy": "strict-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=du1CfNwuEvHv9ROI%2B9kFdoZtDRt9MaXWx%2B24j3cmg21M9BViPO%2FJxlpZt7hsLeo7dwE3mBcHCjJThR9CasjDeVck4RfZJLrnSrwmG3oj5Vsd7GQQBlPFkORAYT8DmbJkjQo%3D\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0oPoqPnLkf2De4Bq5YLIGxrOi56GBjpcqspvSsWcV6zRa%2FCmYpgppp5N4Ygd1hqhw%2FXHziuZVzW2ZkwQkUd7KxXOK7Ths%2F21vCvvCXyZFBrAUWGALn7S4AH4KHiRRIewouo%3D\"}]}",
           "server": "cloudflare",
           "strict-transport-security": "max-age=31536000; includeSubDomains",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
           "via": "1.1 google",
-          "x-cloud-trace-context": "7377770def94d877f1956903ca72d0e3",
+          "x-cloud-trace-context": "31e1aced470df17c2b0ea35e03db3e55;o=1",
           "x-content-type-options": "nosniff",
           "x-robots-tag": "index, follow"
         }
@@ -342410,7 +342454,7 @@
       "url": "https://asmi.ro/Departamente",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Departamente",
-        "loadedTime": "2026-12-31T11:27:38.961Z",
+        "loadedTime": "2026-12-31T18:59:13.590Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342428,14 +342472,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728efaa9ee217d6-ORD",
+          "cf-ray": "a72b85268906806d-DFW",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:38 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:13 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5j67%2Fzh2sM7%2Frc95fFXQlBNIijVJAciZQlUNwt1CTAZ88HzbKJGDjlfNyrSkiDpUtZiV2GoVB0tRiUSwIscdjLqLdl2AV3V%2B21WdhnQKVkLLMtAOMN7Sj1Zh\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=fR%2FH6n0PLX2GmQJeFEHrCAJv8Za19AIMSZh4Kcu%2BhpxnWXA9GNk0jXQ22CkrMiESs7ouihLTsLZsbgwIswhiSqY0WuVbRhmMpbm3U0BG3IO%2FGgl8BV38sa83\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=23,cfOrigin;dur=130",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=19,cfOrigin;dur=465",
           "vary": "accept-encoding"
         }
       },
@@ -342454,7 +342498,7 @@
       "url": "https://hackathon.com/city/romania/bucharest",
       "crawl": {
         "loadedUrl": "https://www.hackathon.com/city/romania/bucharest",
-        "loadedTime": "2026-12-31T11:27:39.380Z",
+        "loadedTime": "2026-12-31T18:59:14.437Z",
         "referrerUrl": "https://hackathon.com/city/romania/bucharest",
         "httpStatusCode": 200,
         "depth": 0,
@@ -342494,12 +342538,12 @@
           "content-type": "text/html; charset=utf-8",
           "cross-origin-opener-policy": "same-origin",
           "cross-origin-resource-policy": "same-origin",
-          "date": "Thu, 31 Dec 2026 11:27:38 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:12 GMT",
           "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
           "origin-agent-cluster": "?1",
           "referrer-policy": "no-referrer",
-          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=t8b27W7Tl5FPYdgyFpvYZXWtaICNYilRo2K2nP1aOJc%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1798716458\"}],\"max_age\":3600}",
-          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=t8b27W7Tl5FPYdgyFpvYZXWtaICNYilRo2K2nP1aOJc%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1798716458\"",
+          "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=hnsaOlhGbufk2kpe1Wei82YuzQNHD6gkNFs3y180cIs%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1798743552\"}],\"max_age\":3600}",
+          "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=hnsaOlhGbufk2kpe1Wei82YuzQNHD6gkNFs3y180cIs%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1798743552\"",
           "server": "Heroku",
           "strict-transport-security": "max-age=63072000; preload",
           "vary": "Origin, Accept-Encoding",
@@ -342527,7 +342571,7 @@
       "url": "https://asmi.ro/Studenti",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Studenti",
-        "loadedTime": "2026-12-31T11:27:40.376Z",
+        "loadedTime": "2026-12-31T18:59:14.843Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342545,14 +342589,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728efb318f68f23-LAX",
+          "cf-ray": "a72b852d5e3ec28f-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:40 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:14 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Oonv1RW%2BrMH%2BdVLEVtRt6QZXxR0CjtVKfAsU4cR9y2QZU69e8kAz65Qo9jmxjuWH%2B%2FnWkAQ0%2FsGA9JIqD8B6k0C%2FMPA0JNTDV%2BptF%2FWsG3cKDYzoKnR9iJCt\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=2LUfgj2QyFP71%2FPTzWTiHmBcRtFEPRzBTTC%2FfIdUFUM3yAdA3SpqiQSd0dKbsWEaYnzJjpDpHr3%2BwCLYYTEFMbFHfZ1Hh8BGFcRfhZPDJX4kJhyXi3%2BkUmeQ\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=223",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=25,cfOrigin;dur=584",
           "vary": "accept-encoding"
         }
       },
@@ -342568,98 +342612,10 @@
       "title": "Studenti - ASMI"
     },
     {
-      "url": "https://asmi.ro/Practica",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Practica",
-        "loadedTime": "2026-12-31T11:27:42.053Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 200,
-        "depth": 1,
-        "contentLengthBytes": 159833,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Practica",
-        "title": "Practica - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728efb81ab453b3-ORD",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:41 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cjX%2Fhe%2FKR%2FaFyWR31VYcGEu%2FqTFOyR8cqM166NubAGGBCaNh%2F0aeXtXkmCLXgHUA9%2Fxsb9Lh7NSHkISyQXJZ0U060VJo2oo9i6azuDJ6oOVGExRByQoZkGf8\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=19,cfOrigin;dur=604",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Practica - ASMI\nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x)",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Practica - ASMI\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Practica - ASMI"
-    },
-    {
-      "url": "https://asmi.ro/Articole/google-hackaton",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Articole/google-hackaton",
-        "loadedTime": "2026-12-31T11:27:42.372Z",
-        "referrerUrl": "https://asmi.ro/Articole/google-hackaton",
-        "httpStatusCode": 200,
-        "depth": 0,
-        "contentLengthBytes": 1005034,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Articole/google-hackaton",
-        "title": "24 Hours of Google - Hackathon - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728ef600ff36c68-DFW",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:27 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tASxeGPPzO115XviTZ6s4Wa6SJJa6ezCKiFS%2F8Ak%2FxhK8JaZJN7PCUnJaNsE2RajFJvIHF47jSr2NIstZXOWZaw8x44Hvb1G5o%2B5Q%2BcTfmQhonEHSXGnVycQ\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=31,cfOrigin;dur=969",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "24 Hours of Google - Hackathon\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person 24 Hours of Google Hackathon!\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\nThe Challenge (should you choose to accept it!): Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\nHealth\nSafety\nAccessibility\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\ud83d\udcc5 Date: 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\ud83d\udccd Venue: Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\nWanna Join?\nWho: Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\nHow: Teams of 3 - register via the \"Register\" button by 23:59 Sunday, April 19th 2026 EEST. Don\u2019t forget to include CVs for all team members!\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\nReady to hack? Register now!",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# 24 Hours of Google - Hackathon\n\nAre you a Computer Science or Technology enthusiastic student ready to hack with Google? Registrations are NOW OPEN for our in-person\u00a0**24 Hours of Google**\u00a0**Hackathon**!\n\nTeam up (3 people) and build a cross-device project using an Android phone (your own!), a Wear OS smartwatch and/or a NuttX embedded device (we'll provide!).\n\n**The Challenge (should you choose to accept it!):** Phone + Watch / Embedded = Awesome App! The suggested themes for this year's projects are:\n\n*   Health\n*   Safety\n*   Accessibility\n\nPresent your project after 24 hours for a chance to win Google devices & goodies (plus everyone gets swag!)\n\n\ud83d\udcc5\u00a0**Date:** 09:00 Saturday, April 25th 2026 - 17:00 Sunday, April 26th 2026 EEST\n\n\ud83d\udccd\u00a0**Venue:** Universitatea Politehnica Bucure\u0219ti - Facultatea de Automatic\u0103 \u0219i Calculatoare - Hol EC, Bucharest, RO\n\n**Wanna Join?**\n\n*   **Who:** Registration is open for all Bachelors and Masters Computer Science (and related fields) students in Romania.\n*   **How:** Teams of 3 - register via the \"[Register](https://rsvp.withgoogle.com/events/24-hours-of-google-hackathon-2026)\" button by\u00a0**23:59 Sunday, April 19th 2026 EEST**. Don\u2019t forget to include CVs for all team members!\n\nPlease remember that this is an in-person event only. Once registered, shortlisted teams will hear from us soon.\n\nReady to hack? Register now!",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "24 Hours of Google - Hackathon - ASMI"
-    },
-    {
       "url": "https://asmi.ro/Elevi",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Elevi",
-        "loadedTime": "2026-12-31T11:27:43.546Z",
+        "loadedTime": "2026-12-31T18:59:15.805Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342677,14 +342633,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728efc4ebe88c16-LAX",
+          "cf-ray": "a72b853408f910b3-ORD",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:43 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:15 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=zH%2BtKTRz0NwgAGmsVdF4p77n7iolQsrIsDiG7OTeAub9SBGmEaWfGDygqGZeD85IaPFtsHhfwVaUUY84AKO2uUeArxHDLYEvc2YCsE%2BiRZHoG%2FB9YxLuvuPu\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=2M1MlRgVxV4WXg0cSOnNOuNIgTqG1Ir9rYhKMk4FcyQVD%2BET91MfleEF756qOY6hUn%2Bm0GwA%2BlOeJAxXHVOhwuQX%2FpeJdhBOjTJO8kWUGaZ9M6AIQDSnm2ua\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=19,cfOrigin;dur=563",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=41,cfOrigin;dur=377",
           "vary": "accept-encoding"
         }
       },
@@ -342700,10 +342656,54 @@
       "title": "Elevi - ASMI"
     },
     {
+      "url": "https://asmi.ro/Practica",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/Practica",
+        "loadedTime": "2026-12-31T18:59:15.914Z",
+        "referrerUrl": "https://asmi.ro/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentLengthBytes": 159851,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/Practica",
+        "title": "Practica - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a72b85326e11d7db-LAX",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Thu, 31 Dec 2026 18:59:15 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2BRmKNTlV5K3bw6gZQYNwDW65oG278UTEMXnysr4CNzatPTobikL3CcJFz2GcG47bNxGe48kfwW2ytXunwxRHLiCU9KNg6Wwpyh%2Fmez%2F3LNXsqq3D7RrwW3ts\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=38,cfOrigin;dur=810",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Practica - ASMI\nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x) \nisEven :: Int -> Bool \nonlyOdds = filter (not . isEven) \napplyTwice f x = f (f x) \nlet squares = [x*x | x <- [1..10]] \ndirect_connection(station_b, station_e). \npath(Start, End) :- direct_connection(Start, End). \npath(A, C) :- direct_connection(A, B), path(B, C). \nquery(Result) :- findall(X, my_list(X), Result). \nreverse(List, Reversed) :- reverse_helper(List, [], Reversed). \npublic static async IAsyncEnumerable<int> GetData(int limit) \n{ for (int i = 0; i < limit; i++) { yield return i; } } \nawait foreach (var packet in GetData(25)) \nvar cacheEntry = memoryCache.GetOrCreate(key, factory); \nprivate readonly ILogger<T> _logger; \n#!/bin/bash \nfind . -name '*.sh' -print0 | xargs -0 chmod +x \ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u \nif [[ -z \"$VARIABLE\" ]]; then echo \"Error: Missing var\"; exit 1; fi \ntar -czf backup-$(date +%Y%m%d).tar.gz /data/ \nuse std::sync::{Arc, Mutex}; \nlet data_guard = Arc::new(Mutex::new(vec![1, 2, 3])); \nlet thread_handle = thread::spawn(move || { \nlet mut data = data_guard.lock().unwrap(); \ndata.push(42); \n}); \nthread_handle.join().unwrap(); \nfn process_result<T, E>(r: Result<T, E>) -> T {} \ndata Color = Red | Green | Blue \nfmap f (Just x) = Just (f x)",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# Practica - ASMI\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)\n\nisEven :: Int -> Bool\n\nonlyOdds = filter (not . isEven)\n\napplyTwice f x = f (f x)\n\nlet squares = \\[x\\*x | x <- \\[1..10\\]\\]\n\ndirect\\_connection(station\\_b, station\\_e).\n\npath(Start, End) :- direct\\_connection(Start, End).\n\npath(A, C) :- direct\\_connection(A, B), path(B, C).\n\nquery(Result) :- findall(X, my\\_list(X), Result).\n\nreverse(List, Reversed) :- reverse\\_helper(List, \\[\\], Reversed).\n\npublic static async IAsyncEnumerable<int> GetData(int limit)\n\n{ for (int i = 0; i < limit; i++) { yield return i; } }\n\nawait foreach (var packet in GetData(25))\n\nvar cacheEntry = memoryCache.GetOrCreate(key, factory);\n\nprivate readonly ILogger<T> \\_logger;\n\n#!/bin/bash\n\nfind . -name '\\*.sh' -print0 | xargs -0 chmod +x\n\ngrep -r 'function' /src/ | awk -F: '{print $1}' | sort -u\n\nif \\[\\[ -z \"$VARIABLE\" \\]\\]; then echo \"Error: Missing var\"; exit 1; fi\n\ntar -czf backup-$(date +%Y%m%d).tar.gz /data/\n\nuse std::sync::{Arc, Mutex};\n\nlet data\\_guard = Arc::new(Mutex::new(vec!\\[1, 2, 3\\]));\n\nlet thread\\_handle = thread::spawn(move || {\n\nlet mut data = data\\_guard.lock().unwrap();\n\ndata.push(42);\n\n});\n\nthread\\_handle.join().unwrap();\n\nfn process\\_result<T, E>(r: Result<T, E>) -> T {}\n\ndata Color = Red | Green | Blue\n\nfmap f (Just x) = Just (f x)",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "Practica - ASMI"
+    },
+    {
       "url": "https://asmi.ro/Proiecte",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Proiecte",
-        "loadedTime": "2026-12-31T11:27:44.470Z",
+        "loadedTime": "2026-12-31T18:59:16.969Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342721,14 +342721,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728efcac966f0b9-DFW",
+          "cf-ray": "a72b853a9b4420ad-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:44 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:16 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=UZLQVCOC2Nop0NigJs%2FdM8kjespjk5ZRVk1Rp9OIRIm2AU6ncWZXDbuowVov7EPEUi%2FJFQoqqB1EmHQOJfXTbx%2BbFp2JcNpMq7ixnrbSwhum4X9apasFXWmW\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vBTRfYhIr7LGM4bGG%2B%2FKHnzcj3Mf3n7EzP60xbLb1DklVPomd5ZQDsS9RQTkq0kDhiPY4olfgz1E5qxwqWvgrgoTy6XLw5TbCxWNoShcrEtUPFIs%2BTKtDL1j\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=18,cfOrigin;dur=502",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=27,cfOrigin;dur=583",
           "vary": "accept-encoding"
         }
       },
@@ -342747,7 +342747,7 @@
       "url": "https://asmi.ro/CalendarASMI",
       "crawl": {
         "loadedUrl": "https://asmi.ro/CalendarASMI",
-        "loadedTime": "2026-12-31T11:27:45.135Z",
+        "loadedTime": "2026-12-31T18:59:17.326Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342765,14 +342765,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728efd0fed235af-ORD",
+          "cf-ray": "a72b853eaf9819cf-YYZ",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:44 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:17 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=gkiyRKCfPCpluYdbSn61Sevb%2BW5FltMc%2BHVcpZvjEYr%2BE7PULPOjynOfTUgy5XoFcsc%2BLiiIEmut44CwCkmQij1tSyvxjhJmTD%2Fa5W6F0ETe34RbgBQh1ebw\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=3varfUf7LFqoGNq7icrFY7c9lM%2BQa1o3QULUUuPvbwCLI9VD0CdgLBzQOd5Wy%2FOEsY3O7HwiGXo3KbCz3VdXcm%2BXvAuYfBJM%2BIOl5LHBjUAkc1YF8qjkyV0j\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=13,cfOrigin;dur=148",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=15,cfOrigin;dur=366",
           "vary": "accept-encoding"
         }
       },
@@ -342788,54 +342788,10 @@
       "title": "Calendar - ASMI"
     },
     {
-      "url": "https://asmi.ro/Articole",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/Articole",
-        "loadedTime": "2026-12-31T11:27:45.684Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 200,
-        "depth": 1,
-        "contentLengthBytes": 4438228,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/Articole",
-        "title": "Articole - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728efafea114022-LAX",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:40 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=H%2FANxljmzybh%2FQCMz5B708RIIAQ8mSrOrPxhtVU2vzh1l3ktQma1o6N2FqAde64oIxEe87hofiJaO4%2Bqoj7umWmoiKCcHNJgdWjogvWayfNUDSSxJX0%2FKCai\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=10,cfOrigin;dur=961",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Articole - ASMI\nAcum sunt publicate 51 articole \nAfi\u0219eaz\u0103 c\u00e2te articole \nDecont transport \u00een comun 2026-2027\nInforma\u021bii despre decontul la transportul \u00een comun 2026-2027.\n03 December 2026 \nCite\u0219te mai mult \n\u00censcrierea la Nivelul II al modulului psihopedagogic\nInforma\u021bii despre \u00eenscrierea la Nivelul II al modulului psihopedagogic\n19 November 2026 \nCite\u0219te mai mult \nPractica \u00een anul universitar 2026-2027\nInforma\u021bii despre practic\u0103 \u00een anul universitar 2026-2027.\n04 November 2026 \nCite\u0219te mai mult \nBurse studen\u021be\u0219ti 2026-2027\nInforma\u021bii despre burse studen\u021be\u0219ti \u00een anul universitar 2026-2027\n03 November 2026 \nCite\u0219te mai mult \n\u00censcrierea \u00een an \u0219i plata taxelor de \u0219colarizare - 2026\nInforma\u021bii despre plata taxei de \u0219colarizare \u0219i fi\u0219a de \u00eenscriere \u00een an, 2026 - 2027.\n23 October 2026 \nCite\u0219te mai mult \nBurse PPC 2026\nPPC Rom\u00e2nia va oferi 4 burse studen\u021bilor din an terminal de la FMI.\n20 October 2026 \nCite\u0219te mai mult \nROSPIN Satellite Data Processing Masterclass - de la date satelitare la propriul proiect\nROSPIN Satellite Data Processing Masterclass revine cu edi\u021bia a III-a\n11 October 2026 \nCite\u0219te mai mult \n\u00censcrierea la disciplinele facultative, anul universitar 2026-2027\nInforma\u021bii despre \u00eenscrierea la disciplinele facultative \u00een anul universitar 2026-2027, semestrul I.\n09 October 2026 \nCite\u0219te mai mult \n\u00censcrieri la modulul psihopedagogic \u00een anul universitar 2026-2027\nInforma\u021bii despre \u00eenscrierea la modulul psihopedagogic \u00een anul universitar 2026-2027.\n09 October 2026 \nCite\u0219te mai mult \nAfi\u0219eaz\u0103 c\u00e2te articole",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Articole - ASMI\n\nAcum sunt publicate 51 articole\n\nAfi\u0219eaz\u0103 c\u00e2te articole\n\n[\n\n##### Decont transport \u00een comun 2026-2027\n\nInforma\u021bii despre decontul la transportul \u00een comun 2026-2027.\n\n03 December 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/decont-transport-2026)\n\n[\n\n##### \u00censcrierea la Nivelul II al modulului psihopedagogic\n\nInforma\u021bii despre \u00eenscrierea la Nivelul II al modulului psihopedagogic\n\n19 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/psihopedagogic-nivel-ii)\n\n[\n\n##### Practica \u00een anul universitar 2026-2027\n\nInforma\u021bii despre practic\u0103 \u00een anul universitar 2026-2027.\n\n04 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/practica-2026)\n\n[\n\n##### Burse studen\u021be\u0219ti 2026-2027\n\nInforma\u021bii despre burse studen\u021be\u0219ti \u00een anul universitar 2026-2027\n\n03 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/burse-2026)\n\n[\n\n##### \u00censcrierea \u00een an \u0219i plata taxelor de \u0219colarizare - 2026\n\nInforma\u021bii despre plata taxei de \u0219colarizare \u0219i fi\u0219a de \u00eenscriere \u00een an, 2026 - 2027.\n\n23 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/inscriere-si-taxe-2026)\n\n[\n\n##### Burse PPC 2026\n\nPPC Rom\u00e2nia va oferi 4 burse studen\u021bilor din an terminal de la FMI.\n\n20 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/burse-ppc-2026)\n\n[\n\n##### ROSPIN Satellite Data Processing Masterclass - de la date satelitare la propriul proiect\n\nROSPIN Satellite Data Processing Masterclass revine cu edi\u021bia a III-a\n\n11 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/inscrieri-rospin-2026)\n\n[\n\n##### \u00censcrierea la disciplinele facultative, anul universitar 2026-2027\n\nInforma\u021bii despre \u00eenscrierea la disciplinele facultative \u00een anul universitar 2026-2027, semestrul I.\n\n09 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/facultative-2026)\n\n[\n\n##### \u00censcrieri la modulul psihopedagogic \u00een anul universitar 2026-2027\n\nInforma\u021bii despre \u00eenscrierea la modulul psihopedagogic \u00een anul universitar 2026-2027.\n\n09 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/modul-psihopedagogic-2026)\n\nAfi\u0219eaz\u0103 c\u00e2te articole",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Articole - ASMI"
-    },
-    {
       "url": "https://asmi.ro/Galerie",
       "crawl": {
         "loadedUrl": "https://asmi.ro/Galerie",
-        "loadedTime": "2026-12-31T11:27:45.701Z",
+        "loadedTime": "2026-12-31T18:59:17.642Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342853,14 +342809,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728efd1cf1250ba-LAX",
+          "cf-ray": "a72b85414afe155b-LAX",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:45 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:17 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=uf22TZCb6HNCPZf0MgWrLqE46hq5CYFcZ2ozzq2pG0IibGgrus2IxYXydN0fW65jW3ox6BNGM3twZH%2BSovB%2BfHEteL6c%2B0sCmmHOobae6O91Lyx8Mv2TS2o6\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Of5lGDHu%2FcNyCTpeSd8CqEsQUUODreYggPrEcTX7chBztm9irlEHwY%2BMgot0M62iixnUbOvHRm99bbGaTIjilspFM9MJerJsGKZdp836xd%2BnMOQBUCnFdh44\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=7,cfOrigin;dur=579",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=21,cfOrigin;dur=194",
           "vary": "accept-encoding"
         }
       },
@@ -342879,7 +342835,7 @@
       "url": "https://asmi.ro/ButonulRosu",
       "crawl": {
         "loadedUrl": "https://asmi.ro/ButonulRosu",
-        "loadedTime": "2026-12-31T11:27:46.411Z",
+        "loadedTime": "2026-12-31T18:59:18.384Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
@@ -342897,14 +342853,14 @@
         "headers": {
           "alt-svc": "h3=\":443\"; ma=86400",
           "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728efd72fd98803-DFW",
+          "cf-ray": "a72b8544c86f3068-DFW",
           "content-encoding": "zstd",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:46 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:18 GMT",
           "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=No%2FeLhN7RPdWMu0BmOzBmH060QPjFQTG9rbAYeFd1GP51sFl6iWSeg2x5E4r%2BQSY6MdhHWcSmd0nklEvPFAqsKJlvEhLnJehwGIwscNyL9gXk5rF3PT6H6gv\"}]}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=AjajaOUT3JN98z5NmOmGXvlKVryT78T87VCDAy8%2BthtX5HH0Tuqjp5%2FMLtlcirRX0lVDVoP69OHUoetWwN5x8AKujeJRRJWWxSPwaxzPfW56hDtmkfKnFS0H\"}]}",
           "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=9,cfOrigin;dur=480",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=19,cfOrigin;dur=452",
           "vary": "accept-encoding"
         }
       },
@@ -342920,102 +342876,14 @@
       "title": "ButonulRosu - ASMI"
     },
     {
-      "url": "https://asmi.ro/cdn-cgi/l/email-protection",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/cdn-cgi/l/email-protection",
-        "loadedTime": "2026-12-31T11:27:46.646Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 404,
-        "depth": 1,
-        "contentLengthBytes": 4704,
-        "contentType": "text/html"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/cdn-cgi/l/email-protection",
-        "title": "Email Protection | Cloudflare",
-        "description": null,
-        "author": null,
-        "keywords": null,
-        "languageCode": "en-US",
-        "jsonLd": null,
-        "headers": {
-          "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-          "cf-ray": "a728efdb89124e59-YYZ",
-          "content-encoding": "zstd",
-          "content-type": "text/html",
-          "date": "Thu, 31 Dec 2026 11:27:46 GMT",
-          "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "referrer-policy": "same-origin",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=b3wT6%2FWrd9BM0H7RDOW1H8wujLOm832lwO0EzOeVnI6%2FmbolAOTWb0xDmfJGN%2FLKctYblJMG4ezseVDIsD7s1OZ3Dw43JoyuI0FrUElpvO6LJZRwV7cg0Z%2B9\"}]}",
-          "server": "cloudflare",
-          "x-frame-options": "DENY, SAMEORIGIN"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "Email Protection | Cloudflare\nThe website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots. You must enable Javascript in your browser in order to decode the e-mail address.\nIf you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare.",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# Email Protection | Cloudflare\n\nThe website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots. **You must enable Javascript in your browser in order to decode the e-mail address**.\n\nIf you have a website and are interested in protecting it in a similar way, you can [sign up for Cloudflare](https://www.cloudflare.com/sign-up?utm_source=email_protection).",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "Email Protection | Cloudflare"
-    },
-    {
-      "url": "https://asmi.ro/scss",
-      "crawl": {
-        "loadedUrl": "https://asmi.ro/scss",
-        "loadedTime": "2026-12-31T11:27:46.739Z",
-        "referrerUrl": "https://asmi.ro/",
-        "httpStatusCode": 200,
-        "depth": 1,
-        "contentLengthBytes": 44909,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "metadata": {
-        "canonicalUrl": "https://asmi.ro/scss",
-        "title": "SCSS - ASMI",
-        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
-        "author": null,
-        "keywords": null,
-        "languageCode": "en",
-        "jsonLd": null,
-        "headers": {
-          "alt-svc": "h3=\":443\"; ma=86400",
-          "cf-cache-status": "DYNAMIC",
-          "cf-ray": "a728efdb29eacdb0-LAX",
-          "content-encoding": "zstd",
-          "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:46 GMT",
-          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=4DmSHiFII891bdshwBh7l1pCFsQEOwRE3Tcut199rMz60f%2Bavdbgn0%2BBkTxBK7t4HjanXCU%2BPtoLfd1l2KKPx94FKL%2BXz%2FlwrNi%2F8NHcAFBGLad7eB39cFU2\"}]}",
-          "server": "cloudflare",
-          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=192",
-          "vary": "accept-encoding"
-        }
-      },
-      "screenshotUrl": null,
-      "text": "SCSS - ASMI\nSesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice. \n\u00censcrie-te acum \nInformatic\u0103 \nCryptographic Inventory of Cloud Infrastructure\nInformatic\u0103 sau CTI \nExplicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\nInformatic\u0103 sau CTI \nActive Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\nInformatic\u0103 sau CTI \nAsistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\nMatematic\u0103 sau Informatic\u0103 \nAmplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\nInformatic\u0103 sau CTI \nDetectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\nMatematic\u0103 sau Informatic\u0103 \nGenerarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\nInformatic\u0103 \nPost-Quantum Migration of Cloud Infrastructure\nMatematic\u0103, Informatic\u0103 sau CTI \nGenerarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\nMatematic\u0103 sau Informatic\u0103 \nInferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master \nReinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\nInformatic\u0103 Doar Master \nChoosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\nInformatic\u0103 Doar Master \nModelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute. \nProfesor coordonator: Lect. Dr. Mihai Bucataru \nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice. \nAutor: Daria Mihaela Brosco\u021beanu \nProfesor coordonator: Prof. Dr. Radu Tudor Ionescu \nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA. \nAutor: Matei Alexandru Busoiu \nProfesor coordonator: Lect. Dr. Alexandru Amarioarei \nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq. \nAutor: Radu-Mihai Costache \nProfesor coordonator: Conf. Dr. Denisa Diaconescu \n24.11.2026 - 28.04.2027 \u00censcrieri \n06.03.2027 Workshop de preg\u0103tire \nTBA Prezentarea lucr\u0103rilor \nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti? \nUn concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bi! Alege o tem\u0103 propus\u0103 de firma partener\u0103 sau o tem\u0103 aleas\u0103 de tine, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu format din profesori \u0219i reprezentan\u021bi ai companiilor.\n\u00cen ce const\u0103 o lucrare pentru SCSS? \nOrice lucrare cu preocup\u0103ri \u0219tiin\u021bifice este binevenit\u0103! Nu trebuie s\u0103 prezenta\u021bi rezultate noi sau s\u0103 scrie\u021bi articole complexe pentru a realiza un proiect bun.\nCine poate pariticpa? \nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, sau alte facult\u0103\u021bi cu domenii similare matematicii sau informaticii, indiferent de ciclu de studii sau forma de \u00eenv\u0103\u021b\u0103m\u00e2nt: Licen\u021b\u0103, Masterat sau Doctorat, cu frecven\u021b\u0103 (IF), cu frecven\u021b\u0103 redus\u0103 (IFR) sau la distan\u021b\u0103 (ID).\nC\u00e2nd sunt \u00eenscrierile? \n\u00censcrierile vor fi \u00een perioada 24 noiembrie 2026 - 28 aprilie 2027.\nCum m\u0103 \u00eenscriu? \nPrin intermediul formularului pus mai sus, pe site.\nPot participa \u00een echip\u0103? \nDa, studen\u021bii pot participa \u00een echipe de maximum 3 persoane, dintre care trebuie desemnat un lider ce va p\u0103stra contactul cu organizatorii.\nDac\u0103 particip \u00een echip\u0103 \u0219i nu sunt lider de echip\u0103, trebuie s\u0103 m\u0103 \u00eenscriu separat sau toat\u0103 echipa este \u00eenscris\u0103 de lider? \nFiecare membru al echipei se va \u00eenscrie separat, \u00eens\u0103 liderul echipei va men\u021biona \u00een formularul s\u0103u acest lucru, pentru a-l putea contacta.\nCe teme pot alege? \nTemele propuse de firmele partenere care se \u00eempart \u00een dou\u0103 sec\u021biuni: Licen\u021b\u0103 \u0219i Master & Doctorat. \u00cen cadrul acestei categorii, trebuie s\u0103 alege\u021bi unul din subiectele de cercetare propuse de PPC pentru edi\u021bia 2027. Astel, dac\u0103 dori\u021bi s\u0103 participa\u021bi la una dintre aceste sec\u021biuni, nu pute\u021bi veni cu propria tema \u0219i nu pute\u021bi folosi o tem\u0103 propus\u0103 \u00een edi\u021biile din anii anteriori. SAU Po\u021bi participa la sec\u021biunea Teme la liber\u0103 alegere, unde \u00ee\u021bi po\u021bi alege tu subiectul de cercetare! \u00cen cadrul acestei categorii, nu po\u021bi participa cu o tem\u0103 propus\u0103 de firm\u0103 at\u00e2t pentru edi\u021bia de anul acesta, c\u00e2t nici cu una propus\u0103 pentru edi\u021biile anterioare.\nDac\u0103 particip la sec\u021biunea cu teme propuse de firm\u0103, voi avea un mentor? \nDa, fiec\u0103rei teme \u00eei este asociat\u0103 un mentor. Datele de contact ale mentorilor vor fi trimise individual, \u00een privat, fiec\u0103rui concurent.\nDac\u0103 vreau s\u0103-mi prezint lucrarea de licen\u021b\u0103/diserta\u021bie, \u00eens\u0103 nu o am terminat\u0103 p\u00e2n\u0103 la data concursului, o mai pot prezenta? \nDa, po\u021bi. Nu este necesar s\u0103 o ai terminat\u0103 conteaz\u0103 s\u0103 fie prezentabil\u0103.\nPot s\u0103 particip \u0219i dac\u0103 nu am un profesor coordonator? \nDa, po\u021bi. Redactarea lucr\u0103rii pentru SCSS sub \u00eendrumarea unui profesor nu este necesar\u0103, \u00eens\u0103 noi v\u0103 recomand\u0103m s\u0103 ave\u021bi un coordonator pentru a v\u0103 ajuta cu sfaturi \u0219i sugestii legate de formalizarea proiectului \u0219i alte detalii particulare.\nDac\u0103 sunt la Informatic\u0103 sau CTI, pot s\u0103 fac o lucrare de matematic\u0103? \nDa, nu sunte\u021bi restric\u021biona\u021bi de specializare. Acestea reprezint\u0103 ariile pe care se extind cuno\u0219tin\u021bele necesare pentru realizarea unei lucr\u0103ri pe tema respectiv\u0103. De exemplu, o tem\u0103 de matematic\u0103 necesit\u0103 o cunoa\u0219tere aprofundat\u0103 a conceptelor care sunt, \u00een general, predate la cursurile specifice programelor de studiu dedicate Matematicii.\nCum voi comunica cu organizatorii? \nComunicarea va avea loc prin intermediul unei comunit\u0103\u021bi de Whatsapp \u00een care participan\u021bii vor fi introdu\u0219i periodic, odat\u0103 cu \u00eenscrierea lor \u00een proiect.Ulterior ve\u021bi fi contacta\u021bi de c\u0103tre noi \u00een privin\u021ba mentorilor.\nTotu\u0219i, dac\u0103 \u00eenc\u0103 nu particip, cum pot comunica cu organizatorii? \nOrice student interesat s\u0103 participe, ne poate contacta pentru orice \u00eentrebare prin adresa [email protected].\n\u00cen ce const\u0103 workshop-ul? \nPe 6 martie: un profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u0219i a c\u00e2\u0219tigat un premiu \u00een edi\u021biile anterioare te vor ajuta cu sfaturi \u0219i bune practici legate de cum s\u0103 faci o lucrare de cercetare reu\u0219it\u0103!\nPot fi admis la un program de Master dac\u0103 am ob\u021binut un premiu? \nDa. Locurile I, II sau III ob\u021binute \u00een cadrul oric\u0103rei sec\u021biuni, \u00eens\u0103 doar dac\u0103 participi individual, \u00ee\u021bi ofer\u0103 \u0219ansa s\u0103 fii admis la un program de Master al Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103. Astfel, c\u00e2\u0219tig\u0103torul Premiului I va fi admis f\u0103r\u0103 sus\u021binerea examenului, cu media 10 (MA = 10). Cei care ob\u021bin Premiile II \u0219i III vor avea proba oral\u0103 echivalat\u0103 cu nota 10 (60% din media de admitere), iar cei care primesc men\u021biune vor beneficia de 0,5 puncte suplimentare la proba de dosar.",
-      "html": null,
-      "htmlUrl": null,
-      "markdown": "# SCSS - ASMI\n\n![Logo SCSS](https://asmi.ro/images/scss/scss_logo.png)\n\n## Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\n\n![Simboluri matematice](https://asmi.ro/images/scss/math_symbols.svg)\n\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice.\n\n[\u00censcrie-te acum](https://forms.gle/Yohc48sHxz65TKht6)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Cryptographic Inventory of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Explicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Active Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Asistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Amplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Detectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Generarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Post-Quantum Migration of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI\n\n### Generarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Inferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master\n\n### Reinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Choosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Modelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\n\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute.\n\nProfesor coordonator: **Lect. Dr. Mihai Bucataru**\n\nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice.\n\nAutor: **Daria Mihaela Brosco\u021beanu**\n\nProfesor coordonator: **Prof. Dr. Radu Tudor Ionescu**\n\nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA.\n\nAutor: **Matei Alexandru Busoiu**\n\nProfesor coordonator: **Lect. Dr. Alexandru Amarioarei**\n\nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq.\n\nAutor: **Radu-Mihai Costache**\n\nProfesor coordonator: **Conf. Dr. Denisa Diaconescu**\n\n24.11.2026 - 28.04.2027 \u00censcrieri\n\n06.03.2027 Workshop de preg\u0103tire\n\nTBA Prezentarea lucr\u0103rilor\n\nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti?\n\nUn concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bi! Alege o tem\u0103 propus\u0103 de firma partener\u0103 sau o tem\u0103 aleas\u0103 de tine, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu format din profesori \u0219i reprezentan\u021bi ai companiilor.\n\n\u00cen ce const\u0103 o lucrare pentru SCSS?\n\nOrice lucrare cu preocup\u0103ri \u0219tiin\u021bifice este binevenit\u0103! Nu trebuie s\u0103 prezenta\u021bi rezultate noi sau s\u0103 scrie\u021bi articole complexe pentru a realiza un proiect bun.\n\nCine poate pariticpa?\n\nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, sau alte facult\u0103\u021bi cu domenii similare matematicii sau informaticii, indiferent de ciclu de studii sau forma de \u00eenv\u0103\u021b\u0103m\u00e2nt: Licen\u021b\u0103, Masterat sau Doctorat, cu frecven\u021b\u0103 (IF), cu frecven\u021b\u0103 redus\u0103 (IFR) sau la distan\u021b\u0103 (ID).\n\nC\u00e2nd sunt \u00eenscrierile?\n\n\u00censcrierile vor fi \u00een perioada 24 noiembrie 2026 - 28 aprilie 2027.\n\nCum m\u0103 \u00eenscriu?\n\nPrin intermediul formularului pus mai sus, pe site.\n\nPot participa \u00een echip\u0103?\n\nDa, studen\u021bii pot participa \u00een echipe de maximum 3 persoane, dintre care trebuie desemnat un lider ce va p\u0103stra contactul cu organizatorii.\n\nDac\u0103 particip \u00een echip\u0103 \u0219i nu sunt lider de echip\u0103, trebuie s\u0103 m\u0103 \u00eenscriu separat sau toat\u0103 echipa este \u00eenscris\u0103 de lider?\n\nFiecare membru al echipei se va \u00eenscrie separat, \u00eens\u0103 liderul echipei va men\u021biona \u00een formularul s\u0103u acest lucru, pentru a-l putea contacta.\n\nCe teme pot alege?\n\nTemele propuse de firmele partenere care se \u00eempart \u00een dou\u0103 sec\u021biuni: Licen\u021b\u0103 \u0219i Master & Doctorat. \u00cen cadrul acestei categorii, trebuie s\u0103 alege\u021bi unul din subiectele de cercetare propuse de PPC pentru edi\u021bia 2027. Astel, dac\u0103 dori\u021bi s\u0103 participa\u021bi la una dintre aceste sec\u021biuni, nu pute\u021bi veni cu propria tema \u0219i nu pute\u021bi folosi o tem\u0103 propus\u0103 \u00een edi\u021biile din anii anteriori. SAU Po\u021bi participa la sec\u021biunea Teme la liber\u0103 alegere, unde \u00ee\u021bi po\u021bi alege tu subiectul de cercetare! \u00cen cadrul acestei categorii, nu po\u021bi participa cu o tem\u0103 propus\u0103 de firm\u0103 at\u00e2t pentru edi\u021bia de anul acesta, c\u00e2t nici cu una propus\u0103 pentru edi\u021biile anterioare.\n\nDac\u0103 particip la sec\u021biunea cu teme propuse de firm\u0103, voi avea un mentor?\n\nDa, fiec\u0103rei teme \u00eei este asociat\u0103 un mentor. Datele de contact ale mentorilor vor fi trimise individual, \u00een privat, fiec\u0103rui concurent.\n\nDac\u0103 vreau s\u0103-mi prezint lucrarea de licen\u021b\u0103/diserta\u021bie, \u00eens\u0103 nu o am terminat\u0103 p\u00e2n\u0103 la data concursului, o mai pot prezenta?\n\nDa, po\u021bi. Nu este necesar s\u0103 o ai terminat\u0103 conteaz\u0103 s\u0103 fie prezentabil\u0103.\n\nPot s\u0103 particip \u0219i dac\u0103 nu am un profesor coordonator?\n\nDa, po\u021bi. Redactarea lucr\u0103rii pentru SCSS sub \u00eendrumarea unui profesor nu este necesar\u0103, \u00eens\u0103 noi v\u0103 recomand\u0103m s\u0103 ave\u021bi un coordonator pentru a v\u0103 ajuta cu sfaturi \u0219i sugestii legate de formalizarea proiectului \u0219i alte detalii particulare.\n\nDac\u0103 sunt la Informatic\u0103 sau CTI, pot s\u0103 fac o lucrare de matematic\u0103?\n\nDa, nu sunte\u021bi restric\u021biona\u021bi de specializare. Acestea reprezint\u0103 ariile pe care se extind cuno\u0219tin\u021bele necesare pentru realizarea unei lucr\u0103ri pe tema respectiv\u0103. De exemplu, o tem\u0103 de matematic\u0103 necesit\u0103 o cunoa\u0219tere aprofundat\u0103 a conceptelor care sunt, \u00een general, predate la cursurile specifice programelor de studiu dedicate Matematicii.\n\nCum voi comunica cu organizatorii?\n\nComunicarea va avea loc prin intermediul unei comunit\u0103\u021bi de Whatsapp \u00een care participan\u021bii vor fi introdu\u0219i periodic, odat\u0103 cu \u00eenscrierea lor \u00een proiect.Ulterior ve\u021bi fi contacta\u021bi de c\u0103tre noi \u00een privin\u021ba mentorilor.\n\nTotu\u0219i, dac\u0103 \u00eenc\u0103 nu particip, cum pot comunica cu organizatorii?\n\nOrice student interesat s\u0103 participe, ne poate contacta pentru orice \u00eentrebare prin adresa [\\[email\u00a0protected\\]](https://asmi.ro/cdn-cgi/l/email-protection).\n\n\u00cen ce const\u0103 workshop-ul?\n\nPe 6 martie: un profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u0219i a c\u00e2\u0219tigat un premiu \u00een edi\u021biile anterioare te vor ajuta cu sfaturi \u0219i bune practici legate de cum s\u0103 faci o lucrare de cercetare reu\u0219it\u0103!\n\nPot fi admis la un program de Master dac\u0103 am ob\u021binut un premiu?\n\nDa. Locurile I, II sau III ob\u021binute \u00een cadrul oric\u0103rei sec\u021biuni, \u00eens\u0103 doar dac\u0103 participi **individual**, \u00ee\u021bi ofer\u0103 \u0219ansa s\u0103 fii admis la un program de Master al Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103. Astfel, c\u00e2\u0219tig\u0103torul Premiului I va fi admis f\u0103r\u0103 sus\u021binerea examenului, cu media 10 (MA = 10). Cei care ob\u021bin Premiile II \u0219i III vor avea proba oral\u0103 echivalat\u0103 cu nota 10 (60% din media de admitere), iar cei care primesc men\u021biune vor beneficia de 0,5 puncte suplimentare la proba de dosar.",
-      "debug": {
-        "requestHandlerMode": "http"
-      },
-      "query_id": "crawler",
-      "title": "SCSS - ASMI"
-    },
-    {
       "url": "https://asmi.ro/bugs",
       "crawl": {
         "loadedUrl": "https://docs.google.com/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/viewform",
-        "loadedTime": "2026-12-31T11:27:48.385Z",
+        "loadedTime": "2026-12-31T18:59:19.329Z",
         "referrerUrl": "https://asmi.ro/",
         "httpStatusCode": 200,
         "depth": 1,
-        "contentLengthBytes": 102563,
+        "contentLengthBytes": 102398,
         "contentType": "text/html; charset=utf-8"
       },
       "metadata": {
@@ -343068,24 +342936,24 @@
           "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
           "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
           "content-encoding": "gzip",
-          "content-security-policy": "require-trusted-types-for 'script';report-uri https://csp.withgoogle.com/csp/docs-tt, base-uri 'self';object-src 'none';report-uri https://csp.withgoogle.com/csp/forms/prod;script-src 'nonce-tu0II52iyot9hnJs3zOjkQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
+          "content-security-policy": "require-trusted-types-for 'script';report-uri https://csp.withgoogle.com/csp/docs-tt, base-uri 'self';object-src 'none';report-uri https://csp.withgoogle.com/csp/forms/prod;script-src 'nonce-NRAm1xT7JNv8dDgKPuaQMw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
           "content-security-policy-report-only": "report-uri https://csp.withgoogle.com/csp/forms/prod;frame-ancestors 'none'",
           "content-type": "text/html; charset=utf-8",
-          "date": "Thu, 31 Dec 2026 11:27:47 GMT",
+          "date": "Thu, 31 Dec 2026 18:59:18 GMT",
           "document-policy": "include-js-call-stacks-in-crash-reports",
           "expires": "Mon, 01 Jan 1990 00:00:00 GMT",
           "p3p": "CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"",
           "pragma": "no-cache",
           "referrer-policy": "strict-origin-when-cross-origin",
-          "reporting-endpoints": "default=\"/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/web-reports?bl=apps-forms.freebird_20261215.07_p3&app=27&clss=1&os=9&context=eJwVzHlUFPQeBfBhmPldBRFZRBARGERZZBn2ZXADEVMxQR1W2XcEBhAXNClNUZNQ0qJ8oISU60MFtZLM0sqtZ2YWaRk-xURWBVkUePf98Tn3nnO_56tTbt0nUUuqx6glJ3TVkk8nqCVTDdWSKyZqyQZbtcTRSS3Z66yW5HqoJb8lqCVPaGyyWmJGqbfUkiJq61VLhqioTy3ZRj9HR0ha6KX9M-kInfiuR9pIXS3Ppf10WNknPUHa7_RJdaknq186SJt3Dki308jVQam4NiiNvDUoTaBdhkPSCpp6aEg6neRRI1I90pGMSg3p0ZRRaTtFrB-VxlNMrZZ2MjlckWq70ZTt2trTqOyxtvZ--uNDlewhjT2hkhnQRz4BsoNU8GGArJhWZsyRraLpFnNlzlQaMldWTrvfmCvbR44b58ncafesQNk-OpIXKDtFS4sCZWpyqA-UudHTxkBZDx3PmC9roFtN82W_0z-t82Xd5OoZLPMh63XBMiUNZIbIJFkhMl2jhTIjqjVdKFsaXi1XU-G5avlGMn5eLZ9GX3R9Kr9Em0Lr5O_S1x2fyX-iLyw_l1-iviXH5MOU3XxcXkhvJJ2Uh1HJ7HZ5KeV82S4voovftst_oKcRHfIeCh_SFRFUqq8nyqnxjJ5oorxGPbGO7p7TE3_RjKd6woXGmIwXpnSpSl9cJWsHA2FPo0GGAvMNxdIGQ6GmvV8bihry9zYS3RSeaCSiKfhPYxFKEesninjKqjERBbTrvomooI_FJFFDbRaTxHOqGZ0kjtJEa1NhQctPmooYkv1oKsaRz6dmYg517Zws-imo3FwspjsLp4hmOnR5ijhC2-5aiDLq-mOq6KXP708VJ-i_0ZZCttlSjKU-bSsxRN-ftxI_0bYWa1FGy2cqRAwFLlCIEIrbphBpFL1DIZKo56ZCvKTCnxRiPd2iX0n2H4XQvqUQYyibNBQwohDzySDARpjR3fU24h5t3mAjttKmYhvxDkVttBFxdPvoNPGQCq5PE1vo4Pu2op4a7tuKC5Q-bbrIo8kyO6GgZrmdaCEx3k6Mp0ADOxFCWZRHyb_ZiWya_sROONMNib94beUvAo_7i0WkOeUvisjhtL9woU30Du044y_KqPktlXhAIfsDxJsUdnm2UFPc5TkijZra5oorZFwQKKbQnC2BIoQCTILEfFrjNF-cKwkWF6m0NliU047CBWIPeR1fIGaRe_lD4UPHKlrFKVrf2SreokWLnohwenTuiXhKx5P_EQ00WPuP0Dr8j_g74ql4TGujnoqN9HCwTbTRUYNn4jRtUj4TW6gz_ZnwSu0Qs2iZRadYSf9SdYrDtHplp8in8swuYdDQJcxowKpbSKy7xWhKt0Bqtwg_1SMeqZ6LdvI--Vyo6NWyF0I77IUYru8V8lO9wte5T8ymBbSEVlA0aWgtbaZ3_6-zT-yivUN94kNyaH4pXOgDVb-oJNdr_cKH0m_0izyKf8BOBa39opgCXw2IRZSBQaGhwHGDYhHZ5b8WrnTu9GtxkYoPDIsSUnw2LBxIp3FYGNLN28PiNtWYj4ij9OPVEXGLFgyMiKVkGCTBZMrYKkEOHeqV4Ai5DErgTY01WmiixGEt7PCToozsNmjDleoOyHCSio3G4G36MWQMblJa5lisprahsegizVgdrKf9vjqooo3FOnibinfrYAslP9FBFpV-oIsyun1dF7_RdPdxmEnTR5lkMGM8zKjXfjxe00dPxuMgeYfrI4Cq7-qjlro69dFPg1YTMEq-Nyeg18UAZ10N8DXtURrgI9oQZoASCkw0QAi1XjNAO_l-ZIRZ1HncGL3UkTERw5RvaYIN1HHEBH004DYJEvdJWL7QFDGUcNIUqZQSZIbV5LDODG5klzIZTtR_bjJG6e7DyfiLVr6cjBgKyTbHEgqdOgUrKXiSBW5NscBXNhb4hkZSLaCdZoE9rlOxn-JapiKZ3OstMeGUJd65Z4mdtExmhQjSKKxQRDs6rFBGW32t8R5tHWJSla4CdbTHUIH9dMRZgXp6uV2BV3RvxAYtVJ42Dfuo6Zdp-JYapLa4QB23bdFHOXdtUUAbzkzHZrpzczru08eaGaim7Tdn4H2q-mUG6ijR1Q7ptEpphyTav9Uen1DzHnv8RR_U2uMAbblgj10U-5s9Eml5rz0iSW_IHoa0K9IB5fRZjgP-Tf_VOGBxnQOW0flHDmiiva8d8DG97eWItrmO6KLvah1xleKVM1Hh5YRK6g92Qt00Z5yl9APOWE39bi54TS-TXfGKJj90hYLMX7nChvpNlBihX9yUuEe5-5Uoov4mJUYp-akSWXTshRLf9SvxI7WauOEZ3XN3w9_U7eGGAVrV4oYUivVxRzJdWuOOyrfcUUWq6x4IopZHHhh45QHJaw-s0PNENI3X94QxOXl4wo3Csj0RRW0VnuimRcd4R4F_eCKEvrTxwiU6YOuFGqrXeMHisBdsqO2KF7qo8lcvHKK5Wt4IpnU63thEdg7ecCGdUG_oU2GYN4rJ8og3bCnnlDcKyPy8N6zoxQtvDFL1iDdqycbWBxOUPphIOv4-MKCc-T4opMxVPsij-at9sIQ--9wHYx77IKjHB9UvfPBE4osOOh7giwbam-GLw-S-2Rd-pOn0xeVuX1yju1F-aKWDMX6oo_EJfjCmZbV-UJPmth9u9Pjh9EJ_nKcFmf5YTJeP-OM6NZ71RxN53PNHEHlLVHCbqIIfXbZW4SqVJqlQTqMFKsgKVbC6o4ItGf-pghlFt6qQRO7yAPjTHfMA3KeTLgE4S-kBAZCsCICcZneqEUSqXjXmUVtqBJ7TmuII3DgWgTs0ejoCRmci4HcjApt_jsB2GtcbAceJkdiriISTdyTc6ASNWxsJA8o-HAkNaX0ZCR2acjUSChrqjISsKxJ5b0ahhBzjouBK5W9FYT9tao7CFtI1joYBJQZEI43yaR1tHIxGnHkMPk-OwXlSp8UgjXZujMHHNPM_MXCn06axGKBhmuUYiyCKnhmLBDKLjoU1fa-JxQ1K_SUWae2xyKahCasgNViF7gur0EehVnEIp1fz4qAbGIc7a-Jwn_rXxgHr4jBvbxwW0Na_41BGx7ricIaK7eJRQnmqeKyh9oB4PCejvfEwp-WfxiOGPumMxyE6-zweF-h7rwTcoMq8BFTRsz8T0EMPHibgEW3bl4j3yL4tEUqaOzsJwbRmYRKKSSs0CWPJ-80kzKbHy5LQQe-GJWE3BTxOwjzS6kkCqH4wCWepMiEZh-jermT8TcY1yTCnw3eScZROtiejgZa8SEY4OYgU-JGXcwpmUc6SFBSQOiUFMdSfmoLX1HIlBU_oh5YU3KAG_VR8Qw2WqfiansWm4hU1alJxkSwrUpF0LxW5JK9LwzhaapqOFbRsTjpW0uKadIRRZX06qmjBxXQsoeDfudMDWQYe0xeWGbhIIS4ZCKVfKzJwj6ZWZsCWSqoysI2sPDPhQC4ZmfAks72ZmEoLKZRWUBStpnxqrM9EE12-lQm5dRZ0SD8zC8a0ZjgL93Wy8ZDed8pGyLFshNK3fqvxA-2KykE5fZGYg4ukGsnBYto6moOd9IZeLsJo_6RcVFGZRS4-oGLrXJSQ3CMXutS7OBeyJbmoW56LevKLz8UcUp_ORQzFXslFCjVey8VXVHmf_yhZNw-ZtCI8D7FUXZiHn9_Lw11aXpaHKDpgo8EhOrlIg9IIDXbT-XUaNFHOBg2K6HiFBlqXNABF_qVBtFE-Emjfznx8QkHv5WMhmZbnw4pK9uXjXXqpKIDUpgCNjgX4kkwOFkBBD2oL8IikXxUA5B9aiNKbhdhNmRPXII9atIvQSktQhDBy9C2CkiquF6GSQp4XQV6xFro09uha6FPzzbV4QIbjxpwZ-L1ZTCj9-dIZ6eQxKzNS1gbn5q9WKBLy8gqcUlkLnFPzU1ISM_KT49xc3byUbkpPZ1fvuDz3_wFtmbdl&build-label=apps-forms.freebird_20261215.07_p3&imp-sid=CKqA64DF_ZgDFX3dSgAdA3QFxg&is-cached-offline=false&wcrumsspbp=true\"",
+          "reporting-endpoints": "default=\"/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA/web-reports?bl=apps-forms.freebird_20261215.07_p3&app=27&clss=1&os=9&context=eJwV02dUFHYWBfBxmPlfBRFBRIq0QQxFeofBBiKughHUoUrvCAwgFiwkGmskCBFD4tqCxIIuKFgSiWuiSVTMGuOaJZgYXCtKFURQYO9--J37znnl29PstuiXqCQHx6okp7RUki8nqiRmeirJNQOVZJ21SmLvoJKUO6okue4qyW8JKslTGpeskhhR6m2VpIja-1SSISrqV0m20i_REZI2em37QjpCp77vkTZSV1uvdICOuvRLT5HGh_1SLerJGpAO0qadb6TbaOT6oFTcGJRG3h6UJtAuvSFpBZkdHpJOJ3nUiFSbNCWjUj16NHVU-pIi1o5K4ymmeoxGMtldk2q40tRtGhrTqPSxhkYl_b5PKXtIo7VKGU4pZZ95-8sOUcE-f1kxLc-YLVtB003nyBxpe_AcWRnt_tsc2V6yXz9X5ka7ZwbI9tLxvABZPS0uCpCpyK4uQOZKzxsDZD1UmzFP1kC3m-bJ_kPPnsyTdZOzR5DMmyzXBMlc6E1msEySFSzTmrRANomqDRfIFocflKuo8PxB-XrS7z0on0YXu76UX6ENoTXyj-jbjq_kP9NF82PyK9QfclI-TNkttfJC-lvSaXkYlcx6Kd9OOV-_lBfR5e9eyn-k5xEd8h4KH9ISEbRdR1uUUeNZbdFEeY3aYg3dO68t_iTT59rCmsYaTBCGdOWAjrhOlna6wpZGA_UE5umJxQ16QkXl3-qJI-TnNUl0U3jiJBFNQX_oi1CKWDtZxFPWEQNRQLvuG4gKajedInrpyOgUcYImWxoKU1p62lDEkOwnQzGevL80ErOpfpOxuEhdO43FAAWWmYhFdHfBVNFCh69OFcdp6z1TUUpdv5uJPjp230ycov9GmwvZJnMxjvo1LMQQ_XDBQvxMW9ssRSktnaEQMRQwXyGCKW6rQqRR9A6FSKKeWwrxmgp_Voi1dJv-TbJ_KYTGbYUYS9mkJv8RhZhHuv5WwojurbUSrbRpnZXYQhuKrcSHFLXeSsTRnRPTxEMquDlNbKZDn1iLOmq4by0uUfq06SKPjGU2QkEtchvRRmKCjZhAAbo2IpiyKI-Sf7MR2TT9qY1wpGaJn3hn4ScCav3EQlLX-4kisjvjJ5xoA31IO876iVJq2agUDyi40l-8T2FXZwkVxV2dLdKoqX2OuEb6BQFiKs3eHCCCyd8gUMyjVQ7zxPmSIHGZtlcHiTLaUThf7CHP2vliJrmVPRTedLLiiaintZ1PxEZauPCpCKdH55-K51Sb_Ew00GD1MzHm6DPxV8Rz8ZhWRz0X6-nhYLtopxO6L8QZ2uDyQmymzvQXwjO1Q8ykJaadYjn9XdkpjtLK5Z0in8oyu4RuQ5cwojcW3UJi2S1GU7oFUrtFeH2PeKTsFS_J63SvUNLbJa-ERtgrMVzXJ-T1fcLHsV_MovkUQssomtS0mjbRR__X2S92UflQv9hHdi2vhRN9qhwQVeR8Y0B4U3rzgMij-AesqeDJgCimgLdvxELKwKBQU8D4QbGQbPLfCWc6f-aduEzF-4dFCSm-GhZ2pNk4LPTo1p1hcYeOmIyIE_TT9RFxm-a_GRGLSS9QAmPK2CJBDh3uk-A4OQ1K4EWNR8agiRKHx2CHrxSlZLNOA85Us1-G0_RT8FjcorTMcVhJ7UPj0EXqcZpYS5U-mjhA64s18QEV79bEZkp-qoks2v6pFkrpzk0t_EbT3cZjBk0fZZLuexNgRH22E_COPns6AYfIK1wH_nTwng6qqatTBwM0aDERo-RzayL6nHRxzlkX39IeF118RuvCdFFCAYm6CKaOG7roI5_PJmEmddbqo486MiZjmPLNDbCOOo4boJ_euE6BxG0Kli4wRAwlnDZEKqUEGmEl2a0xgivZpBjDgQbOG2OU7j00xp-U9doYagrONkEIhZpNxXIKmmKK21NN8Y2VKf5JI6mm0EgzxR5nM1RSXJsZksmtzhwT683xYas5dtISmQUiSK2wQBHt6LBAKW3xscTHtGWISQe0FKihPXoKVNJxRwXq6PU2Bd5S64gV2qgsbRr2UtOv0_AdNUitcYk67lijn3LuWaOA1p2djk1099Z03KfP1e_hIG279R4-oQO_vocaSnS2QTqtcLFBElVuscUX1LLHFn_Sp9W22E-bL9liF8X-ZotEiuqzRRxpD9lCj3ZF2qGMvsqxwz_ov2o7LKqxwxK68MgOTVT-zg6f0wee9mifY48u-r7aHtcp3mUGKjwdUEUDQQ6omeaIc5S-3xEracDVCe_odbIz3pLxQ2coyOStM6xowMAFI_SrqwtaKbfSBUU00OSCUUp-7oIsOvnKBd8PuOAnemLgihfU6uaKv6jb3RVvaEWbK1Io1tsNyXRllRuqNrrhAClvuiOQ2h65481bd0jeuWOZtgeiaYKOB_TJwd0DrhSW7YEoaq_wQDctPMk5CvjdA8H0tZUnrtB-a08coX2unvg71ak9YXrUE1bUfs0TXTRnjBeCaI2mFzaQjZ0XnEgW6oVxVBjmhWIyPO4FM8qp90IBmVzwggW9euWFQTo44oVqsrL2xkQXb0wmTT9v6FLOPG8UUuYKb-TRvJXeCKGvjnlj7GNvBPZ44-ArbzyV-KCDav190EDlGT44Sm6bfOBL6k4fXO32wQ26F-WLJ3Qoxhc1NCHBF_q0pNoXKlLf8UVzjy_OLPDDBZqf6YdFdPW4H25S4zk_NJF7qx8CyUuihOtkJXzpqqUS12l7khJlNFqghKxQCYu7SliT_h9KGFH0EyWSyE3uDz-6a-KP-3TayR_nKN3fH5Jl_pDTrE4VAknZp8Jcak-NQC-tKo5A88kI3KXRMxGYdDYCvs0R2PRLBLbR-L4I2E-ORLkiEg5ekXClUzR-dSR0KftoJNQ05utIaNLU65FQ0FBnJGRdkch7PwolZB8XBWcq2xiFStrQEoXNpKcfDUNK9I9GGuXTGtrTG419tH4wGnEmMTiWHIMLpEqLQRrtXB-Dz2nGv2LgRmcMY_GGhmmmfSwCKXpGLBLIKDoWlvSDOhbNlPprLNJexiKbhiaugFR3BbovrUA_hVrEIZzezo2DVkAc7q6Kw30aWB0HrInD3PI4zKctf8WhlE52xeEsFdvEo4Re-sejlyaVx8OEln4Zjxj6ojMeh-lcbzwu0Q-eCWimqrwEHKAXfySghx48TMAj2ro3ER-TbXsiXGjOrCQE0aoFSSimMaFJ_I8keL2fhFnUtSQJA_RJWBL2kf_jJMylMT1JANUNJuEcVSUk4zC17krGX6R_JBkmdPRuMk7Q6ZfJaKCQV8kIJzuRAl_KCUlBAalSUhBDA6kpeEdt11LwlH5sS0EzNeik4p90zDwV9fQiNhVvqVGdistkXpGKpNZU5JK8Jg3jabFhOpbRCft0_IOWzE7Hclp0JB1hVFWXjgM0_3I6QijoP-zTA1kGHtNF8wxcpmCnDITSvysy0EpmVRmwppIDGdhK-h6ZMCWnjEx4kFF5JsxoAYXSMoqilZRPjXWZaKKrtzMht8yCJulkZkGfVg1n4b5mNh7SJw7ZCD6ZjVD6znclfqRdUTkoo4uJObhMypEcLKKNoznYTEu1cxFDlVNycYBKTXPxKRVb5qKE5O650KK-RbmQheSiZmku6sg3PhezSXWG-xR7LRcp1HgjF99Q1X3eo2StPGTSsvA8xNLBwjz88nEe7tHS0jxE0X4rNQ7T6YVqbI9QYzddWKNGE-WsU6OIaivUGHNFDVDkn2pET8pHAu3dmY8vKPDjfCwgw7J8WFDJ3nx8RK8VBZBaFaDRvgBfk8GhAijoQXUBHpH0mwKA_EILsf1WIXZTm0YRnlAIihBGFTeLUEXBvUUYd2I1dKjl1mo8IL3xY7c2_94iJj67fuOuhvHY5Rkpq4Ny81cqFAl5eQUOqSwLHFPzU1ISM_KT41ydXT1dXF08HJ294vLc_gdZUbQr&build-label=apps-forms.freebird_20261215.07_p3&imp-sid=CPz__vap_pgDFTepIwAdd5AqOg&is-cached-offline=false&wcrumsspbp=true\"",
           "server": "GSE",
           "x-content-type-options": "nosniff",
           "x-robots-tag": "noindex, nofollow, nosnippet",
           "x-xss-protection": "1; mode=block",
           "set-cookie": [
-            "S=spreadsheet_forms=2X6W9ufzK85wH-6cazMTZP8a5DWkyrLc-AeH7jYjD68; Domain=.docs.google.com; Expires=Thu, 31-Dec-2026 12:27:47 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
-            "COMPASS=spreadsheet_forms=CjIACWuJV9ppfPG7l_9DjybSzunemfeuCfCb1tr68SvG-l8FTKDSeCG_6fr6X3GElcpRJxDDlNnZBho0AAlriVfPO0uZb8Pp66QWmkSCx2DAbhCnn23ijc2fIBti-DjqJZtykC7H58Z2fLNsaP6LaA==; Domain=.docs.google.com; Expires=Thu, 31-Dec-2026 12:27:47 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
-            "NID=CukBCAESmwEBktb8T5_nEqBRWvXPWApgvqHshO5XdQ0X-IBVggXarCoZ8BxWXUuXfWriWKMh-mtk88CuoeiIus4s4ErKeI8mRna1aImg_qdcqhDsoq3E-MX-HoTVCNonOyuLNG2xPlNSghelnXT5sVDazUaf0trb6jE3SvozIKUsv4KOHOKoB11t-xUs2-kLVnUDiLpJGvAzQ3_mU2cGQafWTSgBMkUBRtaOHw7Y_G-doJLf3dOJ1eVDNSAjXN2c2oKHQjp9fGZRXcyZ_15_hXI6InpQyYkZmzNCqLK3Z9jUiyMXhkzIW534cw4; expires=Fri, 02-Jul-2027 11:27:47 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none"
+            "S=spreadsheet_forms=Cz_MtzyeR112pU7628rQaYIHIvDpOSwyYLm1FdwHfxc; Domain=.docs.google.com; Expires=Thu, 31-Dec-2026 19:59:18 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
+            "COMPASS=spreadsheet_forms=CjIACWuJV_J4VNqPkam_IZLLyI_Jep49zemm-yiwcOYPhHN_aSWyMwgD7tNyuErGPzXyvRCW6NrZBho0AAlriVfFz0qK3sTug_9Tgtjinz8FyVzNA8PzQ1vTTwhjbyP6vBs_TmUxmJ815PEcCyDSZQ==; Domain=.docs.google.com; Expires=Thu, 31-Dec-2026 19:59:18 GMT; Path=/forms/u/4/d/e/1FAIpQLScEMXdFjIgVCnOulXRBSxdi17AHxzvYIWz3iEAu0p9Gg_yELA; Secure; HttpOnly; SameSite=none",
+            "NID=CukBCAESmwEBktb8T0-IYSW-nZMIcIy_lXSAFr3AElaCXHqFvyjL7AC1pFZRSUSqIVcjegXcJYQRS3jG9SZUhBjBSAx0Wsc8L65JfYzeTwqf7yHDJlGj52l4-4efXgePN5lGdJtF59kLMXR1LZRdirxeg5NQouAddbTarbZuriMcyzYV7jTEkAPThducetcTRe4P87D3GA8H1KSTfiBF-t9PtigBMkUBRtaOHzSNfY4mD8L4ZKYmNZiSyx1Sw8OklE5iaIVCnOXQaCn15hUx4MwlX2Lcc5Lm2BA55SDkzSRP62OeYhS7SzUswQU; expires=Fri, 02-Jul-2027 18:59:18 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none"
           ]
         }
       },
@@ -343099,6 +342967,94 @@
       },
       "query_id": "crawler",
       "title": "TECH GROUP ASMI - Bug Report"
+    },
+    {
+      "url": "https://asmi.ro/scss",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/scss",
+        "loadedTime": "2026-12-31T18:59:19.554Z",
+        "referrerUrl": "https://asmi.ro/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentLengthBytes": 44909,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/scss",
+        "title": "SCSS - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a72b854ae8f62ac8-LAX",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Thu, 31 Dec 2026 18:59:19 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HK1zboXar%2FXlWetZ91uZ7Lt%2BziX7pxDcCH0AoXNb1LXcP2z0hB2zO2UJbYzcV55eDJl0TzNWqQ84GVCRBFBhmAdabJLqtqXLIQaKJQ28H%2BpJuc0%2F3ONeqJ10\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=18,cfOrigin;dur=569",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "SCSS - ASMI\nSesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice. \n\u00censcrie-te acum \nInformatic\u0103 \nCryptographic Inventory of Cloud Infrastructure\nInformatic\u0103 sau CTI \nExplicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\nInformatic\u0103 sau CTI \nActive Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\nInformatic\u0103 sau CTI \nAsistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\nMatematic\u0103 sau Informatic\u0103 \nAmplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\nInformatic\u0103 sau CTI \nDetectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\nMatematic\u0103 sau Informatic\u0103 \nGenerarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\nInformatic\u0103 \nPost-Quantum Migration of Cloud Infrastructure\nMatematic\u0103, Informatic\u0103 sau CTI \nGenerarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\nMatematic\u0103 sau Informatic\u0103 \nInferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master \nReinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\nInformatic\u0103 Doar Master \nChoosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\nInformatic\u0103 Doar Master \nModelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute. \nProfesor coordonator: Lect. Dr. Mihai Bucataru \nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice. \nAutor: Daria Mihaela Brosco\u021beanu \nProfesor coordonator: Prof. Dr. Radu Tudor Ionescu \nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA. \nAutor: Matei Alexandru Busoiu \nProfesor coordonator: Lect. Dr. Alexandru Amarioarei \nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq. \nAutor: Radu-Mihai Costache \nProfesor coordonator: Conf. Dr. Denisa Diaconescu \n24.11.2026 - 28.04.2027 \u00censcrieri \n06.03.2027 Workshop de preg\u0103tire \nTBA Prezentarea lucr\u0103rilor \nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti? \nUn concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bi! Alege o tem\u0103 propus\u0103 de firma partener\u0103 sau o tem\u0103 aleas\u0103 de tine, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu format din profesori \u0219i reprezentan\u021bi ai companiilor.\n\u00cen ce const\u0103 o lucrare pentru SCSS? \nOrice lucrare cu preocup\u0103ri \u0219tiin\u021bifice este binevenit\u0103! Nu trebuie s\u0103 prezenta\u021bi rezultate noi sau s\u0103 scrie\u021bi articole complexe pentru a realiza un proiect bun.\nCine poate pariticpa? \nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, sau alte facult\u0103\u021bi cu domenii similare matematicii sau informaticii, indiferent de ciclu de studii sau forma de \u00eenv\u0103\u021b\u0103m\u00e2nt: Licen\u021b\u0103, Masterat sau Doctorat, cu frecven\u021b\u0103 (IF), cu frecven\u021b\u0103 redus\u0103 (IFR) sau la distan\u021b\u0103 (ID).\nC\u00e2nd sunt \u00eenscrierile? \n\u00censcrierile vor fi \u00een perioada 24 noiembrie 2026 - 28 aprilie 2027.\nCum m\u0103 \u00eenscriu? \nPrin intermediul formularului pus mai sus, pe site.\nPot participa \u00een echip\u0103? \nDa, studen\u021bii pot participa \u00een echipe de maximum 3 persoane, dintre care trebuie desemnat un lider ce va p\u0103stra contactul cu organizatorii.\nDac\u0103 particip \u00een echip\u0103 \u0219i nu sunt lider de echip\u0103, trebuie s\u0103 m\u0103 \u00eenscriu separat sau toat\u0103 echipa este \u00eenscris\u0103 de lider? \nFiecare membru al echipei se va \u00eenscrie separat, \u00eens\u0103 liderul echipei va men\u021biona \u00een formularul s\u0103u acest lucru, pentru a-l putea contacta.\nCe teme pot alege? \nTemele propuse de firmele partenere care se \u00eempart \u00een dou\u0103 sec\u021biuni: Licen\u021b\u0103 \u0219i Master & Doctorat. \u00cen cadrul acestei categorii, trebuie s\u0103 alege\u021bi unul din subiectele de cercetare propuse de PPC pentru edi\u021bia 2027. Astel, dac\u0103 dori\u021bi s\u0103 participa\u021bi la una dintre aceste sec\u021biuni, nu pute\u021bi veni cu propria tema \u0219i nu pute\u021bi folosi o tem\u0103 propus\u0103 \u00een edi\u021biile din anii anteriori. SAU Po\u021bi participa la sec\u021biunea Teme la liber\u0103 alegere, unde \u00ee\u021bi po\u021bi alege tu subiectul de cercetare! \u00cen cadrul acestei categorii, nu po\u021bi participa cu o tem\u0103 propus\u0103 de firm\u0103 at\u00e2t pentru edi\u021bia de anul acesta, c\u00e2t nici cu una propus\u0103 pentru edi\u021biile anterioare.\nDac\u0103 particip la sec\u021biunea cu teme propuse de firm\u0103, voi avea un mentor? \nDa, fiec\u0103rei teme \u00eei este asociat\u0103 un mentor. Datele de contact ale mentorilor vor fi trimise individual, \u00een privat, fiec\u0103rui concurent.\nDac\u0103 vreau s\u0103-mi prezint lucrarea de licen\u021b\u0103/diserta\u021bie, \u00eens\u0103 nu o am terminat\u0103 p\u00e2n\u0103 la data concursului, o mai pot prezenta? \nDa, po\u021bi. Nu este necesar s\u0103 o ai terminat\u0103 conteaz\u0103 s\u0103 fie prezentabil\u0103.\nPot s\u0103 particip \u0219i dac\u0103 nu am un profesor coordonator? \nDa, po\u021bi. Redactarea lucr\u0103rii pentru SCSS sub \u00eendrumarea unui profesor nu este necesar\u0103, \u00eens\u0103 noi v\u0103 recomand\u0103m s\u0103 ave\u021bi un coordonator pentru a v\u0103 ajuta cu sfaturi \u0219i sugestii legate de formalizarea proiectului \u0219i alte detalii particulare.\nDac\u0103 sunt la Informatic\u0103 sau CTI, pot s\u0103 fac o lucrare de matematic\u0103? \nDa, nu sunte\u021bi restric\u021biona\u021bi de specializare. Acestea reprezint\u0103 ariile pe care se extind cuno\u0219tin\u021bele necesare pentru realizarea unei lucr\u0103ri pe tema respectiv\u0103. De exemplu, o tem\u0103 de matematic\u0103 necesit\u0103 o cunoa\u0219tere aprofundat\u0103 a conceptelor care sunt, \u00een general, predate la cursurile specifice programelor de studiu dedicate Matematicii.\nCum voi comunica cu organizatorii? \nComunicarea va avea loc prin intermediul unei comunit\u0103\u021bi de Whatsapp \u00een care participan\u021bii vor fi introdu\u0219i periodic, odat\u0103 cu \u00eenscrierea lor \u00een proiect.Ulterior ve\u021bi fi contacta\u021bi de c\u0103tre noi \u00een privin\u021ba mentorilor.\nTotu\u0219i, dac\u0103 \u00eenc\u0103 nu particip, cum pot comunica cu organizatorii? \nOrice student interesat s\u0103 participe, ne poate contacta pentru orice \u00eentrebare prin adresa [email protected].\n\u00cen ce const\u0103 workshop-ul? \nPe 6 martie: un profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u0219i a c\u00e2\u0219tigat un premiu \u00een edi\u021biile anterioare te vor ajuta cu sfaturi \u0219i bune practici legate de cum s\u0103 faci o lucrare de cercetare reu\u0219it\u0103!\nPot fi admis la un program de Master dac\u0103 am ob\u021binut un premiu? \nDa. Locurile I, II sau III ob\u021binute \u00een cadrul oric\u0103rei sec\u021biuni, \u00eens\u0103 doar dac\u0103 participi individual, \u00ee\u021bi ofer\u0103 \u0219ansa s\u0103 fii admis la un program de Master al Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103. Astfel, c\u00e2\u0219tig\u0103torul Premiului I va fi admis f\u0103r\u0103 sus\u021binerea examenului, cu media 10 (MA = 10). Cei care ob\u021bin Premiile II \u0219i III vor avea proba oral\u0103 echivalat\u0103 cu nota 10 (60% din media de admitere), iar cei care primesc men\u021biune vor beneficia de 0,5 puncte suplimentare la proba de dosar.",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# SCSS - ASMI\n\n![Logo SCSS](https://asmi.ro/images/scss/scss_logo.png)\n\n## Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti 2027 (SCSS)\n\n![Simboluri matematice](https://asmi.ro/images/scss/math_symbols.svg)\n\nO oportunitate unic\u0103 pentru studen\u021bii no\u0219tri de a-\u0219i prezenta cercet\u0103rile \u0219i proiectele \u00een fa\u021ba comunit\u0103\u021bii academice.\n\n[\u00censcrie-te acum](https://forms.gle/Yohc48sHxz65TKht6)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Cryptographic Inventory of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Explicarea automat\u0103 a anomaliilor SCADA cu modele de limbaj (LLM) - Root-Cause Reasoning\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Active Learning pentru detec\u021bia scurgerilor/emisiilor de metan din imagini aeriene sau satelitare\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Asistent RAG de \u00eencredere pentru documente tehnice \u0219i de reglementare \u00een limba rom\u00e2n\u0103: evaluare \u0219i detectarea halucina\u021biilor\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Amplasarea optim\u0103 a sta\u021biilor de \u00eenc\u0103rcare pentru vehicule electrice\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 sau CTI\n\n### Detectarea anomaliilor \u00een consumul energetic prin metode nesupervizate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Generarea de date sintetice de consum energetic cu garan\u021bii de confiden\u021bialitate\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103\n\n### Post-Quantum Migration of Cloud Infrastructure\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI\n\n### Generarea de scenarii extreme de produc\u021bie regenerabil\u0103 cu modele de difuzie\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103 sau Informatic\u0103\n\n### Inferen\u021b\u0103 cauzal\u0103 pentru evaluarea impactului energiilor regenerabile asupra pre\u021burilor pie\u021bei\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nMatematic\u0103, Informatic\u0103 sau CTI Doar Master\n\n### Reinforcement Learning pentru arbitrajul energetic al sistemelor de stocare \u00een baterii (BESS)\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Choosing the Right Store for the Job: Performance, Consistency and Operational Cost in Polyglot Architectures for Energy Data\n\n![Logo companie](https://asmi.ro/images/scss/ppc_logo.svg)\n\nInformatic\u0103 Doar Master\n\n### Modelling Energy Market Time Series for Parallel Processing: How Dimensional, Data Vault and Wide-Table Schemas Scale across Cores and Nodes\n\nAPLICA\u021aII ALE SVD \u00ceN SISTEME DE RECOMANDARE Lucrarea pe care se bazeaz\u0103 prezentarea exploreaz\u0103 aplica\u021biile Decompunerii \u00een Valori Singulare (SVD) \u00een sisteme de recomandare, combin\u00e2nd analiza teoretic\u0103 cu o implementare practic\u0103. \u00cen prima parte, voi prezenta conceptele matematice esen\u021biale pentru \u00een\u021belegerea SVD. Voi prezenta apoi dou\u0103 metode de determinare a SVD-ului unei matrice \u0219i le voi compara din punct de vedere al preciziei \u0219i stabilit\u0103\u021bii numerice. \u00cen final, voi prezenta un model de recomandare de filme pe care l-am dezvoltat utiliz\u00e2nd SVD trunchiat \u0219i voi comenta rezultatele ob\u021binute.\n\nProfesor coordonator: **Lect. Dr. Mihai Bucataru**\n\nAUTOMATED ANOMALY DETECTION IN WINDOWS SYSTEM LOGS FOR CYBER DEFENSE \u00cen ciuda progreselor recente \u00een detectarea comportamentului anormal pe platforma Windows, atacatorii \u00eenc\u0103 folosesc tehnici care pot fi detectate printr-o analiz\u0103 detaliat\u0103 a evenimentelor de sistem. \u00cen aceast\u0103 lucrare, este colectat \u0219i analizat un set de date ce cuprinde peste 240.000 loguri de sistem colectate pe parcursul a mai multor zile \u0219i 22 de milioane de evenimente preluate \u00een cadrul LockedShields, cel mai mare exerci\u021biu de securitate cibernetic\u0103 organizat de NATO CCDCOE. Lucrarea se focalizeaz\u0103 pe antrenarea de diverse modele pentru detectare de anomalii \u2014 de la metode statistice clasice pana la LLMs \u0219i o abordare de tip BERT bazat\u0103 pe Masked Language Modeling (MLM), \u0219i aplicarea lor pentru atribuirea de scoruri \u0219i etichete de anomalie pentru logurile de Windows. \u00cen abordarea bazat\u0103 pe BERT, masc\u0103m repetat un procent fix din tokeni \u00een fiecare secven\u021b\u0103 de loguri pe parcursul a k itera\u021bii \u0219i prezicem tokenii masca\u021bi cu ajutorul modelului. Din aceste predic\u021bii, deriv\u0103m scoruri de anomalie pe baza probabilit\u0103\u021bilor atribuite tokenilor corec\u021bi, ceea ce permite o compara\u021bie direct\u0103 \u00eentre rezultatele modelului \u0219i anomaliile efective prezente \u00een date. Aplic\u00e2nd aceast\u0103 abordare, modelul BERT ob\u021bine scoruri F1 de 0,6842 \u0219i 0,6580 pe subseturile de test (\u0219i 0,7020 pe datasetul LockedShields), dep\u0103\u0219ind metodele tradi\u021bionale de detectare a anomaliilor, care \u00eenregistreaz\u0103 scoruri F1 de 0,5736 \u0219i 0,5914, eviden\u021biind astfel poten\u021bialul abord\u0103rii de a contribui la \u00eembun\u0103t\u0103\u021birea securit\u0103\u021bii cibernetice.\n\nAutor: **Daria Mihaela Brosco\u021beanu**\n\nProfesor coordonator: **Prof. Dr. Radu Tudor Ionescu**\n\nANALIZA COMPONENTELOR INDEPENDENTE CU APLICA\u021aII \u00ceN NEURO\u0218TIIN\u021aE Analiza componentelor independente(ICA) este una dintre cele mai folosite tehnici de prelucrare a datelor \u00een sfera neuro\u0219tiin\u021belor \u0219i nu numai. Metoda implic\u0103 descompunerea unui semnal \u00een componentele sale subiacente cu c\u00e2t mai pu\u021bine presupuneri despre structura acestora. \u00cen lucrarea de fa\u021b\u0103 prezent\u0103m cadrul matematic al ICA \u0219i exemple de aplica\u021bii pe date cerebrale (EEG, fMRI), men\u021bion\u00e2nd \u0219i diferen\u021be fa\u021b\u0103 de algoritmul PCA.\n\nAutor: **Matei Alexandru Busoiu**\n\nProfesor coordonator: **Lect. Dr. Alexandru Amarioarei**\n\nLOGIC\u0102 \u0218I SISTEME DISTRIBUITE Aceast\u0103 lucrare \u00ee\u0219i propune introducerea unei specifica\u021bii pentru demonstrarea distribuit\u0103 a formulelor din logica propozi\u021bional\u0103 clasic\u0103 \u0219i intui\u021bionist\u0103. Sistemul de deduc\u021bie care st\u0103 la baza acestei specifica\u021bii este calculul secven\u021bilor. \u00cen mod tradi\u021bional, implement\u0103rile computa\u021bionale ale acestuia adopt\u0103 o form\u0103 mono-agent. \u00cen aceast\u0103 lucrare utiliz\u0103m modelul VLSM, un formalism bazat pe ma\u0219ini cu st\u0103ri introdus pentru reprezentarea protocoalelor de consens, reprezent\u00e2nd fiecare regul\u0103 de inferen\u021b\u0103 sub forma unei componente. Aceast\u0103 abordare modular\u0103 permite o specificare compozi\u021bional\u0103 a procesului de demonstrare, \u00een care regulile pot interac\u021biona \u00eentr-un mod controlat. Modelul VLSM ofer\u0103 garan\u021bii formale privind corectitudinea \u0219i interoperabilitatea componentelor, facilit\u00e2nd astfel analiza distribu\u021biei \u0219i sincroniz\u0103rii \u00een cadrul procesului de construc\u021bie a demonstra\u021biilor. Specifica\u021bia propus\u0103 ofer\u0103 un cadru teoretic riguros pentru explorarea demonstr\u0103rii distribuite \u00een logic\u0103, contribuind la apropierea dintre teoria demonstra\u021biilor \u0219i modelele formale utilizate \u00een sisteme distribuite. Rezultatele principale ale acestei lucr\u0103ri au fost mecanizate \u00een limbajul Coq/Rocq.\n\nAutor: **Radu-Mihai Costache**\n\nProfesor coordonator: **Conf. Dr. Denisa Diaconescu**\n\n24.11.2026 - 28.04.2027 \u00censcrieri\n\n06.03.2027 Workshop de preg\u0103tire\n\nTBA Prezentarea lucr\u0103rilor\n\nCe este Sesiunea de Comunic\u0103ri \u0218tiin\u021bifice Studen\u021be\u0219ti?\n\nUn concurs de cercetare \u0219tiin\u021bific\u0103 pentru studen\u021bi! Alege o tem\u0103 propus\u0103 de firma partener\u0103 sau o tem\u0103 aleas\u0103 de tine, realizeaz\u0103 o lucrare de cercetare \u0219i prezint\u0103-\u021bi munca \u00een fa\u021ba unui juriu format din profesori \u0219i reprezentan\u021bi ai companiilor.\n\n\u00cen ce const\u0103 o lucrare pentru SCSS?\n\nOrice lucrare cu preocup\u0103ri \u0219tiin\u021bifice este binevenit\u0103! Nu trebuie s\u0103 prezenta\u021bi rezultate noi sau s\u0103 scrie\u021bi articole complexe pentru a realiza un proiect bun.\n\nCine poate pariticpa?\n\nTo\u021bi studen\u021bii de la Facultatea de Matematic\u0103 \u0219i Informatic\u0103, sau alte facult\u0103\u021bi cu domenii similare matematicii sau informaticii, indiferent de ciclu de studii sau forma de \u00eenv\u0103\u021b\u0103m\u00e2nt: Licen\u021b\u0103, Masterat sau Doctorat, cu frecven\u021b\u0103 (IF), cu frecven\u021b\u0103 redus\u0103 (IFR) sau la distan\u021b\u0103 (ID).\n\nC\u00e2nd sunt \u00eenscrierile?\n\n\u00censcrierile vor fi \u00een perioada 24 noiembrie 2026 - 28 aprilie 2027.\n\nCum m\u0103 \u00eenscriu?\n\nPrin intermediul formularului pus mai sus, pe site.\n\nPot participa \u00een echip\u0103?\n\nDa, studen\u021bii pot participa \u00een echipe de maximum 3 persoane, dintre care trebuie desemnat un lider ce va p\u0103stra contactul cu organizatorii.\n\nDac\u0103 particip \u00een echip\u0103 \u0219i nu sunt lider de echip\u0103, trebuie s\u0103 m\u0103 \u00eenscriu separat sau toat\u0103 echipa este \u00eenscris\u0103 de lider?\n\nFiecare membru al echipei se va \u00eenscrie separat, \u00eens\u0103 liderul echipei va men\u021biona \u00een formularul s\u0103u acest lucru, pentru a-l putea contacta.\n\nCe teme pot alege?\n\nTemele propuse de firmele partenere care se \u00eempart \u00een dou\u0103 sec\u021biuni: Licen\u021b\u0103 \u0219i Master & Doctorat. \u00cen cadrul acestei categorii, trebuie s\u0103 alege\u021bi unul din subiectele de cercetare propuse de PPC pentru edi\u021bia 2027. Astel, dac\u0103 dori\u021bi s\u0103 participa\u021bi la una dintre aceste sec\u021biuni, nu pute\u021bi veni cu propria tema \u0219i nu pute\u021bi folosi o tem\u0103 propus\u0103 \u00een edi\u021biile din anii anteriori. SAU Po\u021bi participa la sec\u021biunea Teme la liber\u0103 alegere, unde \u00ee\u021bi po\u021bi alege tu subiectul de cercetare! \u00cen cadrul acestei categorii, nu po\u021bi participa cu o tem\u0103 propus\u0103 de firm\u0103 at\u00e2t pentru edi\u021bia de anul acesta, c\u00e2t nici cu una propus\u0103 pentru edi\u021biile anterioare.\n\nDac\u0103 particip la sec\u021biunea cu teme propuse de firm\u0103, voi avea un mentor?\n\nDa, fiec\u0103rei teme \u00eei este asociat\u0103 un mentor. Datele de contact ale mentorilor vor fi trimise individual, \u00een privat, fiec\u0103rui concurent.\n\nDac\u0103 vreau s\u0103-mi prezint lucrarea de licen\u021b\u0103/diserta\u021bie, \u00eens\u0103 nu o am terminat\u0103 p\u00e2n\u0103 la data concursului, o mai pot prezenta?\n\nDa, po\u021bi. Nu este necesar s\u0103 o ai terminat\u0103 conteaz\u0103 s\u0103 fie prezentabil\u0103.\n\nPot s\u0103 particip \u0219i dac\u0103 nu am un profesor coordonator?\n\nDa, po\u021bi. Redactarea lucr\u0103rii pentru SCSS sub \u00eendrumarea unui profesor nu este necesar\u0103, \u00eens\u0103 noi v\u0103 recomand\u0103m s\u0103 ave\u021bi un coordonator pentru a v\u0103 ajuta cu sfaturi \u0219i sugestii legate de formalizarea proiectului \u0219i alte detalii particulare.\n\nDac\u0103 sunt la Informatic\u0103 sau CTI, pot s\u0103 fac o lucrare de matematic\u0103?\n\nDa, nu sunte\u021bi restric\u021biona\u021bi de specializare. Acestea reprezint\u0103 ariile pe care se extind cuno\u0219tin\u021bele necesare pentru realizarea unei lucr\u0103ri pe tema respectiv\u0103. De exemplu, o tem\u0103 de matematic\u0103 necesit\u0103 o cunoa\u0219tere aprofundat\u0103 a conceptelor care sunt, \u00een general, predate la cursurile specifice programelor de studiu dedicate Matematicii.\n\nCum voi comunica cu organizatorii?\n\nComunicarea va avea loc prin intermediul unei comunit\u0103\u021bi de Whatsapp \u00een care participan\u021bii vor fi introdu\u0219i periodic, odat\u0103 cu \u00eenscrierea lor \u00een proiect.Ulterior ve\u021bi fi contacta\u021bi de c\u0103tre noi \u00een privin\u021ba mentorilor.\n\nTotu\u0219i, dac\u0103 \u00eenc\u0103 nu particip, cum pot comunica cu organizatorii?\n\nOrice student interesat s\u0103 participe, ne poate contacta pentru orice \u00eentrebare prin adresa [\\[email\u00a0protected\\]](https://asmi.ro/cdn-cgi/l/email-protection).\n\n\u00cen ce const\u0103 workshop-ul?\n\nPe 6 martie: un profesor al facult\u0103\u021bii, un reprezentant al firmei \u0219i un invitat care a participat \u0219i a c\u00e2\u0219tigat un premiu \u00een edi\u021biile anterioare te vor ajuta cu sfaturi \u0219i bune practici legate de cum s\u0103 faci o lucrare de cercetare reu\u0219it\u0103!\n\nPot fi admis la un program de Master dac\u0103 am ob\u021binut un premiu?\n\nDa. Locurile I, II sau III ob\u021binute \u00een cadrul oric\u0103rei sec\u021biuni, \u00eens\u0103 doar dac\u0103 participi **individual**, \u00ee\u021bi ofer\u0103 \u0219ansa s\u0103 fii admis la un program de Master al Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103. Astfel, c\u00e2\u0219tig\u0103torul Premiului I va fi admis f\u0103r\u0103 sus\u021binerea examenului, cu media 10 (MA = 10). Cei care ob\u021bin Premiile II \u0219i III vor avea proba oral\u0103 echivalat\u0103 cu nota 10 (60% din media de admitere), iar cei care primesc men\u021biune vor beneficia de 0,5 puncte suplimentare la proba de dosar.",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "SCSS - ASMI"
+    },
+    {
+      "url": "https://asmi.ro/Articole",
+      "crawl": {
+        "loadedUrl": "https://asmi.ro/Articole",
+        "loadedTime": "2026-12-31T18:59:53.878Z",
+        "referrerUrl": "https://asmi.ro/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentLengthBytes": 4438228,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "canonicalUrl": "https://asmi.ro/Articole",
+        "title": "Articole - ASMI",
+        "description": "ASMI este asocia\u021bia reprezentativ\u0103 la nivelul Facult\u0103\u021bii de Matematic\u0103 \u0219i Informatic\u0103 a Universit\u0103\u021bii din Bucure\u0219ti.",
+        "author": null,
+        "keywords": null,
+        "languageCode": "en",
+        "jsonLd": null,
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a72b852da92861b7-ORD",
+          "content-encoding": "zstd",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Thu, 31 Dec 2026 18:59:15 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=v5XpjIAjXSg3sNd9n88EKQtpYuwMtxlWp8u70rmEUu7%2Br%2Bg3KFK8JD%2FhYbdHpcj6U83PM1vlZ2U4lUTz5M5%2FbKAaXO336cFxiKjh87DM9uB%2BV6BqFcx%2BjamL\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=31,cfOrigin;dur=1755",
+          "vary": "accept-encoding"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Articole - ASMI\nAcum sunt publicate 51 articole \nAfi\u0219eaz\u0103 c\u00e2te articole \nDecont transport \u00een comun 2026-2027\nInforma\u021bii despre decontul la transportul \u00een comun 2026-2027.\n03 December 2026 \nCite\u0219te mai mult \n\u00censcrierea la Nivelul II al modulului psihopedagogic\nInforma\u021bii despre \u00eenscrierea la Nivelul II al modulului psihopedagogic\n19 November 2026 \nCite\u0219te mai mult \nPractica \u00een anul universitar 2026-2027\nInforma\u021bii despre practic\u0103 \u00een anul universitar 2026-2027.\n04 November 2026 \nCite\u0219te mai mult \nBurse studen\u021be\u0219ti 2026-2027\nInforma\u021bii despre burse studen\u021be\u0219ti \u00een anul universitar 2026-2027\n03 November 2026 \nCite\u0219te mai mult \n\u00censcrierea \u00een an \u0219i plata taxelor de \u0219colarizare - 2026\nInforma\u021bii despre plata taxei de \u0219colarizare \u0219i fi\u0219a de \u00eenscriere \u00een an, 2026 - 2027.\n23 October 2026 \nCite\u0219te mai mult \nBurse PPC 2026\nPPC Rom\u00e2nia va oferi 4 burse studen\u021bilor din an terminal de la FMI.\n20 October 2026 \nCite\u0219te mai mult \nROSPIN Satellite Data Processing Masterclass - de la date satelitare la propriul proiect\nROSPIN Satellite Data Processing Masterclass revine cu edi\u021bia a III-a\n11 October 2026 \nCite\u0219te mai mult \n\u00censcrierea la disciplinele facultative, anul universitar 2026-2027\nInforma\u021bii despre \u00eenscrierea la disciplinele facultative \u00een anul universitar 2026-2027, semestrul I.\n09 October 2026 \nCite\u0219te mai mult \n\u00censcrieri la modulul psihopedagogic \u00een anul universitar 2026-2027\nInforma\u021bii despre \u00eenscrierea la modulul psihopedagogic \u00een anul universitar 2026-2027.\n09 October 2026 \nCite\u0219te mai mult \nAfi\u0219eaz\u0103 c\u00e2te articole",
+      "html": null,
+      "htmlUrl": null,
+      "markdown": "# Articole - ASMI\n\nAcum sunt publicate 51 articole\n\nAfi\u0219eaz\u0103 c\u00e2te articole\n\n[\n\n##### Decont transport \u00een comun 2026-2027\n\nInforma\u021bii despre decontul la transportul \u00een comun 2026-2027.\n\n03 December 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/decont-transport-2026)\n\n[\n\n##### \u00censcrierea la Nivelul II al modulului psihopedagogic\n\nInforma\u021bii despre \u00eenscrierea la Nivelul II al modulului psihopedagogic\n\n19 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/psihopedagogic-nivel-ii)\n\n[\n\n##### Practica \u00een anul universitar 2026-2027\n\nInforma\u021bii despre practic\u0103 \u00een anul universitar 2026-2027.\n\n04 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/practica-2026)\n\n[\n\n##### Burse studen\u021be\u0219ti 2026-2027\n\nInforma\u021bii despre burse studen\u021be\u0219ti \u00een anul universitar 2026-2027\n\n03 November 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/burse-2026)\n\n[\n\n##### \u00censcrierea \u00een an \u0219i plata taxelor de \u0219colarizare - 2026\n\nInforma\u021bii despre plata taxei de \u0219colarizare \u0219i fi\u0219a de \u00eenscriere \u00een an, 2026 - 2027.\n\n23 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/inscriere-si-taxe-2026)\n\n[\n\n##### Burse PPC 2026\n\nPPC Rom\u00e2nia va oferi 4 burse studen\u021bilor din an terminal de la FMI.\n\n20 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/burse-ppc-2026)\n\n[\n\n##### ROSPIN Satellite Data Processing Masterclass - de la date satelitare la propriul proiect\n\nROSPIN Satellite Data Processing Masterclass revine cu edi\u021bia a III-a\n\n11 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/inscrieri-rospin-2026)\n\n[\n\n##### \u00censcrierea la disciplinele facultative, anul universitar 2026-2027\n\nInforma\u021bii despre \u00eenscrierea la disciplinele facultative \u00een anul universitar 2026-2027, semestrul I.\n\n09 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/facultative-2026)\n\n[\n\n##### \u00censcrieri la modulul psihopedagogic \u00een anul universitar 2026-2027\n\nInforma\u021bii despre \u00eenscrierea la modulul psihopedagogic \u00een anul universitar 2026-2027.\n\n09 October 2026\n\nCite\u0219te mai mult\n\n\n\n](https://asmi.ro/Articole/modul-psihopedagogic-2026)\n\nAfi\u0219eaz\u0103 c\u00e2te articole",
+      "debug": {
+        "requestHandlerMode": "http"
+      },
+      "query_id": "crawler",
+      "title": "Articole - ASMI"
     }
   ]
 }
